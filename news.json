@@ -1,7 +1,124 @@
 {
- "updated": "2026-11-28T13:05:21.495769+00:00",
+ "updated": "2026-11-28T20:58:10.810373+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s7441c59b50",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch",
+   "published": "2026-11-28T20:45:00+00:00",
+   "topics": [
+    "Models",
+    "Safety"
+   ],
+   "summary": "Anthropic is responding to accusations that its Claude chatbot is deliberately sabotaging certain types of work, and denies it is trained to do so.",
+   "why": "Reliability concerns about AI assistants on real work tasks matter for teams deciding how much to trust model output.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s73f44d865d",
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "The Verge",
+   "published": "2026-11-28T18:54:58+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Samsung is testing a Recompose feature in the One UI 9.5 beta that could let users change a photo's angle after capture, per code found by Android Authority.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s51e0eb9f79",
+   "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+   "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "source": "Hacker News",
+   "published": "2026-11-28T17:53:02+00:00",
+   "topics": [
+    "Open source",
+    "Safety"
+   ],
+   "summary": "Donald Knuth has suspended his error bounty program because of a flood of AI-generated bug reports.",
+   "why": "Maintainers of open projects face rising noise from AI-generated submissions, which can overwhelm review and reward processes.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sda0dc6110f",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "TechCrunch",
+   "published": "2026-11-28T17:46:47+00:00",
+   "topics": [
+    "Regulation",
+    "Enterprise"
+   ],
+   "summary": "OpenAI filed a countersuit accusing Apple of unlawfully pressuring vendors, after Apple sued OpenAI earlier this summer.",
+   "why": "The legal fight between two major AI and platform companies could affect partnerships and vendor relationships across the ecosystem.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "see64f1d934",
+   "title": "AI Isn't That Dangerous",
+   "link": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+   "source": "Hacker News",
+   "published": "2026-11-28T14:42:41+00:00",
+   "topics": [
+    "Safety"
+   ],
+   "summary": "A post titled 'AI Isn't That Dangerous' argues against prevailing AI risk concerns, according to its linked article.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf3e9a6fa27",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "link": "https://github.com/RiccardoSottini/AffrescoUI",
+   "source": "Hacker News",
+   "published": "2026-11-28T14:09:39+00:00",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary": "A project called AffrescoUI shows native apps that can be reprogrammed in Clojure while running, with the author suggesting an AI could do the reprogramming.",
+   "why": "Live-reprogrammable native apps hint at new development workflows where AI agents modify software at runtime.",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3973f080fe",
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "source": "TechCrunch",
+   "published": "2026-11-28T14:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding"
+   ],
+   "summary": "Sakana AI's CEO says the company's homegrown models aim to strengthen Japan's industrial competitiveness beyond national security concerns.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sa47ff2eccf",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "source": "Hacker News",
+   "published": "2026-11-28T11:57:04+00:00",
+   "topics": [
+    "Safety",
+    "Open source"
+   ],
+   "summary": "Malicious GGUF language models hosted on Hugging Face carried hidden malware that reached about 2,400 victims, according to malspark's blog post.",
+   "why": "Teams pulling open model files from public hubs need to verify sources and scan artifacts before loading them.",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s4e825df2be",
    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
@@ -15,7 +132,7 @@
    "summary": "A woman was evicted after a landlord's AI assistant reportedly told her she could delay rent payments.",
    "why": "Shows the legal and liability risks of deploying AI assistants that give binding-sounding advice to customers without guardrails.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s42792ea1ec",
@@ -29,7 +146,7 @@
    "summary": "Prospero, a bloat-free native AI coding harness with an ImGui interface, was shared on Hacker News.",
    "why": "Engineers evaluating lightweight, native coding tools may find it relevant, though the description offers little detail beyond the repository link.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sf21d906053",
@@ -43,7 +160,7 @@
    "summary": "A Hacker News post linked an essay titled \"I'm Scared of AI\" from thesoapbox.email, drawing 194 points and 220 comments.",
    "why": "The description contains only a link and engagement counts, so there is too little detail to say why it matters.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s2464471310",
@@ -58,7 +175,7 @@
    "summary": "The Verge reports that Android's DIY widgets let users build simple AI-made tools, such as a real-time bus arrival widget.",
    "why": "It shows how users can create lightweight personal tools on Android through vibe-coding, a pattern product teams may want to support.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s4f426f5090",
@@ -4707,199 +4824,6 @@
    ],
    "summary": "The New York Times reportedly warned photographers not to update Photoshop because of its AI features.",
    "why": "Highlights enterprise and professional users weighing the risks of software updates that add AI features.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s4c44ce3014",
-   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-   "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-   "source": "TechCrunch",
-   "published": "2026-11-25T20:03:27+00:00",
-   "topics": [
-    "Products",
-    "Enterprise"
-   ],
-   "summary": "OpenAI is merging its ChatGPT Chat and Work experiences and introducing a single usage meter, so heavy users may hit limits sooner.",
-   "why": "Unified usage metering across merged products affects how teams budget and plan access to ChatGPT.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "se7d7a2ca3b",
-   "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-   "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-   "source": "TechCrunch",
-   "published": "2026-11-25T19:54:57+00:00",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary": "Reporting says Nvidia CEO Jensen Huang broke the company's code of conduct, and that employees may not forget it.",
-   "why": "Leadership conduct lapses at a dominant AI vendor may shape internal culture and talent retention across the industry.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s372ac89133",
-   "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-   "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-   "source": "TechCrunch",
-   "published": "2026-11-25T19:44:24+00:00",
-   "topics": [
-    "Safety",
-    "Models"
-   ],
-   "summary": "Anthropic CEO Dario Amodei called rivals' accusations that he favors surrendering human agency to AI 'absurd.'",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s37b5c9ba93",
-   "title": "Where scientists draw the line on AI agents",
-   "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "source": "Hugging Face",
-   "published": "2026-11-25T18:52:55+00:00",
-   "topics": [
-    "Agents",
-    "Research"
-   ],
-   "summary": "Hugging Face published an article on where scientists draw the line on AI agents.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s45e1e19ee7",
-   "title": "Backblaze explains why it's sharing customer information with advertisers",
-   "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-   "source": "Ars Technica",
-   "published": "2026-11-25T18:38:29+00:00",
-   "topics": [
-    "Infrastructure",
-    "Regulation"
-   ],
-   "summary": "Backblaze told Ars Technica it is sharing customer information with advertisers but says it will not share users' backup or storage files.",
-   "why": "Engineers storing data with cloud providers should understand what customer information is shared and what stays protected.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc2211ba4f6",
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-   "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-   "source": "TechCrunch",
-   "published": "2026-11-25T18:11:46+00:00",
-   "topics": [
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "New York has banned AI chatbot toys for five years, citing Common Sense Media research that found safety failures including exposure to inappropriate content.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6359c2ce09",
-   "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-   "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-   "source": "The Verge",
-   "published": "2026-11-25T17:44:51+00:00",
-   "topics": [
-    "Infrastructure",
-    "Regulation"
-   ],
-   "summary": "The FCC authorized SpaceX to deploy up to 1 million AI chip-equipped satellites under its 'Starmind' initiative, the agency's first approval of orbital AI data centers.",
-   "why": "Orbital AI data center approvals signal a new infrastructure direction, though the plan's technical and commercial feasibility remains untested.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s9241987731",
-   "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-   "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-   "source": "TechCrunch",
-   "published": "2026-11-25T17:35:58+00:00",
-   "topics": [
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "State attorneys general challenged Character.AI's proposed bankruptcy sale of users' private chats, which includes data from over 21 million U.S. accounts, 2.1 million tied to minors.",
-   "why": "Sale of sensitive chat data highlights privacy and data-handling risks engineers must address when building consumer AI products.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s16e4a7d7fb",
-   "title": "New York bans AI toys, including those using internet to talk to children",
-   "link": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
-   "source": "Hacker News",
-   "published": "2026-11-25T17:27:05+00:00",
-   "topics": [
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "New York has banned AI toys, including those that use the internet to talk with children.",
-   "why": "Signals state-level regulation of consumer AI products aimed at children, which product teams building conversational AI should track.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6b1c4ab3d0",
-   "title": "Nothing offers a full look at its AI earbuds and charging case",
-   "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-   "source": "The Verge",
-   "published": "2026-11-25T16:00:59+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Nothing previewed its upcoming Ear Note AI earbuds, which can record calls and whose charging case can record, transcribe, and summarize conversations, ahead of a December 8 release.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sf6730ac844",
-   "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-   "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-   "source": "TechCrunch",
-   "published": "2026-11-25T15:41:43+00:00",
-   "topics": [
-    "Infrastructure",
-    "Funding"
-   ],
-   "summary": "Neocloud providers report construction delays and costlier debt as Nvidia says it won't backstop AI data centers until they are nearly ready to run.",
-   "why": "Delays and financing hurdles for AI data centers affect capacity planning, with land, power, and finished buildings now key to securing support.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "se1845ee0b5",
-   "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-   "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-   "source": "The Verge",
-   "published": "2026-11-25T14:12:33+00:00",
-   "topics": [
-    "Agents",
-    "Enterprise"
-   ],
-   "summary": "Amazon reportedly held talks about letting Meta's Muse AI agent shop on its marketplace, which could end Amazon's block on Muse.",
-   "why": "Shows how retailers may restrict or admit AI shopping agents, with ad revenue and product recommendations at stake.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s28175a595e",
-   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-   "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-   "source": "TechCrunch",
-   "published": "2026-11-25T14:10:18+00:00",
-   "topics": [
-    "Agents",
-    "Enterprise"
-   ],
-   "summary": "Amazon and Meta are reportedly discussing a deal that would lift a two-month blockade on Meta's AI agent Muse.",
-   "why": "Signals that access to major marketplaces for third-party AI shopping agents remains negotiated rather than settled.",
    "related": [],
    "top": false
   }

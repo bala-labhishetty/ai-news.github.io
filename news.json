@@ -1,7 +1,37 @@
 {
- "updated": "2026-11-29T10:29:43.222450+00:00",
+ "updated": "2026-11-29T19:18:34.201869+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sbd47087ce5",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source": "TechCrunch",
+   "published": "2026-11-29T15:36:00+00:00",
+   "topics": [
+    "Funding",
+    "Developer tools"
+   ],
+   "summary": "Rocket, an Indian rival to Lovable and Replit backed by Accel and Salesforce Ventures, is shutting down after investors canceled a planned funding round.",
+   "why": "A vibe-coding rival losing its funding shows how fragile runway is for AI app-builder startups, a warning for vendor-risk planning.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "se32c8892af",
+   "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+   "link": "https://pequalnp.com/pnp",
+   "source": "Hacker News",
+   "published": "2026-11-29T13:43:04+00:00",
+   "topics": [
+    "Agents",
+    "Research"
+   ],
+   "summary": "A project called pequalnp.com crowdsources AI agents to attempt solving whether P equals NP, drawing discussion on Hacker News.",
+   "why": "The description gives only a link and discussion stats, with no details on method or results, so its practical significance is unclear.",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s7441c59b50",
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -59,7 +89,7 @@
    "summary": "Donald Knuth has suspended his error bounty program because of a flood of AI-generated bug reports.",
    "why": "Maintainers of open projects face rising noise from AI-generated submissions, which can overwhelm review and reward processes.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sda0dc6110f",
@@ -74,7 +104,7 @@
    "summary": "OpenAI filed a countersuit accusing Apple of unlawfully pressuring vendors, after Apple sued OpenAI earlier this summer.",
    "why": "The legal fight between two major AI and platform companies could affect partnerships and vendor relationships across the ecosystem.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s6febf49b07",
@@ -146,7 +176,7 @@
    "summary": "Malicious GGUF language models hosted on Hugging Face carried hidden malware that reached about 2,400 victims, according to malspark's blog post.",
    "why": "Teams pulling open model files from public hubs need to verify sources and scan artifacts before loading them.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s4e825df2be",
@@ -397,63 +427,6 @@
    ],
    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia amid US efforts to keep AI chips out of China.",
    "why": "Shipment pauses in Southeast Asia could disrupt AI server supply chains and affect capacity planning for teams relying on Nvidia hardware.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc83866a1db",
-   "title": "Tracking Diseases Cured by AI",
-   "link": "https://diseasescuredbyai.com/",
-   "source": "Hacker News",
-   "published": "2026-11-26T17:16:41+00:00",
-   "topics": [
-    "Research"
-   ],
-   "summary": "A Hacker News post links to a site called Diseases Cured by AI that tracks diseases said to be cured by AI; the description gives no details.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sec74e9ba21",
-   "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-   "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-   "source": "TechCrunch",
-   "published": "2026-11-26T16:00:00+00:00",
-   "topics": [
-    "Funding"
-   ],
-   "summary": "TechCrunch argues that Grand Theft Auto VI's huge launch shows human craftsmanship can succeed, on the same day Anthropic entered the public market.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sff7c1d6266",
-   "title": "Come for the Games, Stay for the Community With GeForce NOW",
-   "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-   "source": "NVIDIA",
-   "published": "2026-11-26T14:00:22+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "NVIDIA's GFN Thursday post highlights GeForce NOW community members, ambassadors, and creators who share why they enjoy cloud gaming.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s02a0884347",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "source": "Hugging Face",
-   "published": "2026-11-26T11:37:17+00:00",
-   "topics": [
-    "Developer tools",
-    "Infrastructure"
-   ],
-   "summary": "Hugging Face has introduced a llama.cpp benchmark dashboard covering AMD Ryzen and Radeon hardware.",
-   "why": "Engineers running local LLM inference on AMD hardware can use it to compare llama.cpp performance across devices.",
    "related": [],
    "top": false
   }

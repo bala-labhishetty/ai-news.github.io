@@ -1,66 +1,5 @@
 {
  "stories": {
-  "s02a0884347": {
-   "id": "s02a0884347",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-11-26T11:37:17+00:00",
-   "description": "",
-   "related": [],
-   "summary": "Hugging Face has introduced a llama.cpp benchmark dashboard covering AMD Ryzen and Radeon hardware.",
-   "why": "Engineers running local LLM inference on AMD hardware can use it to compare llama.cpp performance across devices.",
-   "topics": [
-    "Developer tools",
-    "Infrastructure"
-   ]
-  },
-  "sff7c1d6266": {
-   "id": "sff7c1d6266",
-   "title": "Come for the Games, Stay for the Community With GeForce NOW",
-   "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-11-26T14:00:22+00:00",
-   "description": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own […]",
-   "related": [],
-   "summary": "NVIDIA's GFN Thursday post highlights GeForce NOW community members, ambassadors, and creators who share why they enjoy cloud gaming.",
-   "why": "",
-   "topics": [
-    "Products"
-   ]
-  },
-  "sec74e9ba21": {
-   "id": "sec74e9ba21",
-   "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-   "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-11-26T16:00:00+00:00",
-   "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-   "related": [],
-   "summary": "TechCrunch argues that Grand Theft Auto VI's huge launch shows human craftsmanship can succeed, on the same day Anthropic entered the public market.",
-   "why": "",
-   "topics": [
-    "Funding"
-   ]
-  },
-  "sc83866a1db": {
-   "id": "sc83866a1db",
-   "title": "Tracking Diseases Cured by AI",
-   "link": "https://diseasescuredbyai.com/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-11-26T17:16:41+00:00",
-   "description": "Article URL: https://diseasescuredbyai.com/ Comments URL: https://news.ycombinator.com/item?id=50657307 Points: 277 # Comments: 155",
-   "related": [],
-   "summary": "A Hacker News post links to a site called Diseases Cured by AI that tracks diseases said to be cured by AI; the description gives no details.",
-   "why": "",
-   "topics": [
-    "Research"
-   ]
-  },
   "sc881f1e711": {
    "id": "sc881f1e711",
    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -485,13 +424,41 @@
     "Enterprise",
     "Regulation"
    ]
+  },
+  "se32c8892af": {
+   "id": "se32c8892af",
+   "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+   "link": "https://pequalnp.com/pnp",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-29T13:43:04+00:00",
+   "description": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 88 # Comments: 83",
+   "related": [],
+   "summary": "A project called pequalnp.com crowdsources AI agents to attempt solving whether P equals NP, drawing discussion on Hacker News.",
+   "why": "The description gives only a link and discussion stats, with no details on method or results, so its practical significance is unclear.",
+   "topics": [
+    "Agents",
+    "Research"
+   ]
+  },
+  "sbd47087ce5": {
+   "id": "sbd47087ce5",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-29T15:36:00+00:00",
+   "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+   "related": [],
+   "summary": "Rocket, an Indian rival to Lovable and Replit backed by Accel and Salesforce Ventures, is shutting down after investors canceled a planned funding round.",
+   "why": "A vibe-coding rival losing its funding shows how fragile runway is for AI app-builder startups, a warning for vendor-risk planning.",
+   "topics": [
+    "Funding",
+    "Developer tools"
+   ]
   }
  },
  "seen": {
-  "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": "s02a0884347",
-  "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": "sff7c1d6266",
-  "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue": "sec74e9ba21",
-  "https://diseasescuredbyai.com": "sc83866a1db",
   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": "sc881f1e711",
   "https://janlukas.blog/posts/ai-self-hosting": "s19dd464158",
   "https://arxiv.org/abs/2611.33823": "s5f295f7079",
@@ -518,6 +485,8 @@
   "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": "s73f44d865d",
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": "s7441c59b50",
   "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things": "s6febf49b07",
-  "https://www.chosun.com/english/industry-en/2026/11/27/c4ujbf7forhgnajte4g27bs7jq": "sf3eda27a8b"
+  "https://www.chosun.com/english/industry-en/2026/11/27/c4ujbf7forhgnajte4g27bs7jq": "sf3eda27a8b",
+  "https://pequalnp.com/pnp": "se32c8892af",
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": "sbd47087ce5"
  }
 }

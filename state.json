@@ -1,37 +1,5 @@
 {
  "stories": {
-  "sceecf9e348": {
-   "id": "sceecf9e348",
-   "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-   "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-11-25T21:51:26+00:00",
-   "description": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
-   "related": [],
-   "summary": "Google filed a patent for 'My Channel,' a system for personalized, AI-generated video feeds and ads; the patent was rejected, though Google may appeal or resubmit.",
-   "why": "",
-   "topics": [
-    "Products",
-    "Research"
-   ]
-  },
-  "sf27e0de9d0": {
-   "id": "sf27e0de9d0",
-   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-11-25T22:44:32+00:00",
-   "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-   "related": [],
-   "summary": "S&P is considering lowering Nvidia's credit rating to AA-, the fourth-highest rating, citing governance and 'key man' risks.",
-   "why": "Credit rating pressure on a major AI chip supplier could affect its borrowing costs and signal investor concern about leadership dependence.",
-   "topics": [
-    "Funding",
-    "Enterprise"
-   ]
-  },
   "s5aa9e3310d": {
    "id": "s5aa9e3310d",
    "title": "Context Scaling: A New Frontier of AI Scaling",
@@ -4943,38 +4911,6 @@
     "Safety"
    ]
   },
-  "sdc69597abe": {
-   "id": "sdc69597abe",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-11-25T21:18:02+00:00",
-   "description": "https://archive.ph/pcUgy Comments URL: https://news.ycombinator.com/item?id=50647673 Points: 685 # Comments: 547",
-   "related": [],
-   "summary": "The New York Times reportedly warned photographers not to update Photoshop because of its AI features.",
-   "why": "Highlights enterprise and professional users weighing the risks of software updates that add AI features.",
-   "topics": [
-    "Products",
-    "Enterprise"
-   ]
-  },
-  "sc01600d416": {
-   "id": "sc01600d416",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "link": "https://huggingface.co/blog/training-swarms",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-11-26T00:00:00+00:00",
-   "description": "",
-   "related": [],
-   "summary": "A Hugging Face guide on how to build, train, and evaluate multi-agent systems.",
-   "why": "Offers a practical starting point for engineers designing multi-agent architectures, though the description gives no specifics on methods.",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ]
-  },
   "s2d7f8b4f84": {
    "id": "s2d7f8b4f84",
    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -5147,11 +5083,40 @@
     "Models",
     "Safety"
    ]
+  },
+  "s6febf49b07": {
+   "id": "s6febf49b07",
+   "title": "If AI takes every job who will buy things?",
+   "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-28T16:09:11+00:00",
+   "description": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 53 # Comments: 166",
+   "related": [],
+   "summary": "An essay asks who will buy goods if AI takes every job, and it drew discussion on Hacker News.",
+   "why": "",
+   "topics": [
+    "Research"
+   ]
+  },
+  "sf3eda27a8b": {
+   "id": "sf3eda27a8b",
+   "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+   "link": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-28T20:10:36+00:00",
+   "description": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 51 # Comments: 12",
+   "related": [],
+   "summary": "A Chosun report says Character.ai's bankruptcy process involves auctioning about 21 million users' private conversations.",
+   "why": "Shows how user chat data can become a sale asset in insolvency, raising data-handling and privacy questions for teams storing conversational data.",
+   "topics": [
+    "Enterprise",
+    "Regulation"
+   ]
   }
  },
  "seen": {
-  "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent": "sceecf9e348",
-  "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks": "sf27e0de9d0",
   "https://arxiv.org/abs/2611.33160": "s5aa9e3310d",
   "https://arxiv.org/abs/2611.33161": "s3965806fbc",
   "https://arxiv.org/abs/2611.33165": "sbe1cc5587b",
@@ -5460,8 +5425,6 @@
   "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": "s2464471310",
   "https://thesoapbox.email/archive/3": "sf21d906053",
   "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": "s4e825df2be",
-  "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": "sdc69597abe",
-  "https://huggingface.co/blog/training-swarms": "sc01600d416",
   "https://huggingface.co/blog/video-trainium3": "s2d7f8b4f84",
   "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant": "s6bac70b0e1",
   "https://github.com/skeeto/prospero": "s42792ea1ec",
@@ -5472,6 +5435,8 @@
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": "sda0dc6110f",
   "https://cs.stanford.edu/~knuth/moratorium.html": "s51e0eb9f79",
   "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": "s73f44d865d",
-  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": "s7441c59b50"
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": "s7441c59b50",
+  "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things": "s6febf49b07",
+  "https://www.chosun.com/english/industry-en/2026/11/27/c4ujbf7forhgnajte4g27bs7jq": "sf3eda27a8b"
  }
 }

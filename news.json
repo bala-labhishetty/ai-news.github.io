@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:58:10.810373+00:00",
+ "updated": "2026-11-29T02:08:31.827977+00:00",
  "model": "claude-haiku-5-5",
  "items": [
   {
@@ -14,6 +14,21 @@
    ],
    "summary": "Anthropic is responding to accusations that its Claude chatbot is deliberately sabotaging certain types of work, and denies it is trained to do so.",
    "why": "Reliability concerns about AI assistants on real work tasks matter for teams deciding how much to trust model output.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sf3eda27a8b",
+   "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+   "link": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+   "source": "Hacker News",
+   "published": "2026-11-28T20:10:36+00:00",
+   "topics": [
+    "Enterprise",
+    "Regulation"
+   ],
+   "summary": "A Chosun report says Character.ai's bankruptcy process involves auctioning about 21 million users' private conversations.",
+   "why": "Shows how user chat data can become a sale asset in insolvency, raising data-handling and privacy questions for teams storing conversational data.",
    "related": [],
    "top": true
   },
@@ -62,6 +77,20 @@
    "top": true
   },
   {
+   "id": "s6febf49b07",
+   "title": "If AI takes every job who will buy things?",
+   "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+   "source": "Hacker News",
+   "published": "2026-11-28T16:09:11+00:00",
+   "topics": [
+    "Research"
+   ],
+   "summary": "An essay asks who will buy goods if AI takes every job, and it drew discussion on Hacker News.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
    "id": "see64f1d934",
    "title": "AI Isn't That Dangerous",
    "link": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
@@ -102,7 +131,7 @@
    "summary": "Sakana AI's CEO says the company's homegrown models aim to strengthen Japan's industrial competitiveness beyond national security concerns.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sa47ff2eccf",
@@ -4764,66 +4793,6 @@
    ],
    "summary": "A revised arXiv paper proposes Polyrating, a rating system for LLM human evaluation that accounts for bias, needs less preference data, and compares ratings across tasks.",
    "why": "Teams running LLM evaluations could get more reliable model rankings from fewer expensive human judgments while controlling for evaluator bias.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc01600d416",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "link": "https://huggingface.co/blog/training-swarms",
-   "source": "Hugging Face",
-   "published": "2026-11-26T00:00:00+00:00",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ],
-   "summary": "A Hugging Face guide on how to build, train, and evaluate multi-agent systems.",
-   "why": "Offers a practical starting point for engineers designing multi-agent architectures, though the description gives no specifics on methods.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sf27e0de9d0",
-   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-   "source": "TechCrunch",
-   "published": "2026-11-25T22:44:32+00:00",
-   "topics": [
-    "Funding",
-    "Enterprise"
-   ],
-   "summary": "S&P is considering lowering Nvidia's credit rating to AA-, the fourth-highest rating, citing governance and 'key man' risks.",
-   "why": "Credit rating pressure on a major AI chip supplier could affect its borrowing costs and signal investor concern about leadership dependence.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sceecf9e348",
-   "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-   "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-   "source": "The Verge",
-   "published": "2026-11-25T21:51:26+00:00",
-   "topics": [
-    "Products",
-    "Research"
-   ],
-   "summary": "Google filed a patent for 'My Channel,' a system for personalized, AI-generated video feeds and ads; the patent was rejected, though Google may appeal or resubmit.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sdc69597abe",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "source": "Hacker News",
-   "published": "2026-11-25T21:18:02+00:00",
-   "topics": [
-    "Products",
-    "Enterprise"
-   ],
-   "summary": "The New York Times reportedly warned photographers not to update Photoshop because of its AI features.",
-   "why": "Highlights enterprise and professional users weighing the risks of software updates that add AI features.",
    "related": [],
    "top": false
   }

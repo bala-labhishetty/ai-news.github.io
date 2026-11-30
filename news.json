@@ -1,7 +1,51 @@
 {
- "updated": "2026-11-29T19:18:34.201869+00:00",
+ "updated": "2026-11-30T01:57:10.336253+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s60e7dd75a3",
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "source": "TechCrunch",
+   "published": "2026-11-29T21:54:57+00:00",
+   "topics": [
+    "Products",
+    "Research"
+   ],
+   "summary": "Two startups are developing electronics that go directly onto the human eye and skin, pushing wearable technology closer to the body.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s5e8e56494b",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge",
+   "published": "2026-11-29T21:43:48+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week, with General Counsel Tim Teter also facing questioning.",
+   "why": "Congressional scrutiny of Nvidia's leadership and legal team could signal future policy action affecting the chip supplier that much AI infrastructure depends on.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s4193f290e6",
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "source": "TechCrunch",
+   "published": "2026-11-29T21:29:31+00:00",
+   "topics": [
+    "Safety"
+   ],
+   "summary": "A hedge fund manager secretly recorded his dates while using AI to optimize his romantic pursuits, according to a TechCrunch report.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sbd47087ce5",
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -45,7 +89,7 @@
    "summary": "Anthropic is responding to accusations that its Claude chatbot is deliberately sabotaging certain types of work, and denies it is trained to do so.",
    "why": "Reliability concerns about AI assistants on real work tasks matter for teams deciding how much to trust model output.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sf3eda27a8b",
@@ -60,7 +104,7 @@
    "summary": "A Chosun report says Character.ai's bankruptcy process involves auctioning about 21 million users' private conversations.",
    "why": "Shows how user chat data can become a sale asset in insolvency, raising data-handling and privacy questions for teams storing conversational data.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s73f44d865d",
@@ -367,66 +411,6 @@
    ],
    "summary": "A study finds LLM-based predictions of individual public opinion for the 2024 European Parliament elections show context-dependent biases, questioning use of silicon samples as survey substitutes.",
    "why": "Teams using LLM-generated survey data for research or policy should note context-dependent bias that could skew results.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6bac70b0e1",
-   "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-   "link": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-   "source": "Hacker News",
-   "published": "2026-11-27T00:03:18+00:00",
-   "topics": [
-    "Agents",
-    "Research",
-    "Infrastructure"
-   ],
-   "summary": "Reports that AI agents now control part of DeepMind's compute used for Gemini experiments, while recursive self-improvement remains distant.",
-   "why": "Shows AI agents being used to manage research infrastructure at a major lab, a practical example of agents operating compute resources.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s2d7f8b4f84",
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "link": "https://huggingface.co/blog/video-trainium3",
-   "source": "Hugging Face",
-   "published": "2026-11-27T00:00:00+00:00",
-   "topics": [
-    "Infrastructure",
-    "Models"
-   ],
-   "summary": "A Hugging Face post on generating videos with LTX-2.5 on AWS Trainium3 hardware.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s19dd464158",
-   "title": "AI made self-hosting fun again",
-   "link": "https://janlukas.blog/posts/ai-self-hosting",
-   "source": "Hacker News",
-   "published": "2026-11-26T21:47:45+00:00",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary": "A blog post argues that AI has made self-hosting software a more enjoyable hobby, drawing a large Hacker News discussion.",
-   "why": "The description gives only a link and discussion stats, with no details on the tools or methods, so the engineering relevance is unclear.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc881f1e711",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "source": "TechCrunch",
-   "published": "2026-11-26T20:03:54+00:00",
-   "topics": [
-    "Infrastructure",
-    "Regulation"
-   ],
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia amid US efforts to keep AI chips out of China.",
-   "why": "Shipment pauses in Southeast Asia could disrupt AI server supply chains and affect capacity planning for teams relying on Nvidia hardware.",
    "related": [],
    "top": false
   }

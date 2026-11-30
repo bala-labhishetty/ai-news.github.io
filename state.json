@@ -1,36 +1,5 @@
 {
  "stories": {
-  "sc881f1e711": {
-   "id": "sc881f1e711",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-11-26T20:03:54+00:00",
-   "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-   "related": [],
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia amid US efforts to keep AI chips out of China.",
-   "why": "Shipment pauses in Southeast Asia could disrupt AI server supply chains and affect capacity planning for teams relying on Nvidia hardware.",
-   "topics": [
-    "Infrastructure",
-    "Regulation"
-   ]
-  },
-  "s19dd464158": {
-   "id": "s19dd464158",
-   "title": "AI made self-hosting fun again",
-   "link": "https://janlukas.blog/posts/ai-self-hosting",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-11-26T21:47:45+00:00",
-   "description": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 343 # Comments: 189",
-   "related": [],
-   "summary": "A blog post argues that AI has made self-hosting software a more enjoyable hobby, drawing a large Hacker News discussion.",
-   "why": "The description gives only a link and discussion stats, with no details on the tools or methods, so the engineering relevance is unclear.",
-   "topics": [
-    "Developer tools"
-   ]
-  },
   "s5f295f7079": {
    "id": "s5f295f7079",
    "title": "Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models",
@@ -219,39 +188,6 @@
    "topics": [
     "Enterprise",
     "Safety"
-   ]
-  },
-  "s2d7f8b4f84": {
-   "id": "s2d7f8b4f84",
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "link": "https://huggingface.co/blog/video-trainium3",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-11-27T00:00:00+00:00",
-   "description": "",
-   "related": [],
-   "summary": "A Hugging Face post on generating videos with LTX-2.5 on AWS Trainium3 hardware.",
-   "why": "",
-   "topics": [
-    "Infrastructure",
-    "Models"
-   ]
-  },
-  "s6bac70b0e1": {
-   "id": "s6bac70b0e1",
-   "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-   "link": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-11-27T00:03:18+00:00",
-   "description": "Article URL: https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/ Comments URL: https://news.ycombinator.com/item?id=50661218 Points: 56 # Comments: 28",
-   "related": [],
-   "summary": "Reports that AI agents now control part of DeepMind's compute used for Gemini experiments, while recursive self-improvement remains distant.",
-   "why": "Shows AI agents being used to manage research infrastructure at a major lab, a practical example of agents operating compute resources.",
-   "topics": [
-    "Agents",
-    "Research",
-    "Infrastructure"
    ]
   },
   "s42792ea1ec": {
@@ -456,11 +392,56 @@
     "Funding",
     "Developer tools"
    ]
+  },
+  "s4193f290e6": {
+   "id": "s4193f290e6",
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-29T21:29:31+00:00",
+   "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+   "related": [],
+   "summary": "A hedge fund manager secretly recorded his dates while using AI to optimize his romantic pursuits, according to a TechCrunch report.",
+   "why": "",
+   "topics": [
+    "Safety"
+   ]
+  },
+  "s5e8e56494b": {
+   "id": "s5e8e56494b",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-29T21:43:48+00:00",
+   "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+   "related": [],
+   "summary": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week, with General Counsel Tim Teter also facing questioning.",
+   "why": "Congressional scrutiny of Nvidia's leadership and legal team could signal future policy action affecting the chip supplier that much AI infrastructure depends on.",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ]
+  },
+  "s60e7dd75a3": {
+   "id": "s60e7dd75a3",
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-29T21:54:57+00:00",
+   "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "related": [],
+   "summary": "Two startups are developing electronics that go directly onto the human eye and skin, pushing wearable technology closer to the body.",
+   "why": "",
+   "topics": [
+    "Products",
+    "Research"
+   ]
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": "sc881f1e711",
-  "https://janlukas.blog/posts/ai-self-hosting": "s19dd464158",
   "https://arxiv.org/abs/2611.33823": "s5f295f7079",
   "https://arxiv.org/abs/2607.19355": "sb476751966",
   "https://arxiv.org/abs/2611.28202": "s50bbe0428a",
@@ -473,8 +454,6 @@
   "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": "s2464471310",
   "https://thesoapbox.email/archive/3": "sf21d906053",
   "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": "s4e825df2be",
-  "https://huggingface.co/blog/video-trainium3": "s2d7f8b4f84",
-  "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant": "s6bac70b0e1",
   "https://github.com/skeeto/prospero": "s42792ea1ec",
   "https://malspark.com/blog/malicious-gguf-models-hugging-face": "sa47ff2eccf",
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security": "s3973f080fe",
@@ -487,6 +466,9 @@
   "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things": "s6febf49b07",
   "https://www.chosun.com/english/industry-en/2026/11/27/c4ujbf7forhgnajte4g27bs7jq": "sf3eda27a8b",
   "https://pequalnp.com/pnp": "se32c8892af",
-  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": "sbd47087ce5"
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": "sbd47087ce5",
+  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates": "s4193f290e6",
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": "s5e8e56494b",
+  "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body": "s60e7dd75a3"
  }
 }

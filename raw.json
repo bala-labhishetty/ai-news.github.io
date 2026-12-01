@@ -1,7 +1,287 @@
 {
- "updated": "2026-11-30T11:42:34.751171+00:00",
+ "updated": "2026-12-01T02:16:49.714819+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "GPT-6 Astra sabotages AI safety efforts",
+   "link": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-01T00:22:15+00:00",
+   "description": "Article URL: https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/ Comments URL: https://news.ycombinator.com/item?id=50708911 Points: 83 # Comments: 31"
+  },
+  {
+   "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+   "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-11-30T23:29:26+00:00",
+   "description": "\"We made our accounting folks extremely ecstatic.\""
+  },
+  {
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T23:06:28+00:00",
+   "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]"
+  },
+  {
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-11-30T22:15:02+00:00",
+   "description": ""
+  },
+  {
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T21:17:40+00:00",
+   "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+  },
+  {
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T20:32:52+00:00",
+   "description": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]"
+  },
+  {
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-11-30T20:13:36+00:00",
+   "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
+  },
+  {
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T20:09:28+00:00",
+   "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+  },
+  {
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "link": "https://www.crowdgpt.net/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-30T19:48:01+00:00",
+   "description": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 307 # Comments: 118"
+  },
+  {
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T19:14:07+00:00",
+   "description": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]"
+  },
+  {
+   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-11-30T18:55:54+00:00",
+   "description": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation."
+  },
+  {
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-11-30T18:19:07+00:00",
+   "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…"
+  },
+  {
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-30T18:11:45+00:00",
+   "description": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 174 # Comments: 159"
+  },
+  {
+   "title": "How agents are reshaping software engineering",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-11-30T17:00:00+00:00",
+   "description": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+  },
+  {
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T17:00:00+00:00",
+   "description": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+  },
+  {
+   "title": "Google backtracks on controversial AI training policy",
+   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T16:44:41+00:00",
+   "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+  },
+  {
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-11-30T16:40:30+00:00",
+   "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…"
+  },
+  {
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "link": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-11-30T16:17:39+00:00",
+   "description": ""
+  },
+  {
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T16:15:45+00:00",
+   "description": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+  },
+  {
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T15:59:45+00:00",
+   "description": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+  },
+  {
+   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T15:45:19+00:00",
+   "description": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+  },
+  {
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T15:15:41+00:00",
+   "description": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]"
+  },
+  {
+   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T15:10:04+00:00",
+   "description": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]"
+  },
+  {
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-11-30T15:10:01+00:00",
+   "description": ""
+  },
+  {
+   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+   "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T15:05:53+00:00",
+   "description": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
+  },
+  {
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T15:03:11+00:00",
+   "description": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]"
+  },
+  {
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-11-30T15:00:00+00:00",
+   "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
+   "title": "This startup uses AI to predict building and bridge collapses from space",
+   "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T14:23:06+00:00",
+   "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
+  },
+  {
+   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T14:11:43+00:00",
+   "description": "The eight-month-old startup raised a $200 million Series A led by Coatue."
+  },
+  {
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "link": "https://huggingface.co/blog/nvidia/autofa",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-11-30T13:56:10+00:00",
+   "description": ""
+  },
+  {
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T13:47:50+00:00",
+   "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
+  },
+  {
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T13:14:30+00:00",
+   "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]"
+  },
+  {
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "link": "https://weights-as-code.pages.dev/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-30T13:00:19+00:00",
+   "description": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 483 # Comments: 159"
+  },
+  {
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-11-30T13:00:00+00:00",
+   "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…"
+  },
+  {
+   "title": "AI is now smarter than me",
+   "link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-30T12:56:40+00:00",
+   "description": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 203 # Comments: 216"
+  },
   {
    "title": "Edge AI in wonderland",
    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
@@ -17,6 +297,14 @@
    "category": "Industry",
    "published": "2026-11-30T10:00:00+00:00",
    "description": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
+  },
+  {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "link": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-11-30T08:00:00+00:00",
+   "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
   },
   {
    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
@@ -2113,294 +2401,6 @@
    "category": "Research",
    "published": "2026-11-30T05:00:00+00:00",
    "description": "arXiv:2611.35765v1 Announce Type: cross Abstract: The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive sequentially, and users cannot be expected to repeatedly evaluate different attempts at the same task. A common approach is to adapt memories or skills in the agent harness while keeping model parameters fixed. Parameter-based learning provides another promising direction, yet how to effectively train models from such single-feedback deployment experience remains under-explored. In this paper, we study this problem and introduce DEAL, an executable testbed with related task streams in "
-  },
-  {
-   "title": "The Butterfly Effect of Language-Specific Components in Multilingual Vision-Language Models",
-   "link": "https://arxiv.org/abs/2611.35792",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35792v1 Announce Type: cross Abstract: Multilingual vision-language models exhibit cross-lingual disparities in hallucination, even when the image and question semantics remain unchanged. We hypothesize that small language-dependent deviations in hidden states accumulate during autoregressive decoding, progressively weakening visual grounding. Motivated by this butterfly effect, we propose Multilingual Visually Protected Language-Residual Steering (MVP-Steer), a training-free method that applies lightweight hidden-state corrections throughout generation. We decompose hidden representations into language centroids, cross-lingually shared semantics, visually sensitive components, and language-dependent residuals. During decoding, we selectively attenuate non-shared residuals while"
-  },
-  {
-   "title": "EvoKIE: A Co-Evolutionary Framework for Document Key Information Extraction",
-   "link": "https://arxiv.org/abs/2611.35795",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35795v1 Announce Type: cross Abstract: Document key information extraction (KIE) at enterprise scale demands accurate and scalable processing across diverse layouts. Many existing methods group documents by layout and reuse group-specific extraction programs to accommodate this diversity while enabling efficient extraction. However, predefined grouping criteria may not support both reliable routing and program reuse, limiting extraction accuracy. We propose EvoKIE, a co-evolutionary KIE framework that jointly refines document grouping, the router, and extraction programs. First, the framework uses routing and extraction failures to refine group boundaries, allowing document grouping to adapt to the performance of the router and extraction programs. Second, an agentic module opti"
-  },
-  {
-   "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
-   "link": "https://arxiv.org/abs/2611.35800",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35800v1 Announce Type: cross Abstract: Executing natural language (NL) test cases directly on graphical user interfaces (GUIs) with large language model (LLM) agents can reduce the cost of developing and maintaining test scripts. However, existing approaches use relatively general-purpose agent architectures, limiting their ability to exploit differences between LLMs across testing capabilities. We address this limitation with a five-agent framework that decomposes GUI test execution into specialized agents and enables capability-specific LLM assignment based on measured performance for each task. To obtain reliable capability measurements, we introduce verified interaction with context replacement, which detects silent interaction failures and prevents corrupted GUI states from"
-  },
-  {
-   "title": "A 360 Vision Dataset for Two-Wheeler-Centric Autonomous Driving in Mixed Traffic",
-   "link": "https://arxiv.org/abs/2611.35802",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35802v1 Announce Type: cross Abstract: A scooter observes traffic from a low viewpoint that tilts through turns, with nearby road users visible beside and behind the rider. We introduce Indi2Go, a dataset of Indian mixed traffic collected from an electric scooter equipped with six calibrated external RGB cameras covering the front, sides, and rear. From approximately nine hours of raw recordings, we curate 1,080 scenes from 69 independent recordings, comprising 59,657 timestamped six-camera keyframes and 1.43 million images including intermediate sweeps. The dataset pairs these observations with camera calibration, timestamped ego poses estimated from GPS, IMU, and visual--inertial odometry, and recording-disjoint training, validation, and test splits. On 1,736 test windows from"
-  },
-  {
-   "title": "Frequency-Aware Text-to-Motion Generation",
-   "link": "https://arxiv.org/abs/2611.35805",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35805v1 Announce Type: cross Abstract: Diffusion-based generative models have achieved significant progress in 3D human motion generation, enabling the synthesis of increasingly realistic and semantically coherent motions from natural language descriptions. Human motion exhibits rich frequency characteristics: low-frequency components capture slowly varying global motion structures, while higher-frequency components encode rapid and fine-grained motion variations. However, existing approaches primarily operate on spatio-temporal representations, leaving these characteristics largely implicit, which may limit their ability to capture the dynamics and expressive variations of human motions. In this work, we introduce frequency information into a skeleton-structured latent diffusio"
-  },
-  {
-   "title": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking",
-   "link": "https://arxiv.org/abs/2611.35808",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35808v1 Announce Type: cross Abstract: Human--humanoid collaborative carrying requires establishing contact for lifting, maintaining it during carrying, and releasing it after placing. Existing approaches either rely on model-based pipelines with hand-crafted subtasks and per-subtask contact constraints, or learn only lifting or carrying with pre-established robot--object contact. To enable lifting--carrying--placing behavior from an initially unheld object without hand-crafted subtasks, we propose COACT, a contact-guided motion tracking framework that learns a single policy from human--object--human demonstrations, with demonstrated contact as explicit guidance for both retargeting and policy learning. We first introduce COACT-Retarget, a contact-guided dynamic retargeting meth"
-  },
-  {
-   "title": "CulSTAR: Mitigating Cultural Drift through Dynamic Cultural Memory and Stage-Aware Reinforcement",
-   "link": "https://arxiv.org/abs/2611.35818",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35818v1 Announce Type: cross Abstract: Large language models (LLMs) may weaken or contradict previously established cultural constraints during multi-turn interactions, a phenomenon we call cultural drift. We introduce CulSTAR, which combines Dynamic Cultural Memory with stage-aware reinforcement learning to supervise memory updates, evidence acquisition, reflection, and revision. We also introduce CultureConverse-Long, a multilingual benchmark with conversations of up to 20 turns, and an anchor-based evaluation of constraint maintenance and violation. Despite training only on short conversations with reference memory, CulSTAR improves response quality and cultural consistency over base models across three LLM backbones in English and native-language interactions. Gains reach 26"
-  },
-  {
-   "title": "The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated Algorithm Design",
-   "link": "https://arxiv.org/abs/2611.35819",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35819v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly used to design black-box optimisation algorithms automatically (LLM-driven automated algorithm design, LLM-AAD). Selected by scores on training benchmarks, many of which place optima at or near the search-box centre, do LLM-AAD optimisers develop a centre or origin bias? Using K\\r{u}dela's shift-ratio test and the BIAS toolbox, we screen 330 published LLM-generated algorithms from six sources, flagging 1.9% (6/312) at $D=5$ and 1.8% (5/276) at $D=10$. A controlled LLaMEA experiment then varies only the training benchmark: with unshifted functions (optima near the origin), 5/20 final algorithms are flagged at $D=10$ vs. 0/20 with randomly shifted functions (exploratory; Holm-corrected $p=0.094$)."
-  },
-  {
-   "title": "Multimodal Generative Quantum Circuit Optimization with Verifier-Guided Reinforcement Learning",
-   "link": "https://arxiv.org/abs/2611.35822",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35822v1 Announce Type: cross Abstract: Quantum circuit optimization replaces a circuit with an equivalent one using fewer costly operations: two-qubit gates, which dominate error on noisy hardware, and non-Clifford $T$ gates, which dominate fault-tolerant overhead. We formulate this task as graph-conditioned sequence-to-sequence generation and introduce \\method{} (Graph-Augmented Fusion Transformer for Quantum circuit optimization), a multimodal GNN-Transformer that jointly encodes a source circuit's gate-token sequence and simplified ZX diagram in a Transformer encoder and autoregressively generates an optimized circuit. The model is first pretrained by supervised learning on millions of verified triples of a random source circuit, its simplified ZX diagram, and a target circui"
-  },
-  {
-   "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
-   "link": "https://arxiv.org/abs/2611.35882",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35882v1 Announce Type: cross Abstract: Large language models have been proposed as \"silicon samples\" -- synthetic respondents that stand in for human participants in survey and psychometric research. Existing approaches mostly prompt a model with a persona description and read back answers, which we show reproduces human factor structure only weakly. Instead, we keep an instruction-tuned model frozen and train a soft prefix and low-rank adapters that inject a continuous five-dimensional Big Five latent score estimated from human data. We read each Likert response directly from the model's next-token digit logits, and we build a synthetic population by sampling latents from the empirical covariance of human factor scores. The resulting silicon population attains fair factor congr"
-  },
-  {
-   "title": "Why Does Deepfake Detection Fail in the Real World? A Comprehensive Study and Dataset",
-   "link": "https://arxiv.org/abs/2611.35896",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35896v1 Announce Type: cross Abstract: The rapid evolution of deepfake technologies, particularly with the emergence of advanced AIGC models, erodes digital trust and is even weaponized for fraud and harassment. Although state-of-the-art detectors report high detection accuracy, they often fail in many real-world scenarios. This failure stems from a fundamental disconnect between controlled laboratory datasets and the ``in-the-wild'' characteristics of online content. To dissect this failure, we conduct a comprehensive study of real-world deepfakes. We present {DeepFake-MIX}, a comprehensive and challenging benchmark curated from 50,000+ video clips. The dataset uniquely incorporates: 1) content from major social platforms (TikTok, YouTube, etc.) with native disturbances, and 2)"
-  },
-  {
-   "title": "Did You Get the Reasoning You Paid For? Reference-Free Effort Auditing for LLM APIs via Pairwise Exchangeability",
-   "link": "https://arxiv.org/abs/2611.35912",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35912v1 Announce Type: cross Abstract: Reasoning effort is a metered service term in LLM APIs. Higher effort increases reasoning token counts and charges. When requests pass through a third-party API relay, the relay can rewrite the effort parameter and alter usage fields, so users cannot tell whether the paid effort was executed. Existing audits only verify model identity, leaving reasoning effort auditing unexplored. We propose SWAP (Sequential Without-reference effort Auditing via Pairwise exchangeability), the first effort auditing framework for black-box LLM APIs. SWAP tests exchangeability with cheating as the null hypothesis. The same problem is submitted to the relay at the paid effort and a lower control effort in random order. If the relay downgrades the paid effort, b"
-  },
-  {
-   "title": "MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers",
-   "link": "https://arxiv.org/abs/2611.35948",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35948v1 Announce Type: cross Abstract: Agentic systems increasingly delegate database access to Model Context Protocol (MCP) servers that execute model-directed Structured Query Language (SQL) using long-lived credentials. Although the database can authenticate the credential, it cannot determine whether an operation matches the issuing process's role. We study 254 public database MCP servers, covering 93.4% of the SQL-backed subset in two ecosystem corpora. We find that 81.5% request authority beyond the operation classes evident in their implementations, while 18.1% expose hardcoded credentials. An executable attack demonstrates how adversarial context can convert this excess authority into a destructive yet authenticated database operation. We present MAP (MCP-Aware Privilege"
-  },
-  {
-   "title": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
-   "link": "https://arxiv.org/abs/2611.35977",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35977v1 Announce Type: cross Abstract: A deployed system meets new parts, objects, and domains faster than they can be labeled and trained for. Naturally, few-shot segmentation lends itself as a solution: the target is specified at inference time from a few annotated images instead. Since the emergence of vision foundation models, frozen features carry this setting untrained, leaving one question: how to turn them into a mask. INSID3 partitions the query, fixing the mask's granularity before the support is seen; FROST drops the partition and scores every token by a density ratio, reaching the resolution of the feature grid, only to fix the decision at the Bayes zero of an equal class prior. We measure what that constant costs: on an unchanged score field, the best per-episode cu"
-  },
-  {
-   "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
-   "link": "https://arxiv.org/abs/2611.35981",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35981v1 Announce Type: cross Abstract: Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context can become inconsistent across handoffs, limiting fine-grained collaboration within an unfinished objective. We introduce STAGE, an execution framework built on global-local coordination and selective context retention. The VLM planner specifies stages based on observed task progress, each defined by a fixed instruction and a completion criterion. It determines whether to continue the current stage, advance to a new stage, or initiate a recovery s"
-  },
-  {
-   "title": "EPR-NF: Simulation-Free Learning of Non-Equilibrium Energy Landscapes with Self-Bootstrapping Normalizing Flows",
-   "link": "https://arxiv.org/abs/2611.35996",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.35996v1 Announce Type: cross Abstract: The non-equilibrium landscape $U=-D\\log p_{\\mathrm{ss}}$ provides a global characterization and a stability measure of a stochastic dynamical system. However, numerical construction of the landscape itself is challenging for high dimensional systems. Based on previously designed EPR-Net formulation, which learns the landscape by a force projection strategy through the entropy production rate (EPR) variational principle, we introduce EPR-NF, a self-bootstrapping normalizing-flow method that learns from a prescribed drift without precomputed stationary trajectories. In EPR-NF, a single normalized density model represents the landscape, generates training samples, and provides the spatial derivatives required by the governing equation. Better "
-  },
-  {
-   "title": "Principled Data Generation for MetaBBO via Active Task Selection",
-   "link": "https://arxiv.org/abs/2611.36019",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36019v1 Announce Type: cross Abstract: Meta-Black-Box Optimization (MetaBBO) aims to acquire generalized optimization strategies by training on extensive sets of functions. While traditional approaches predominantly rely on fixed benchmarks, recent efforts have shifted towards maximizing landscape diversity to broaden training distribution coverage. However, we identify a critical Diversity-Quality Gap: Simply increasing landscape variety often yields tasks that are misaligned with the agent's evolving capabilities. To address this, we propose Hierarchical Active Task Selection (HATS), a principled framework that constructs an automated curriculum based on the agent's potential for improvement. HATS introduces a regret-based utility metric measuring the performance gap between t"
-  },
-  {
-   "title": "A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal",
-   "link": "https://arxiv.org/abs/2611.36044",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36044v1 Announce Type: cross Abstract: Causal attention must prevent future tokens from influencing earlier predictions, including during parallel training and prompt prefill. Its cost grows quadratically with sequence length, making lower-precision arithmetic an attractive way to accelerate these computations. MXFP8 enables fast eight-bit matrix products on NVIDIA Blackwell GPUs, but sharing quantization scales across tokens can break causality. In Transformer Engine's stock MXFP8 attention, a masked future token can change how an earlier value is rounded and alter an earlier prediction. We demonstrate this dependency in released language models and present a causal attention kernel that removes it. Within value blocks containing both visible and future tokens, our kernel uses "
-  },
-  {
-   "title": "CORE: Cayley-Parameterized Rotating Embeddings for Object Discovery",
-   "link": "https://arxiv.org/abs/2611.36056",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36056v1 Announce Type: cross Abstract: Inspired by the brain's use of neural synchrony for object binding, synchrony-based neural networks provide a promising framework for Object-Centric Learning (OCL). Recent architectures such as Rotating Features (RF) extend synchrony-based representations beyond 2D complex-valued activations by modeling features as \\(n\\)-dimensional vectors on a hypersphere. However, RF induces phase shifts through additive latent biases. From a geometric perspective, these biases correspond to translations in feature space, which can alter feature magnitudes and entangle phase-based object affiliation with magnitude-based semantic strength. We propose CORE (Cayley-Orthogonal Rotating Embeddings), a geometry-preserving extension of RF that replaces additive"
-  },
-  {
-   "title": "Simplicity is Enough: ReAct Agents for Prompt Optimization",
-   "link": "https://arxiv.org/abs/2611.36061",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36061v1 Announce Type: cross Abstract: Prompt optimization has recently been approached with increasingly specialized search procedures and evolutionary frameworks. In this work, we ask whether such complexity is necessary to achieve competitive performance. We introduce ReAPO (ReAct Agents for Prompt Optimization), a lightweight framework that casts prompt optimization as an agentic process built around a ReAct loop augmented with evaluation and reflection tools. Rather than relying on bespoke optimization machinery, ReAPO iteratively refines prompts through error analysis, reflective reasoning, and validation against the optimization objective. We evaluate ReAPO on several established benchmarks spanning multi-hop question answering, mathematical reasoning, fact verification, "
-  },
-  {
-   "title": "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction",
-   "link": "https://arxiv.org/abs/2611.36076",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36076v1 Announce Type: cross Abstract: Maintaining manufacturing machines is costly and hard to schedule: operators must reserve a maintenance window, procure replacement parts, and decide which machine to service first. Data-driven remaining-useful-life (RUL) estimation predicts when a machine will fail and enables planning ahead, yet it requires run-to-failure histories that production assets rarely provide. Preventive maintenance truncates degradation before failure, and industrial fleets are small, so labeled degradation data remain scarce at any single site. Recent studies therefore repurpose time-series foundation models for prognostics, while pretraining on degradation processes remains largely unexplored. This paper presents RULix, a prognostic foundation model pretraine"
-  },
-  {
-   "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
-   "link": "https://arxiv.org/abs/2611.36077",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36077v1 Announce Type: cross Abstract: Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requiring fully annotated support sets that share the same distribution as the test queries. In open-world applications, this ideal condition is frequently violated, leading to a critical yet underexplored challenge: the inherent ``imperfection'' of available support data. To bridge this gap, we formalize a novel and practical ICL setting termed Hybrid-Context ICL (HC-ICL), which constructs a heterogeneous support set by integrating"
-  },
-  {
-   "title": "The Target Betrays the Trigger: Defending Multivariate Time-Series Forecasters Against Backdoor Attacks",
-   "link": "https://arxiv.org/abs/2611.36079",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36079v1 Announce Type: cross Abstract: Training-data backdoors make multivariate time-series forecasters produce attacker-chosen futures whenever the input contains a trigger, while preserving ordinary forecasting accuracy. Existing defences assume clean reference data, class labels, attack knowledge, or a trained model, none of which a forecasting-data trainer may have. We observe that the attacker must supply training supervision from which the victim can learn the trigger-dependent forecast. In the published attacks we study, this supervision leaves target-side evidence that exceeds phase-matched natural dynamics, and it continues to do so when an adaptive attacker diversifies individual target shapes. \\textsc{SafeTime} tests candidate target intervals against same-phase natu"
-  },
-  {
-   "title": "Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning",
-   "link": "https://arxiv.org/abs/2611.36124",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36124v1 Announce Type: cross Abstract: General-purpose embodied AI systems are increasingly expected to interpret multimodal instructions and perform fine-grained physical tasks. However, many manipulation benchmarks provide limited support for jointly evaluating procedural correctness, local geometric sensitivity, and human-guided correction. We propose origami as a benchmark based on real images for procedural state-transition reasoning. Origami requires precise operations such as tucking, inserting, reversing, and folding overlapping layers, making it a focused domain for studying physical state transitions. We introduce OrigamiTrace, a dataset of step-by-step folding images, textual entries, and difficulty annotations, and define two tasks, i.e., autonomous state transitions"
-  },
-  {
-   "title": "Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations",
-   "link": "https://arxiv.org/abs/2611.36126",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36126v1 Announce Type: cross Abstract: Model predictions can be sensitive to small, unrelated variations in the input, which questions the reliability of the model. Randomized smoothing provides robustness guarantees against small, adversarial perturbations, giving a certifiably robust predictor for such perturbations. However, these perturbations are applied across all directions of the ambient space, irrespective of the underlying data manifold. Consequently, its guarantees largely cover perturbations of the input that are not seen in reality rather than semantically meaningful variations in the data. To address this, we introduce \\textbf{Randomized Manifold Smoothing}, which adapts the smoothing distribution to local data geometry by shaping Gaussian perturbations along princ"
-  },
-  {
-   "title": "Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models",
-   "link": "https://arxiv.org/abs/2611.36163",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36163v1 Announce Type: cross Abstract: Vision-Language Models (VLMs) excel at visual understanding, but still struggle to reason reliably about spatial relationships. Models may capture relevant visual cues while failing to organize them into a coherent spatial representation, limiting their ability to reason reliably about spatial structure. To address this, we propose Constella, a post-training framework that strengthens spatial reasoning through configurational binding. Constella first constructs a privileged teacher context with a joint spatial view and correspondence-aware attention, which organizes local object evidence within a shared spatial frame. It then transfers this capability to the student through on-policy self-distillation, enabling the model to internalize the "
-  },
-  {
-   "title": "SBERT-InterpEVAL: A Semantic Evaluation Framework for Large Language Models in Fine-Grained Mental Health Topic Classification",
-   "link": "https://arxiv.org/abs/2611.36170",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36170v1 Announce Type: cross Abstract: It is estimated that 46% of EU citizens experienced psychosocial issues in 2023, highlighting the need for scalable tools to support mental healthcare. Natural language processing can assist clinicians by automatically analyzing users' written expressions, enabling diagnosis and longitudinal monitoring. While prior research has focused on fine-tuning language models to identify specific mental health conditions (e.g., anxiety or depression), it remains unclear whether domain-adapted models generalize to fine-grained classification of diverse mental health topics, including conditions, causes, and symptoms, compared with their general-domain counterparts. This challenge is compounded by the scarcity of richly annotated datasets and the lack "
-  },
-  {
-   "title": "TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting",
-   "link": "https://arxiv.org/abs/2611.36174",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36174v1 Announce Type: cross Abstract: Forecasting systems increasingly let LLMs write programs and revise them from validation feedback, a loop of recursive self-improvement (RSI). We introduce TS-RSI, a pre-registered testbed on long-term time series forecasting that pairs every loop with a trivial competitor encoding the same structure by hand. TS-RSI-Code uses one LLM-written program per dataset as a feature generator for a ridge correction to a closed-form CycleNet-style learner, with gap-matched fitting and a per-horizon fallback against drift. Relative to the CycleNet cycle, it lowers error by 14-27% on the held-out PEMS datasets and costs at most 1% on the other held-out datasets. The PEMS gain is a weekly cycle: choosing a daily or weekly cycle on validation does at lea"
-  },
-  {
-   "title": "Edit2MeshGS: Bridging 3D Scene Editing and Mesh Reconstruction with 2D Gaussian Splatting",
-   "link": "https://arxiv.org/abs/2611.36186",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36186v1 Announce Type: cross Abstract: 3D scene editing transforms source scenes into target scenes according to instructions. However, existing Gaussian Splatting-based scene editing methods degrade scene geometry and leave source structures behind, failing to achieve both high-fidelity editing and reliable mesh reconstruction. Therefore, we propose Edit2MeshGS, a framework that achieves both high-fidelity 3D scene editing and reliable mesh reconstruction. The framework uses shared conditioning to guide a diffusion-based editing model toward the intended editing direction, achieving high-fidelity editing. Meanwhile, geometric constraints are introduced during scene optimization to mitigate geometric degradation. Semantic Transition Pruning (STP) is further proposed to model the"
-  },
-  {
-   "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
-   "link": "https://arxiv.org/abs/2611.36206",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36206v1 Announce Type: cross Abstract: Reliable 3D scenes provide a foundation for interactive experiences and embodied simulation. Coding agents offer a flexible way to build and edit these scenes through executable programs that describe geometry, appearance, and layout. These tasks, however, require not only executable code and convincing renderings, but also coherent layouts and physically plausible object relationships. Assessing these requirements is challenging, since spatial relationships are complex and meshes are often not clearly grouped into objects. We introduce ReWorldBench, a benchmark for code-based reconstruction and editing of realistic 3D scenes. First, we construct a dataset using a multi-agent pipeline for reference-image analysis and a three-stage workflow "
-  },
-  {
-   "title": "InfoSceneBench: Benchmarking Joint Constraint Satisfaction in Information-Rich Image Generation",
-   "link": "https://arxiv.org/abs/2611.36216",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36216v1 Announce Type: cross Abstract: Generating information-rich images---such as posters, flowcharts, and technical diagrams---requires text-to-image models to render specified text accurately, bind visual attributes to the intended elements, follow prescribed layouts, and ensure that labels, values, and other scene elements preserve their intended associations and logical relationships. Existing benchmarks typically assess text rendering separately from attribute binding and layout, while more comprehensive assessments have largely focused on specific domains, such as commercial design. However, whether models can jointly satisfy these requirements across diverse information-rich scenes remains insufficiently evaluated. To address this gap, we introduce \\textbf{InfoSceneBenc"
-  },
-  {
-   "title": "Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling",
-   "link": "https://arxiv.org/abs/2611.36219",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36219v1 Announce Type: cross Abstract: World Action Models (WAMs) have attracted increasing attention for their ability to jointly model robot actions and their visual consequences. However, their substantial computational and memory demands hinder efficient deployment. Existing acceleration strategies primarily focus on step distillation, feature reuse, and token pruning, with less attention to the parameter efficiency of the underlying architecture. In this paper, we propose Looped-WAM, a parameter-efficient WAM built on a looped Transformer architecture that shares block parameters across recurrent iterations. Looped-WAM matches the performance of larger models with fewer parameters and a smaller memory footprint, while allowing test-time computation to be adjusted through re"
-  },
-  {
-   "title": "ARCH3D: Agentic Reconstruction of hierarCHical 3D building models",
-   "link": "https://arxiv.org/abs/2611.36220",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36220v1 Announce Type: cross Abstract: We introduce ARCH3D, a new method for generating hierarchical geometric 3D models of buildings from photographs using an AI agent. Our work is motivated by the increasing focus on recycling materials and repurposing rather than demolishing buildings. Both recycling and repurposing require semantically rich and geometrically accurate building models to assess the types and quantities of structural elements. Purely visual representations, such as those produced by Neural Radiance Fields (NeRFs) or 3D Gaussian Splatting, and 3D surface reconstructions, such as polygonal meshes produced by methods like NeuS, do not inherently provide this information. Our method uses the agent's ability to interpret photographs and recognize individual objects."
-  },
-  {
-   "title": "Energy Efficient End-to-End MIMO Wireless Autoencoder based on Spatio-Temporal Projection",
-   "link": "https://arxiv.org/abs/2611.36223",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36223v1 Announce Type: cross Abstract: End-to-end wireless autoencoders have emerged as a promising method for AI-native wireless interfaces. However, a major challenge is their scalability and energy efficiency for spatially multiplexed MIMO communications. In this paper, we propose the design of a neural wireless autoencoder based on spatio-temporal expanded projection that decouples spatial and temporal processing. By decoupling the spatial and temporal domain processing, the neural receiver achieves better performance for a multiplexed channel with implicit cross-antenna correlation caused by the interleaving of the encoded bitwords. For example, for 4x4 MIMO and a 16-symbol non-uniform constellation, the model achieves an SNR gain of 2.2~dB compared to the equivalent dense "
-  },
-  {
-   "title": "Proxy-Manifold-Guided Denoising for Training-Free Adaptation of VLMs",
-   "link": "https://arxiv.org/abs/2611.36237",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36237v1 Announce Type: cross Abstract: In spite of its name, source-free domain adaptation (SFDA) is not entirely source-free. Although source data remains inaccessible during adaptation, existing methods require a task-specific source-trained model. Recent SFDA approaches increasingly employ VLMs to guide adaptation. Despite outperforming conventional approaches, VLM-guided methods exhibit limited variation in target-domain accuracy across various source-domain initializations. This motivates improving the VLM guidance and raises the question: can VLM predictions that are refined independently of a task-specific source model provide more effective supervision for vision classifier adaptation? We frame this perspective as source-independent domain adaptation (SIDA), a unifying t"
-  },
-  {
-   "title": "Nexus: Empowering Every Device with Safe On-Device AI",
-   "link": "https://arxiv.org/abs/2611.36245",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-11-30T05:00:00+00:00",
-   "description": "arXiv:2611.36245v1 Announce Type: cross Abstract: Everyday devices such as phones, laptops and desktops can now run language models offline, but they are compute-constrained and typically have between 8 and 32 GB of memory, and a model that fits one device may not fit another. Choosing a model, a file format and a precision that together fit a given device is hard, and a poor choice could leave the device unrecoverable. Existing work improves single stages such as quantization or runtime speed, and tools that estimate memory fit never run the model. What is missing is an end-to-end path that checks safety before any ranking, delivers the chosen model, and measures it on the device. We build that path as Nexus and test it on one real phone, emulated small devices and a server: on the phone,"
   }
  ]
 }

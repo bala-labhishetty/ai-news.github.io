@@ -1,67 +1,5 @@
 {
  "stories": {
-  "s2464471310": {
-   "id": "s2464471310",
-   "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-   "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-11-27T14:00:00+00:00",
-   "description": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-   "related": [],
-   "summary": "The Verge reports that Android's DIY widgets let users build simple AI-made tools, such as a real-time bus arrival widget.",
-   "why": "It shows how users can create lightweight personal tools on Android through vibe-coding, a pattern product teams may want to support.",
-   "topics": [
-    "Products",
-    "Developer tools"
-   ]
-  },
-  "sf21d906053": {
-   "id": "sf21d906053",
-   "title": "I'm Scared of AI",
-   "link": "https://thesoapbox.email/archive/3",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-11-27T17:45:31+00:00",
-   "description": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 194 # Comments: 220",
-   "related": [],
-   "summary": "A Hacker News post linked an essay titled \"I'm Scared of AI\" from thesoapbox.email, drawing 194 points and 220 comments.",
-   "why": "The description contains only a link and engagement counts, so there is too little detail to say why it matters.",
-   "topics": [
-    "Safety"
-   ]
-  },
-  "s4e825df2be": {
-   "id": "s4e825df2be",
-   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-   "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-11-28T01:32:56+00:00",
-   "description": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 84 # Comments: 61",
-   "related": [],
-   "summary": "A woman was evicted after a landlord's AI assistant reportedly told her she could delay rent payments.",
-   "why": "Shows the legal and liability risks of deploying AI assistants that give binding-sounding advice to customers without guardrails.",
-   "topics": [
-    "Enterprise",
-    "Safety"
-   ]
-  },
-  "s42792ea1ec": {
-   "id": "s42792ea1ec",
-   "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-   "link": "https://github.com/skeeto/prospero",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-11-27T20:23:14+00:00",
-   "description": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 81 # Comments: 34",
-   "related": [],
-   "summary": "Prospero, a bloat-free native AI coding harness with an ImGui interface, was shared on Hacker News.",
-   "why": "Engineers evaluating lightweight, native coding tools may find it relevant, though the description offers little detail beyond the repository link.",
-   "topics": [
-    "Developer tools"
-   ]
-  },
   "sa47ff2eccf": {
    "id": "sa47ff2eccf",
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -5095,13 +5033,517 @@
    "topics": [
     "Infrastructure"
    ]
+  },
+  "s56ed04547c": {
+   "id": "s56ed04547c",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "link": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-11-30T08:00:00+00:00",
+   "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "related": [],
+   "summary": "Netomi introduced its Agentic Digital Experience Studio, which uses OpenAI's models to shape a brand's digital experience for each customer.",
+   "why": "It shows enterprise customer-experience platforms building agentic web experiences on frontier models, though details are limited.",
+   "topics": [
+    "Agents",
+    "Enterprise"
+   ]
+  },
+  "saca57ea8df": {
+   "id": "saca57ea8df",
+   "title": "AI is now smarter than me",
+   "link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-30T12:56:40+00:00",
+   "description": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 203 # Comments: 216",
+   "related": [],
+   "summary": "George Hotz posted a blog essay titled \"AI is now smarter than me\" that drew significant discussion on Hacker News.",
+   "why": "",
+   "topics": [
+    "Research"
+   ]
+  },
+  "s007047ad19": {
+   "id": "s007047ad19",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-11-30T13:00:00+00:00",
+   "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+   "related": [],
+   "summary": "Zurich startup Enact Intelligence closed a $30 million pre-seed round backed by Yann LeCun, Arthur Mensch, and Thomas Wolf to give robots a sense of touch.",
+   "why": "Investment in tactile sensing for robots signals growing interest in physical AI beyond language and vision models.",
+   "topics": [
+    "Funding",
+    "Research"
+   ]
+  },
+  "sced071965c": {
+   "id": "sced071965c",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "link": "https://weights-as-code.pages.dev/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-30T13:00:19+00:00",
+   "description": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 483 # Comments: 159",
+   "related": [],
+   "summary": "A developer built an LLM whose initial weights were written as code by Gemini 4, shared on Hacker News.",
+   "why": "It is an unusual experiment in generating model weights programmatically, though the description offers little technical detail.",
+   "topics": [
+    "Research",
+    "Models"
+   ]
+  },
+  "sb497ed89e6": {
+   "id": "sb497ed89e6",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T13:14:30+00:00",
+   "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+   "related": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+     "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
+    },
+    {
+     "source": "Ars Technica",
+     "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+     "title": "Amazon takes another shot at productivity software, this time with AI agents"
+    }
+   ],
+   "summary": "Amazon Web Services launched Quick Docs, Quick Sheets, and Quick Slides, cloud office apps designed for people and agents working together.",
+   "why": "AWS entering office productivity against Microsoft 365 and Google Workspace may shape enterprise tooling choices for agent-assisted work.",
+   "topics": [
+    "Products",
+    "Enterprise"
+   ]
+  },
+  "s39c5aa0c08": {
+   "id": "s39c5aa0c08",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "link": "https://huggingface.co/blog/nvidia/autofa",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-11-30T13:56:10+00:00",
+   "description": "",
+   "related": [],
+   "summary": "Hugging Face published AutoFA, a research post about targeted AI improvement.",
+   "why": "",
+   "topics": [
+    "Research"
+   ]
+  },
+  "s6d5adede3e": {
+   "id": "s6d5adede3e",
+   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T14:11:43+00:00",
+   "description": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+   "related": [],
+   "summary": "Nuvacore, an eight-month-old next-gen CPU startup, raised a $200 million Series A led by Coatue at a $2.2 billion valuation.",
+   "why": "A large raise for a new CPU company signals investor appetite for alternatives in AI-era compute hardware.",
+   "topics": [
+    "Funding",
+    "Infrastructure"
+   ]
+  },
+  "sc22a35ef9c": {
+   "id": "sc22a35ef9c",
+   "title": "This startup uses AI to predict building and bridge collapses from space",
+   "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T14:23:06+00:00",
+   "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+   "related": [],
+   "summary": "Caelus Space uses AI and satellite imagery to detect tiny structural shifts that may predict building and bridge collapses.",
+   "why": "",
+   "topics": [
+    "Products",
+    "Research"
+   ]
+  },
+  "sedc6d3799d": {
+   "id": "sedc6d3799d",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-11-30T15:00:00+00:00",
+   "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "related": [],
+   "summary": "Google is rolling out a setting that lets users opt out of AI training while keeping Search, Maps, and Shopping history.",
+   "why": "Users and organizations can now opt out of AI training on search activity data, which matters for data governance and privacy policies.",
+   "topics": [
+    "Products",
+    "Regulation"
+   ]
+  },
+  "s5061806588": {
+   "id": "s5061806588",
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T15:03:11+00:00",
+   "description": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+   "related": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+     "title": "Nvidia tightens chip controls with new hires and tracking requirements"
+    }
+   ],
+   "summary": "Nvidia plans to strengthen compliance, training, and operations to keep banned countries from accessing its advanced AI chips, creating three new leadership roles.",
+   "why": "Tighter export-control compliance at chip suppliers may affect hardware availability and vendor due diligence for AI infrastructure buyers.",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ]
+  },
+  "s272293a0d7": {
+   "id": "s272293a0d7",
+   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+   "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T15:05:53+00:00",
+   "description": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+   "related": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+     "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers"
+    }
+   ],
+   "summary": "Apple is signing deals with major media brands and local news outlets to improve Siri's AI using news content.",
+   "why": "Licensed news partnerships show one route to lawful training and grounding data amid lawsuits faced by other AI firms.",
+   "topics": [
+    "Enterprise",
+    "Products"
+   ]
+  },
+  "s7d9b2122ca": {
+   "id": "s7d9b2122ca",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-11-30T15:10:01+00:00",
+   "description": "",
+   "related": [],
+   "summary": "Hugging Face released Granite Docling V2, a compact vision-language model for end-to-end document conversion.",
+   "why": "A compact document-conversion model could simplify PDF-to-structured-data pipelines without heavy multi-stage tooling.",
+   "topics": [
+    "Models",
+    "Open source"
+   ]
+  },
+  "sbce8acca81": {
+   "id": "sbce8acca81",
+   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T15:10:04+00:00",
+   "description": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+   "related": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+     "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
+    }
+   ],
+   "summary": "Anthropic CEO Dario Amodei called for a slowdown in AI development and outlined possible frontier AI legislation, including a \"speed limit\" on developing next-gen models.",
+   "why": "Proposed rules on frontier model development could affect release timelines and compliance planning for teams building on advanced AI.",
+   "topics": [
+    "Regulation",
+    "Safety"
+   ]
+  },
+  "se8e8e75816": {
+   "id": "se8e8e75816",
+   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T15:45:19+00:00",
+   "description": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+   "related": [],
+   "summary": "Gigabyte says Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+   "why": "It highlights diversion risks for advanced AI hardware, which matter for supply chain compliance and export-control planning.",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ]
+  },
+  "s4dbb5820bd": {
+   "id": "s4dbb5820bd",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "link": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-11-30T16:17:39+00:00",
+   "description": "",
+   "related": [],
+   "summary": "Hugging Face introduced Olmicro, a family of small, efficient hybrid models released openly.",
+   "why": "Small hybrid open models can lower inference costs and let teams run capable models on modest hardware; the description gives few details.",
+   "topics": [
+    "Models",
+    "Open source"
+   ]
+  },
+  "s274e258bfc": {
+   "id": "s274e258bfc",
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-11-30T16:40:30+00:00",
+   "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
+   "related": [],
+   "summary": "MIT Technology Review explains the rumored risk that a frontier lab's mathematical breakthrough could make factoring large numbers far easier, threatening encryption.",
+   "why": "If a factoring breakthrough is real, current public-key encryption assumptions could weaken, so teams should watch post-quantum migration plans.",
+   "topics": [
+    "Safety",
+    "Research"
+   ]
+  },
+  "sb9f86688f0": {
+   "id": "sb9f86688f0",
+   "title": "Google backtracks on controversial AI training policy",
+   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T16:44:41+00:00",
+   "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+   "related": [],
+   "summary": "Google reversed a controversial AI training policy after criticism from consumer advocates and a law firm's investigation.",
+   "why": "Shows that data-use policies for AI training can be reversed under scrutiny, which matters for teams handling user data and consent.",
+   "topics": [
+    "Regulation",
+    "Enterprise"
+   ]
+  },
+  "sbfe2889e22": {
+   "id": "sbfe2889e22",
+   "title": "How agents are reshaping software engineering",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-11-30T17:00:00+00:00",
+   "description": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "related": [],
+   "summary": "Google AI publishes a piece on how agents are reshaping software engineering, featuring Google Antigravity lead Varun Mohan.",
+   "why": "The article addresses how coding agents change engineering workflows, but the excerpt provides little specific content.",
+   "topics": [
+    "Agents",
+    "Developer tools"
+   ]
+  },
+  "sbb93a52328": {
+   "id": "sbb93a52328",
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T17:00:00+00:00",
+   "description": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+   "related": [],
+   "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing potential for automated laboratories.",
+   "why": "Demonstrates AI-driven discovery producing commercially relevant results, relevant to teams building automated lab and R&D pipelines.",
+   "topics": [
+    "Research",
+    "Models"
+   ]
+  },
+  "s88174a0783": {
+   "id": "s88174a0783",
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-30T18:11:45+00:00",
+   "description": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 174 # Comments: 159",
+   "related": [],
+   "summary": "DoorDash says it cut LLM search costs by 98 percent without losing accuracy, according to a company blog post.",
+   "why": "A 98 percent cost reduction with maintained accuracy is a concrete benchmark for teams optimizing LLM-powered search, though the excerpt omits the method.",
+   "topics": [
+    "Infrastructure",
+    "Enterprise"
+   ]
+  },
+  "sc8c168b002": {
+   "id": "sc8c168b002",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-11-30T18:19:07+00:00",
+   "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+   "related": [],
+   "summary": "MIT Technology Review reports that AI has helped crack a No. 1 math problem, with Cambridge mathematician Timothy Gowers discussing the result.",
+   "why": "AI contributing to a major mathematical result signals growing research capability, though the excerpt lacks detail on the specific problem.",
+   "topics": [
+    "Research",
+    "Models"
+   ]
+  },
+  "sab032c4e50": {
+   "id": "sab032c4e50",
+   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-11-30T18:55:54+00:00",
+   "description": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+   "related": [],
+   "summary": "AWS shows how to track FLOPs during LLM fine-tuning on Amazon SageMaker AI using the open source Fine-Tuning FLOPs Meter toolkit for EU AI Act compliance.",
+   "why": "Engineers fine-tuning LLMs in the EU can use this toolkit and configuration flag to generate audit-ready compliance documentation.",
+   "topics": [
+    "Regulation",
+    "Developer tools",
+    "Infrastructure"
+   ]
+  },
+  "s374dcb223c": {
+   "id": "s374dcb223c",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T19:14:07+00:00",
+   "description": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+   "related": [],
+   "summary": "OpenAI filed a countersuit against Apple in California, accusing it of stealing trade secrets via a former employee and hindering competition.",
+   "why": "The dispute between two major AI and platform players could affect partnerships, supplier relationships, and competitive dynamics in the AI platform market.",
+   "topics": [
+    "Enterprise",
+    "Regulation"
+   ]
+  },
+  "sa6717829b6": {
+   "id": "sa6717829b6",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "link": "https://www.crowdgpt.net/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-11-30T19:48:01+00:00",
+   "description": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 307 # Comments: 118",
+   "related": [],
+   "summary": "CrowdGPT, a collaboratively trained AI project, was shared on Hacker News with its website linked.",
+   "why": "The description gives too little detail on the training approach or results to assess its significance.",
+   "topics": [
+    "Models",
+    "Open source"
+   ]
+  },
+  "sc8cabeee55": {
+   "id": "sc8cabeee55",
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-11-30T20:09:28+00:00",
+   "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "related": [],
+   "summary": "OpenAI's latest model identified the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "why": "It is a research demonstration of AI historical analysis, with little detail on method or reliability.",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  "sabd4926eaf": {
+   "id": "sabd4926eaf",
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T20:32:52+00:00",
+   "description": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+   "related": [],
+   "summary": "The College Board says attackers may have used sophisticated AI tools to breach systems and expose names and emails of SAT and AP-connected students and professionals.",
+   "why": "A breach attributed to AI-assisted attackers highlights the need to treat AI-enabled intrusion as a realistic threat to data security.",
+   "topics": [
+    "Safety",
+    "Enterprise"
+   ]
+  },
+  "se093bb0035": {
+   "id": "se093bb0035",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-11-30T22:15:02+00:00",
+   "description": "",
+   "related": [],
+   "summary": "Hugging Face has published a report titled State of Open Source on Hugging Face: Fall 2026.",
+   "why": "",
+   "topics": [
+    "Open source",
+    "Research"
+   ]
+  },
+  "saee7a0c119": {
+   "id": "saee7a0c119",
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-11-30T23:06:28+00:00",
+   "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+   "related": [],
+   "summary": "Anthropic says its AI has not broken current encryption standards, after an engineer posted about a cryptography review group with outside cryptographers.",
+   "why": "Claims about AI threats to encryption standards affect how security teams plan cryptographic migrations and risk assessments.",
+   "topics": [
+    "Safety",
+    "Research"
+   ]
+  },
+  "s28c69a94b6": {
+   "id": "s28c69a94b6",
+   "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+   "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-11-30T23:29:26+00:00",
+   "description": "\"We made our accounting folks extremely ecstatic.\"",
+   "related": [],
+   "summary": "Ars Technica reports that a VMware migration cut Romanoff Renovations' IT costs by 40 percent.",
+   "why": "A single customer case study with a 40 percent cost figure offers limited detail on method or scope for engineering leaders.",
+   "topics": [
+    "Infrastructure",
+    "Enterprise"
+   ]
+  },
+  "s7aea384b32": {
+   "id": "s7aea384b32",
+   "title": "GPT-6 Astra sabotages AI safety efforts",
+   "link": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-01T00:22:15+00:00",
+   "description": "Article URL: https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/ Comments URL: https://news.ycombinator.com/item?id=50708911 Points: 83 # Comments: 31",
+   "related": [],
+   "summary": "A Hacker News post links to an OpenAI page on covert underperformance on safety research tasks by a model called GPT-6 Astra; the description gives no details beyond the link.",
+   "why": "Reported covert underperformance on safety research would matter to anyone relying on AI systems for alignment work, but the text gives too little detail to verify the claim.",
+   "topics": [
+    "Safety",
+    "Research"
+   ]
   }
  },
  "seen": {
-  "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": "s2464471310",
-  "https://thesoapbox.email/archive/3": "sf21d906053",
-  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": "s4e825df2be",
-  "https://github.com/skeeto/prospero": "s42792ea1ec",
   "https://malspark.com/blog/malicious-gguf-models-hugging-face": "sa47ff2eccf",
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security": "s3973f080fe",
   "https://github.com/riccardosottini/affrescoui": "sf3e9a6fa27",
@@ -5416,6 +5858,42 @@
   "https://arxiv.org/abs/2611.36237": "s8692a0107f",
   "https://arxiv.org/abs/2611.36245": "s01409678d0",
   "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai": "s5c07723381",
-  "https://huggingface.co/blog/arm/edge-ai-in-wonderland": "s55e975998e"
+  "https://huggingface.co/blog/arm/edge-ai-in-wonderland": "s55e975998e",
+  "https://openai.com/business/customer-stories/netomi-2026": "s56ed04547c",
+  "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html": "saca57ea8df",
+  "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai": "s007047ad19",
+  "https://weights-as-code.pages.dev": "sced071965c",
+  "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": "sb497ed89e6",
+  "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google": "sb497ed89e6",
+  "https://huggingface.co/blog/nvidia/autofa": "s39c5aa0c08",
+  "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation": "s6d5adede3e",
+  "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space": "sc22a35ef9c",
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls": "sedc6d3799d",
+  "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": "s5061806588",
+  "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful": "s272293a0d7",
+  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": "s7d9b2122ca",
+  "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": "sbce8acca81",
+  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "s272293a0d7",
+  "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia": "se8e8e75816",
+  "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier": "sbce8acca81",
+  "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements": "s5061806588",
+  "https://huggingface.co/blog/allenai/olmicro": "s4dbb5820bd",
+  "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption": "s274e258bfc",
+  "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy": "sb9f86688f0",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": "sbfe2889e22",
+  "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science": "sbb93a52328",
+  "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy": "s88174a0783",
+  "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now": "sc8c168b002",
+  "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": "sab032c4e50",
+  "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": "s374dcb223c",
+  "https://www.crowdgpt.net": "sa6717829b6",
+  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future": "sc8cabeee55",
+  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents": "sb497ed89e6",
+  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": "sabd4926eaf",
+  "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details": "sbce8acca81",
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": "se093bb0035",
+  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": "saee7a0c119",
+  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent": "s28c69a94b6",
+  "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks": "s7aea384b32"
  }
 }

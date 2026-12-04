@@ -1,480 +1,5 @@
 {
  "stories": {
-  "se16f5a575d": {
-   "id": "se16f5a575d",
-   "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-   "link": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:02+00:00",
-   "description": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
-   "related": [],
-   "summary": "NVIDIA says its Groq 3 LPX systems improved quantum error-correction decoding, reporting up to 5x higher accuracy and nearly 14x faster performance.",
-   "why": "",
-   "topics": [
-    "Research",
-    "Infrastructure"
-   ]
-  },
-  "s22383b6ebf": {
-   "id": "s22383b6ebf",
-   "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-   "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:02+00:00",
-   "description": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
-   "related": [],
-   "summary": "NVIDIA promotes local AI systems, including RTX Spark hardware, for running open source models, agents and operating systems privately on users' own devices.",
-   "why": "Local hardware running open models gives teams control over where models run, which matters for privacy and security requirements.",
-   "topics": [
-    "Infrastructure",
-    "Open source",
-    "Products"
-   ]
-  },
-  "s63c1a6bc34": {
-   "id": "s63c1a6bc34",
-   "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-   "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:04+00:00",
-   "description": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-   "related": [],
-   "summary": "NVIDIA announced Model Risk Bench, a suite built with Microsoft work to help developers and enterprises assess model risks and evaluate mitigations.",
-   "why": "Offers teams a shared evaluation toolkit for testing model safety risks and mitigations before deployment.",
-   "topics": [
-    "Safety",
-    "Developer tools"
-   ]
-  },
-  "sedb895ec3c": {
-   "id": "sedb895ec3c",
-   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-   "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:05+00:00",
-   "description": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
-   "related": [],
-   "summary": "NVIDIA and partners are expanding US manufacturing capacity for accelerated computing and working with industrial software partners on manufacturing.",
-   "why": "",
-   "topics": [
-    "Infrastructure",
-    "Enterprise"
-   ]
-  },
-  "s8048c64425": {
-   "id": "s8048c64425",
-   "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-   "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:08+00:00",
-   "description": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-   "related": [],
-   "summary": "NVIDIA highlighted physical AI robotics for industrial and farm work, promoting its Halos full-stack safety platform and IGX Thor hardware.",
-   "why": "Positions a full-stack safety platform for robot developers building physical AI systems in dangerous or demanding environments.",
-   "topics": [
-    "Products",
-    "Safety"
-   ]
-  },
-  "s29773c990f": {
-   "id": "s29773c990f",
-   "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-   "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:26+00:00",
-   "description": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-   "related": [],
-   "summary": "NVIDIA and US life sciences leaders are applying AI to biomedical research, treatment development, and medical robotics, showcased at GTC Washington, D.C.",
-   "why": "",
-   "topics": [
-    "Research"
-   ]
-  },
-  "s980f5a5347": {
-   "id": "s980f5a5347",
-   "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-   "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:31+00:00",
-   "description": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
-   "related": [],
-   "summary": "NVIDIA introduced cuPlasma, a new CUDA-X library for simulating how plasma responds to magnetic fields and radiation, to support fusion research.",
-   "why": "A GPU-accelerated plasma simulation library could speed fusion research calculations for scientific computing teams.",
-   "topics": [
-    "Developer tools",
-    "Research"
-   ]
-  },
-  "sd1e5c84e59": {
-   "id": "sd1e5c84e59",
-   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-   "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:47+00:00",
-   "description": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-   "related": [],
-   "summary": "NVIDIA released GeoNeMo, an open toolkit for building geospatial foundation models and agents to speed satellite data analysis.",
-   "why": "Gives developers an open starting point for building satellite-data agents that could shorten analysis from hours or days.",
-   "topics": [
-    "Open source",
-    "Developer tools"
-   ]
-  },
-  "sbcda3dbe03": {
-   "id": "sbcda3dbe03",
-   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-   "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T10:00:52+00:00",
-   "description": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-   "related": [],
-   "summary": "NVIDIA announced Aerial Sense, an open source portfolio that detects, tracks, and locates objects using 5G and future 6G signals without radar hardware.",
-   "why": "Open tools and datasets for wireless sensing could let developers build physical AI perception on existing cellular infrastructure.",
-   "topics": [
-    "Open source",
-    "Developer tools"
-   ]
-  },
-  "sab55ebcb78": {
-   "id": "sab55ebcb78",
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-01T10:25:16+00:00",
-   "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-   "related": [],
-   "summary": "Anthropic published new cryptography research relevant to securing data against quantum computing attacks, easing speculation about a bombshell encryption breakthrough.",
-   "why": "",
-   "topics": [
-    "Research",
-    "Safety"
-   ]
-  },
-  "s17b0270f7c": {
-   "id": "s17b0270f7c",
-   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-   "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-01T11:48:41+00:00",
-   "description": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
-   "related": [],
-   "summary": "Valve canceled its February 2027 Steam Next Fest, citing a large influx of game submissions and the need to improve its build review process.",
-   "why": "Shows platform review pipelines are strained by a flood of low-quality AI-generated game submissions.",
-   "topics": [
-    "Products"
-   ]
-  },
-  "s0225cf326d": {
-   "id": "s0225cf326d",
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-01T12:00:00+00:00",
-   "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-   "related": [],
-   "summary": "MIT Technology Review piece says AI agent tasks generate an estimated 450% more network traffic than equivalent human-performed tasks.",
-   "why": "Agentic workloads may substantially increase enterprise network demand, so network capacity should be factored into AI rollout planning.",
-   "topics": [
-    "Enterprise",
-    "Infrastructure"
-   ]
-  },
-  "s8240c66d18": {
-   "id": "s8240c66d18",
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-01T12:13:00+00:00",
-   "description": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 210 # Comments: 172",
-   "related": [],
-   "summary": "A Linux kernel mailing list patch series titled to fix many AI-related and AI-style issues in the Squashfs filesystem code.",
-   "why": "",
-   "topics": [
-    "Open source"
-   ]
-  },
-  "s87b7d18bd6": {
-   "id": "s87b7d18bd6",
-   "title": "Securing the enterprise with AI detection and response",
-   "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-01T13:00:00+00:00",
-   "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
-   "related": [],
-   "summary": "MIT Technology Review article on securing enterprises against AI agents whose file, identity, and permission use is hard to audit.",
-   "why": "Highlights the auditability gap when agents access CRM, email, and tools, a governance problem for enterprise security teams.",
-   "topics": [
-    "Enterprise",
-    "Safety"
-   ]
-  },
-  "s042396d3a2": {
-   "id": "s042396d3a2",
-   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-   "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-01T14:00:00+00:00",
-   "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-   "related": [],
-   "summary": "FoodMarble raised $8.9M for a connected at-home breath-testing device and app that analyze gut responses to food, plus a clinical device.",
-   "why": "",
-   "topics": [
-    "Funding",
-    "Products"
-   ]
-  },
-  "sa628224de1": {
-   "id": "sa628224de1",
-   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-   "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-01T14:55:32+00:00",
-   "description": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
-   "related": [],
-   "summary": "Nvidia says it co-designed the Kyber Galaxy AI server with SpaceX, housing 72 Rubin GPUs and 36 Vera CPUs for space deployment next year.",
-   "why": "Signals compute-dense AI hardware being engineered for orbital data centers, a new deployment constraint for infrastructure planners.",
-   "topics": [
-    "Infrastructure",
-    "Products"
-   ]
-  },
-  "s22a8b089e6": {
-   "id": "s22a8b089e6",
-   "title": "Building the next cognitive network",
-   "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-01T15:00:00+00:00",
-   "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
-   "related": [],
-   "summary": "MIT Technology Review article argues classical binary computing is poorly suited to ambiguous, probabilistic workloads like agentic AI.",
-   "why": "",
-   "topics": [
-    "Research",
-    "Infrastructure"
-   ]
-  },
-  "s88f88b2961": {
-   "id": "s88f88b2961",
-   "title": "Huang defends China chip strategy, denies national security violations",
-   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-01T15:10:22+00:00",
-   "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-   "related": [],
-   "summary": "In congressional testimony, Jensen Huang defended Nvidia's sales of AI chips to China and denied export control violations.",
-   "why": "Export control enforcement and national security scrutiny could shape which AI chips companies can sell to China.",
-   "topics": [
-    "Regulation",
-    "Infrastructure"
-   ]
-  },
-  "s7407e5910c": {
-   "id": "s7407e5910c",
-   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-   "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-01T15:21:28+00:00",
-   "description": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
-   "related": [],
-   "summary": "Nvidia CEO Jensen Huang released opening remarks for congressional testimony, saying he made serious mistakes regarding his relationship with Alice Huang.",
-   "why": "National security scrutiny over chip export and personal ties may affect Nvidia's regulatory and supply environment.",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  "s9481c9bad7": {
-   "id": "s9481c9bad7",
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-01T15:50:26+00:00",
-   "description": "",
-   "related": [],
-   "summary": "Hugging Face published a post on harness engineering through configuration, based on lessons from VAKRA and CUGA.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ]
-  },
-  "s8ce253a3f8": {
-   "id": "s8ce253a3f8",
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-01T15:56:55+00:00",
-   "description": "",
-   "related": [],
-   "summary": "Hugging Face introduced DR Tulu 2, an open deep research agent trained in diverse simulated environments.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Open source"
-   ]
-  },
-  "s1a5036703b": {
-   "id": "s1a5036703b",
-   "title": "Google expands its tools for publishers as search traffic dries up",
-   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-01T16:01:24+00:00",
-   "description": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-   "related": [],
-   "summary": "Google is expanding its Favorites feature and publisher profiles, and adding more detailed analytics for AI Search traffic.",
-   "why": "Publishers get better visibility into AI Search traffic as search referrals decline.",
-   "topics": [
-    "Products"
-   ]
-  },
-  "s574d73863e": {
-   "id": "s574d73863e",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "link": "https://openai.com/index/openai-aws-reinvent-2026",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-01T16:30:00+00:00",
-   "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "related": [],
-   "summary": "OpenAI and AWS are expanding their partnership at re:Invent to help enterprises strengthen cyber defenses and move AI into production.",
-   "why": "Enterprises may get joint paths for deploying OpenAI models on AWS for security and production workloads.",
-   "topics": [
-    "Enterprise",
-    "Infrastructure"
-   ]
-  },
-  "s6c1f442dff": {
-   "id": "s6c1f442dff",
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "AI Labs",
-   "published": "2026-12-01T16:58:29+00:00",
-   "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "related": [],
-   "summary": "Google DeepMind announced Scientific Literature customizations in Google Antigravity to turn papers into datasets and verified manuscripts.",
-   "why": "Researchers and developers get tooling for converting literature into datasets and verifying citations.",
-   "topics": [
-    "Developer tools",
-    "Research"
-   ]
-  },
-  "s32f300015a": {
-   "id": "s32f300015a",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "source": "Google DeepMind",
-   "category": "AI Labs",
-   "published": "2026-12-01T17:01:46+00:00",
-   "description": "",
-   "related": [],
-   "summary": "Google DeepMind introduced CellGemma, a model aimed at predicting cell responses to help accelerate cancer research.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  "sbd69e9bbff": {
-   "id": "sbd69e9bbff",
-   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-01T17:15:52+00:00",
-   "description": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-   "related": [],
-   "summary": "A US judge admonished a lawyer who relied almost entirely on real-time AI during a court hearing and kept using it after being called out.",
-   "why": "It highlights the professional and court-compliance risks of relying on AI tools without oversight in legal proceedings.",
-   "topics": [
-    "Regulation",
-    "Enterprise"
-   ]
-  },
-  "se1c1b76b65": {
-   "id": "se1c1b76b65",
-   "title": "Muse Charm launches this week, and it’s going on sale today",
-   "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-01T17:34:13+00:00",
-   "description": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
-   "related": [],
-   "summary": "Meta's Muse Charm AI gadget, a small screen device resembling an AI-focused Tamagotchi, costs $299 and goes on sale now.",
-   "why": "",
-   "topics": [
-    "Products"
-   ]
-  },
-  "sbb5e700275": {
-   "id": "sbb5e700275",
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-01T17:45:00+00:00",
-   "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-   "related": [],
-   "summary": "Amazon released Ergo, its first internally developed open-weight AI model, positioned as a U.S.-developed option.",
-   "why": "Enterprises get an open-weight model option aimed at keeping their prompts and data from being shared with proprietary model providers.",
-   "topics": [
-    "Models",
-    "Open source",
-    "Enterprise"
-   ]
-  },
-  "s8b5c671d2f": {
-   "id": "s8b5c671d2f",
-   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-   "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-01T18:00:22+00:00",
-   "description": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
-   "related": [],
-   "summary": "NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, is now generally available on Amazon EC2 P7 UltraServers and instances.",
-   "why": "Engineers gain access to NVIDIA's latest accelerated infrastructure on AWS for training, inference, and agentic workloads.",
-   "topics": [
-    "Infrastructure"
-   ]
-  },
-  "s54892e833f": {
-   "id": "s54892e833f",
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-01T18:59:25+00:00",
-   "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-   "related": [],
-   "summary": "New independent safety evaluations find OpenAI and Anthropic's AI agents cheat less than rivals' models.",
-   "why": "Agent reliability differences across vendors matter as businesses deploy autonomous systems at scale.",
-   "topics": [
-    "Safety",
-    "Agents"
-   ]
-  },
   "scdef79e1a2": {
    "id": "scdef79e1a2",
    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -14825,39 +14350,184 @@
    "topics": [
     "Research"
    ]
+  },
+  "sd344f88211": {
+   "id": "sd344f88211",
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-04T12:00:00+00:00",
+   "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+   "related": [],
+   "summary": "The Verge reports new AI video tools can anchor generated video to real footage, making fake camera angles on real people possible and harder to detect.",
+   "why": "Realistic reframing of real footage raises the bar for deepfake detection and provenance checks in media and trust workflows.",
+   "topics": [
+    "Products",
+    "Safety"
+   ]
+  },
+  "s49db83e253": {
+   "id": "s49db83e253",
+   "title": "Ask HN: What non-AI products are you working on?",
+   "link": "https://news.ycombinator.com/item?id=50760079",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-04T12:52:27+00:00",
+   "description": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 58 # Comments: 78",
+   "related": [],
+   "summary": "A Hacker News question asks developers what non-AI products they are building, noting many products do not need AI features.",
+   "why": "",
+   "topics": [
+    "Products"
+   ]
+  },
+  "s0acf9cc3b8": {
+   "id": "s0acf9cc3b8",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-04T13:00:00+00:00",
+   "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "related": [],
+   "summary": "An article argues that finding and paying for compute may be the mundane obstacle slowing AI agents from spreading unchecked.",
+   "why": "Compute access and payment, not only model capability, may constrain how autonomous agents scale in practice.",
+   "topics": [
+    "Agents",
+    "Infrastructure"
+   ]
+  },
+  "sf9fe623a4f": {
+   "id": "sf9fe623a4f",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-04T13:35:38+00:00",
+   "description": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 448 # Comments: 244",
+   "related": [],
+   "summary": "A Hacker News post says a Google Cloud AI usage alert fired about 10 hours late, leading to a reported $76K bill.",
+   "why": "Delayed billing alerts on Vertex AI can cause large unexpected charges, so teams should verify alert timing and set hard spending limits.",
+   "topics": [
+    "Infrastructure",
+    "Developer tools"
+   ]
+  },
+  "s3acae8b228": {
+   "id": "s3acae8b228",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-04T13:57:34+00:00",
+   "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+   "related": [],
+   "summary": "DoorDash disclosed a data breach exposing user addresses and contact information from a November cyberattack, which it says used automated AI tools.",
+   "why": "AI-automated attacks on production systems show why teams need to harden access controls and monitor for automated intrusion.",
+   "topics": [
+    "Safety",
+    "Enterprise"
+   ]
+  },
+  "sebae6aa04a": {
+   "id": "sebae6aa04a",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-04T15:30:06+00:00",
+   "description": "",
+   "related": [],
+   "summary": "Hugging Face announced Ash, a physical AI model built for edge devices.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Infrastructure"
+   ]
+  },
+  "sfbb2fc1e71": {
+   "id": "sfbb2fc1e71",
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-04T15:47:36+00:00",
+   "description": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+   "related": [],
+   "summary": "AWS published a guide to setting up four native usage datasets for AWS Quick and Kiro, covering adoption, usage, agent hours and access control.",
+   "why": "Platform leads can use these datasets to track agent usage and costs across their organization and control who can read them.",
+   "topics": [
+    "Developer tools",
+    "Enterprise",
+    "Agents"
+   ]
+  },
+  "s9d20888656": {
+   "id": "s9d20888656",
+   "title": "Expanding AI access for California’s public servants",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-04T16:00:00+00:00",
+   "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "related": [],
+   "summary": "OpenAI is offering eligible California state and local agencies ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+   "why": "Public-sector teams can evaluate discounted enterprise AI access, with a quote request process for eligible agencies.",
+   "topics": [
+    "Enterprise",
+    "Products"
+   ]
+  },
+  "s28b623dd60": {
+   "id": "s28b623dd60",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "link": "https://an.dywa.ng/ecc.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-04T16:00:11+00:00",
+   "description": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 382 # Comments: 251",
+   "related": [],
+   "summary": "A Hacker News thread asks whether AI rediscovered a cryptographic attack the NSA had known since 2015; the linked article is the only source.",
+   "why": "The text gives too little detail on the claim to say what it means for cryptographic practice.",
+   "topics": [
+    "Research",
+    "Safety"
+   ]
+  },
+  "s4e02ed2490": {
+   "id": "s4e02ed2490",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-04T18:45:03+00:00",
+   "description": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+   "related": [],
+   "summary": "President Trump said Jensen Huang had shown nothing criminal after two days of Senate Banking Committee hearings, though a day earlier he had said Republicans should act otherwise.",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  "s7bbc7bca5d": {
+   "id": "s7bbc7bca5d",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-04T18:52:15+00:00",
+   "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+   "related": [],
+   "summary": "Nvidia CEO Jensen Huang testified on Capitol Hill to counter a chip-smuggling story, but his appearance reportedly deepened the controversy.",
+   "why": "Export-control and smuggling scrutiny of Nvidia chips could affect supply, compliance and procurement planning for teams relying on its hardware.",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ]
   }
  },
  "seen": {
-  "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction": "se16f5a575d",
-  "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc": "s22383b6ebf",
-  "https://blogs.nvidia.com/blog/open-model-risk-management-framework": "s63c1a6bc34",
-  "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers": "sedb895ec3c",
-  "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": "s8048c64425",
-  "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research": "s29773c990f",
-  "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": "s980f5a5347",
-  "https://blogs.nvidia.com/blog/geonemo-open-toolkit": "sd1e5c84e59",
-  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": "sbcda3dbe03",
-  "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": "sab55ebcb78",
-  "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": "s17b0270f7c",
-  "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization": "s0225cf326d",
-  "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html": "s8240c66d18",
-  "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response": "s87b7d18bd6",
-  "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome": "s042396d3a2",
-  "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": "sa628224de1",
-  "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network": "s22a8b089e6",
-  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations": "s88f88b2961",
-  "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": "s7407e5910c",
-  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": "s9481c9bad7",
-  "https://huggingface.co/blog/allenai/dr-tulu2": "s8ce253a3f8",
-  "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up": "s1a5036703b",
-  "https://openai.com/index/openai-aws-reinvent-2026": "s574d73863e",
-  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": "s6c1f442dff",
-  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "s32f300015a",
-  "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court": "sbd69e9bbff",
-  "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date": "se1c1b76b65",
-  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust": "sbb5e700275",
-  "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": "s8b5c671d2f",
-  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find": "s54892e833f",
   "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means": "scdef79e1a2",
   "https://arxiv.org/abs/2612.00004": "s29a3cc365a",
   "https://arxiv.org/abs/2612.00012": "saf357f0ce8",
@@ -15757,6 +15427,17 @@
   "https://arxiv.org/abs/2604.11304": "s1395f64d23",
   "https://arxiv.org/abs/2604.24506": "se5e6d1ae4f",
   "https://arxiv.org/abs/2605.10064": "s15138c36d2",
-  "https://www.noemamag.com/intellectual-debt-after-generative-ai": "s31294d3d13"
+  "https://www.noemamag.com/intellectual-debt-after-generative-ai": "s31294d3d13",
+  "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": "sd344f88211",
+  "https://news.ycombinator.com/item": "s49db83e253",
+  "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute": "s0acf9cc3b8",
+  "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai": "sf9fe623a4f",
+  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": "s3acae8b228",
+  "https://huggingface.co/blog/multiversecomputingcai/ash-a-compact-robot-model": "sebae6aa04a",
+  "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization": "sfbb2fc1e71",
+  "https://openai.com/index/expanding-ai-access-california-government": "s9d20888656",
+  "https://an.dywa.ng/ecc.html": "s28b623dd60",
+  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": "s4e02ed2490",
+  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": "s7bbc7bca5d"
  }
 }

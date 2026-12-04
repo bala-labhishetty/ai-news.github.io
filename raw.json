@@ -1,14 +1,102 @@
 {
- "updated": "2026-12-04T09:44:45.018468+00:00",
+ "updated": "2026-12-04T19:10:00.295643+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-04T18:52:15+00:00",
+   "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect."
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-04T18:45:03+00:00",
+   "description": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]"
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "link": "https://an.dywa.ng/ecc.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-04T16:00:11+00:00",
+   "description": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 382 # Comments: 251"
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-04T16:00:00+00:00",
+   "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+  },
+  {
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-04T15:47:36+00:00",
+   "description": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data."
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-04T15:30:06+00:00",
+   "description": ""
+  },
+  {
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-04T13:57:34+00:00",
+   "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]"
+  },
+  {
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-04T13:35:38+00:00",
+   "description": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 448 # Comments: 244"
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-04T13:00:00+00:00",
+   "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+  },
+  {
+   "title": "Ask HN: What non-AI products are you working on?",
+   "link": "https://news.ycombinator.com/item?id=50760079",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-04T12:52:27+00:00",
+   "description": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 58 # Comments: 78"
+  },
+  {
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-04T12:00:00+00:00",
+   "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]"
+  },
   {
    "title": "Intellectual Debt After Generative AI",
    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T07:24:44+00:00",
-   "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 136 # Comments: 97"
+   "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 350 # Comments: 283"
   },
   {
    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
@@ -2313,94 +2401,6 @@
    "category": "Research",
    "published": "2026-12-04T05:00:00+00:00",
    "description": "arXiv:2504.11792v2 Announce Type: replace Abstract: The ability to predict drug overdose risk from a patient's medical records is crucial for timely intervention and prevention. Traditional machine learning models have shown promise in analyzing longitudinal medical records for this task. However, recent advancements in large language models (LLMs) offer an opportunity to enhance prediction performance by leveraging their ability to process long textual data and their inherent prior knowledge across diverse tasks. In this study, we assess the effectiveness of OpenAI's GPT-4o and Google's MedGemma-27B LLMs in predicting drug overdose events using patients' longitudinal insurance claims records. We evaluate their performance in both fine-tuned and zero-shot settings, comparing them to strong"
-  },
-  {
-   "title": "Executable Epistemology: The Structured Cognitive Loop as an Architecture of Intentional Understanding (Extended Version)",
-   "link": "https://arxiv.org/abs/2510.15952",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2510.15952v5 Announce Type: replace Abstract: Large language models exhibit intelligence without genuine epistemic understanding, revealing a philosophical gap: the absence of epistemic architecture. This paper introduces the Structured Cognitive Loop (SCL) as an executable epistemological framework. Rather than asking what intelligence is, SCL asks under what structural conditions cognition emerges. Drawing on process philosophy, enactive cognition, extended mind theory, and cognitive phenomenology, we reconceive intelligence as a performed process: a continuous loop of cognition, control, action, and memory governed by explicit normative regulation. SCL operationalizes philosophical claims as computationally interpretable structures (\"executable epistemology\"), shows that functiona"
-  },
-  {
-   "title": "One Score, Two Speeds: Selective Generation for Clinical Order Entry",
-   "link": "https://arxiv.org/abs/2510.17614",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2510.17614v2 Announce Type: replace Abstract: Clinical order catalogs often contain several entries for the same medication, test, or procedure, distinguished by details such as dose, route, or imaging protocol. Selecting among them requires both the clinician's ordering intent and encounter context. A language model can compare these candidates by generating a complete ranking, but doing so for every request adds latency. We introduce OG-RANK, a two-speed reranker that uses one adapted model for fast candidate scoring and selective joint-ranking generation. The same scores produce the fast ordering and determine whether to spend additional computation on the list, avoiding a separate routing model. On 214 de-identified ordering cases, selective generation raises top-rank agreement w"
-  },
-  {
-   "title": "Leveraging Spreading Activation for Improved Document Retrieval in Knowledge-Graph-Based RAG Systems",
-   "link": "https://arxiv.org/abs/2512.15922",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2512.15922v4 Announce Type: replace Abstract: Despite initial successes and a variety of architectures, retrieval-augmented generation (RAG) systems still struggle to reliably retrieve and connect the multi-step evidence required for complicated reasoning tasks. Most of the standard RAG frameworks regard all retrieved information as equally reliable, overlooking the varying credibility and interconnected nature of large textual corpora. GraphRAG approaches offer potential improvement to RAG systems by using knowledge graphs to capture entity relationships and enable multi-step reasoning, but their impact is often limited by the need for accurate graph representations (often costly to curate or unreliable to induce automatically), as well as by their continued dependence on large lang"
-  },
-  {
-   "title": "Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback",
-   "link": "https://arxiv.org/abs/2602.02369",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2602.02369v2 Announce Type: replace Abstract: Large language model (LLM) agents are increasingly equipped with memory, which are stored experience and reusable guidance that can improve task-solving performance. Recent \\emph{self-evolving} systems update memory based on interaction outcomes, but most existing evolution pipelines are developed for static train/test splits and only approximate online learning by folding static benchmarks, making them brittle under true distribution shift and continuous feedback. We introduce \\textsc{Live-Evo}, an online self-evolving memory system that learns from a stream of incoming data over time. \\textsc{Live-Evo} decouples \\emph{what happened} from \\emph{how to use it} via an Experience Bank and a Meta-Guideline Bank, compiling task-adaptive guide"
-  },
-  {
-   "title": "Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective",
-   "link": "https://arxiv.org/abs/2602.08009",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2602.08009v3 Announce Type: replace Abstract: Multi-agent architectures built on large language models (LLMs) have demonstrated the potential to realize swarm intelligence through well-crafted collaboration. However, the substantial burden of manual orchestration inherently raises an imperative to automate the design of agentic workflows. We frame such an agent coordination challenge as a classic problem in dynamic ad-hoc networking: How to establish adaptive and reliable communication among a scalable number of agentic hosts? In response to this unresolved dilemma, we introduce RAPS, a reputation-aware publish-subscribe paradigm for adaptive, scalable, and robust coordination of LLM agents. RAPS is grounded in the Distributed Publish-Subscribe Protocol, allowing LLM agents to exchan"
-  },
-  {
-   "title": "Unlearn in Context: Contrastive Alignment via Diversified Supervision for Diffusion Models",
-   "link": "https://arxiv.org/abs/2603.18767",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2603.18767v2 Announce Type: replace Abstract: Concept unlearning has emerged as a promising direction for reducing the risks of harmful content generation in text-to-image diffusion models by selectively erasing undesirable concepts from a model's parameters. Existing approaches typically rely on keywords to identify the target concept to be unlearned. However, we show that this keyword-based formulation is inherently limited: a visual concept is multi-dimensional, can be expressed in diverse textual forms, and often overlaps with related concepts in the latent space. We therefore adopt a contextual view: a concept should be unlearned through the company it keeps. Under this view, keyword-based unlearning approaches, which imprecisely indicate the target concept via a fixed represent"
-  },
-  {
-   "title": "Mecha-nudges for Machines",
-   "link": "https://arxiv.org/abs/2603.23433",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2603.23433v5 Announce Type: replace Abstract: As AI agents make decisions in the same environments as humans, the environments themselves can change to selectively influence them. We call this mecha-nudging: subtle changes to how choices are presented that systematically influence AI agents without materially degrading the decision environment for humans. It can arise from both intentional and unintentional adaptation to the rise of agents. To measure this phenomenon, we combine two frameworks---Bayesian persuasion from economics and $\\mathcal{V}$-usable information from computer science---to get a common unit (bits) for quantifying how environments change across a wide range of interventions, contexts, and models. Applying our framework to over six million product listings on Etsy--"
-  },
-  {
-   "title": "FedRio: Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation",
-   "link": "https://arxiv.org/abs/2604.10678",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2604.10678v2 Announce Type: replace Abstract: Social bot detection is critical to the stability and security of online social platforms. However, current state-of-the-art bot detection models are largely developed in isolation, overlooking the benefits of leveraging shared detection patterns across platforms to improve performance and promptly identify emerging bot variants. The heterogeneity of data distributions across platforms further complicates the design of an effective cross-platform detection framework. To address these challenges, we propose FedRio (Personalized Federated Social Bot Detection with Cooperative Reinforced Contrastive Adversarial Distillation). We first introduce an adaptive message-passing module as the graph neural network backbone for each client. To facili"
-  },
-  {
-   "title": "BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows",
-   "link": "https://arxiv.org/abs/2604.11304",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2604.11304v2 Announce Type: replace Abstract: Existing AI benchmarks lack the fidelity to assess economically meaningful progress on professional workflows. To evaluate frontier AI agents in a high-value, labor-intensive profession, we introduce BankerToolBench (BTB): an open-source benchmark of end-to-end analytical workflows routinely performed by junior investment bankers. To develop an ecologically valid benchmark grounded in representative work environments, we collaborated with 502 investment bankers from leading firms. BTB requires agents to execute senior banker requests by navigating data rooms, using industry tools (market data platform, SEC filings database), and generating multi-file deliverables--including Excel financial models, PowerPoint pitch decks, and PDF/Word repo"
-  },
-  {
-   "title": "MIMIC: A Generative Multimodal Foundation Model for Biomolecules",
-   "link": "https://arxiv.org/abs/2604.24506",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2604.24506v2 Announce Type: replace Abstract: Biological function emerges from coupled constraints across sequence, structure, regulation, evolution, and cellular context, yet most biological foundation models are trained on one modality or for a fixed forward task. We trained MIMIC, a generative multimodal foundation model, on LORE, our newly curated dataset aligning nucleic acid, protein, evolutionary, structural, regulatory, and semantic/contextual modalities in partially observed biomolecular states. From any subset of observed modalities, its split-track encoder-decoder reconstructs or generates missing state components across the genome, transcriptome, and proteome. Multimodal inputs consistently improve sequence reconstruction over sequence-only inputs. MIMIC's learned represe"
-  },
-  {
-   "title": "MAGE: Multi-Agent Self-Evolution with Co-Evolutionary Knowledge Graphs",
-   "link": "https://arxiv.org/abs/2605.10064",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2605.10064v4 Announce Type: replace Abstract: Self-evolving language-model agents must decide what to learn next and how to preserve what they have learned across iterations. Existing systems typically carry this cross-iteration knowledge as natural-language feedback, flat episodic memory, or implicit reinforcement signals, none of which cleanly supports a frozen weak backbone at inference time. This paper introduces MAGE (Multi-Agent Graph-guided Evolution), a framework that externalizes self-knowledge into a four-subgraph co-evolutionary knowledge graph. Its experience subgraph stores both teacher-written failure corrections and the learner's own past correct reasoning traces, which are retrieved as task-conditioned guidance for a frozen execution model. During evolution, the graph"
   }
  ]
 }

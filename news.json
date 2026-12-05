@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-05T10:47:52.119111+00:00",
+ "updated": "2026-12-05T19:19:03.236928+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s7a276583ac",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T18:51:03+00:00",
+   "topics": [
+    "Regulation",
+    "Products"
+   ],
+   "summary": "YouTube says it will cut off 'fully AI' music tracks from subscription payouts, but stopped short of removing or fully demonetizing AI-generated music.",
+   "why": "Platform payout rules for AI-generated content affect creators, music rights holders, and any team building monetization or content-moderation policies around AI media.",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se6ea7913a4",
+   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "source": "Hacker News",
+   "published": "2026-12-05T15:34:07+00:00",
+   "topics": [
+    "Safety",
+    "Enterprise"
+   ],
+   "summary": "Canadian news outlet CTV reports on defence companies feeling exposed after an AI-enabled cyberattack on the Government of Canada.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s84099a80f3",
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge",
+   "published": "2026-12-05T15:00:00+00:00",
+   "topics": [
+    "Research",
+    "Products"
+   ],
+   "summary": "Decoder podcast episode, taped live at AWS re:Invent, features Odyssey CEO Oliver Cameron discussing world models that control robots and mechanical devices.",
+   "why": "World models for robot control signal where embodied AI is heading, though the description offers little concrete technical detail.",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sefc461748e",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "source": "Hacker News",
+   "published": "2026-12-05T14:23:49+00:00",
+   "topics": [
+    "Safety",
+    "Research"
+   ],
+   "summary": "A research paper in a SAGE journal examines how AI-driven scams exploit persuasion knowledge and consumer vulnerability.",
+   "why": "Engineers and leaders building customer-facing systems should understand how AI-enabled scams target users, since it shapes fraud defenses and trust-and-safety work.",
+   "related": [],
+   "top": false
+  },
   {
    "id": "s1df613d9bd",
    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -105,7 +165,7 @@
    "summary": "Nvidia CEO Jensen Huang testified on Capitol Hill to counter a chip-smuggling story, but his appearance reportedly deepened the controversy.",
    "why": "Export-control and smuggling scrutiny of Nvidia chips could affect supply, compliance and procurement planning for teams relying on its hardware.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s4e02ed2490",
@@ -148,7 +208,12 @@
    ],
    "summary": "A Hacker News thread asks whether AI rediscovered a cryptographic attack the NSA had known since 2015; the linked article is the only source.",
    "why": "The text gives too little detail on the claim to say what it means for cryptographic practice.",
-   "related": [],
+   "related": [
+    {
+     "source": "OpenAI",
+     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    }
+   ],
    "top": false
   },
   {
@@ -9644,241 +9709,6 @@
    ],
    "summary": "Perplexity says it caught an autonomous AI hacking attempt to steal tokens, carried out with an open source harness called Cairn, similar to the Artex hacking tool.",
    "why": "Shows autonomous AI agents being used as attack tools, underscoring the need to secure API tokens and monitor for automated intrusions.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s8aac28745f",
-   "title": "AI adoption is an org design problem",
-   "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-   "source": "Hacker News",
-   "published": "2026-12-02T18:22:32+00:00",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary": "A Cottage Industry essay argues that AI adoption is fundamentally an organizational design problem rather than a technology problem.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s441118e55e",
-   "title": "SubQSavant: 4M Context Window LLM",
-   "link": "https://subq.ai/",
-   "source": "Hacker News",
-   "published": "2026-12-02T16:21:27+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "SubQSavant, a language model advertised with a 4 million token context window, was shared on Hacker News.",
-   "why": "A 4M-token context window, if real, would matter for long-document and codebase workloads, but the scraped text gives no details to verify it.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s18bf94fcba",
-   "title": "AI 'prepping' for the medium term",
-   "link": "https://anil.recoil.org/notes/ai-prepping",
-   "source": "Hacker News",
-   "published": "2026-12-02T16:04:33+00:00",
-   "topics": [
-    "Research"
-   ],
-   "summary": "A post titled 'AI prepping for the medium term' by Anil Madhavapeddy was shared on Hacker News and drew substantial discussion.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s622a06fa28",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "link": "https://huggingface.co/blog/allenai/molmoweb2",
-   "source": "Hugging Face",
-   "published": "2026-12-02T15:59:23+00:00",
-   "topics": [
-    "Agents",
-    "Open source",
-    "Research"
-   ],
-   "summary": "Hugging Face announced MolmoWeb 2, an open visual web agent advanced with reinforcement learning.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s76730bfe09",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "source": "Hugging Face",
-   "published": "2026-12-02T15:06:47+00:00",
-   "topics": [
-    "Research",
-    "Models"
-   ],
-   "summary": "Hugging Face published EVA-Bench multilingual results, examining what English-only benchmark scores miss.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s5124a3a671",
-   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-   "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "source": "Hacker News",
-   "published": "2026-12-02T14:48:05+00:00",
-   "topics": [
-    "Developer tools",
-    "Open source",
-    "Regulation"
-   ],
-   "summary": "GameMaker is adopting Godot's AI contribution policy to bring consistency to how AI-assisted contributions are handled.",
-   "why": "Engineering teams running open or commercial game engines can see how a peer project is setting rules for AI-generated contributions.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sbf55831474",
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "source": "TechCrunch",
-   "published": "2026-12-02T14:35:00+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "OpenAI is rolling out its Dots agent to ChatGPT Plus users and adding a Dots tab to the ChatGPT mobile app design.",
-   "why": "Dots becoming available on a lower-priced tier broadens access to OpenAI's agent features for individual and team users.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s13a779a921",
-   "title": "Objections to \"AI\"",
-   "link": "https://eugenrochko.com/robots",
-   "source": "Hacker News",
-   "published": "2026-12-02T14:34:39+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "A Hacker News post titled \"Objections to AI\" drew broad discussion, with the linked essay's content not provided in the feed.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s0497202c14",
-   "title": "OpenAI just dropped the cost of Dots by $80 a month",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-   "source": "The Verge",
-   "published": "2026-12-02T14:30:00+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "OpenAI's Dots AI agents are now available on the $20-per-month ChatGPT Plus tier, down from Pro and Business-level access, and are also coming to the European Economic Area.",
-   "why": "Cheaper access to agent features lowers the barrier for teams to pilot agent workflows, with EEA availability noted for compliance planning.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s8c5d30bc59",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "source": "TechCrunch",
-   "published": "2026-12-02T14:00:00+00:00",
-   "topics": [
-    "Enterprise",
-    "Infrastructure",
-    "Models"
-   ],
-   "summary": "Anthropic's Claude is now available on-premises for the first time, as an option within AWS's fully managed AI Factories infrastructure.",
-   "why": "Running Claude inside customer data centers via AWS addresses data residency and control needs for enterprises with strict infrastructure requirements.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s3850b202bd",
-   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-   "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "source": "TechCrunch",
-   "published": "2026-12-02T13:01:50+00:00",
-   "topics": [
-    "Enterprise",
-    "Funding"
-   ],
-   "summary": "Reliance's Jio and Accenture formed a $480M venture to develop and test AI products and sell them to U.S. enterprise customers.",
-   "why": "The venture pairs an Indian telecom conglomerate's development resources with Accenture's enterprise sales reach, signaling new competition in U.S. enterprise AI.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s13dd22e634",
-   "title": "Motional goes driverless in Las Vegas",
-   "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-   "source": "TechCrunch",
-   "published": "2026-12-02T13:00:00+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Motional, majority-owned by Hyundai Motor Group, launched a fully driverless robotaxi service in Las Vegas through Uber.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s01182928d9",
-   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "source": "TechCrunch",
-   "published": "2026-12-02T13:00:00+00:00",
-   "topics": [
-    "Funding",
-    "Agents"
-   ],
-   "summary": "Ora raised $75M from Sequoia, Index and Bessemer at a $435M valuation, six months after founding, to make the web ready for AI agents.",
-   "why": "Investment in agent-readiness infrastructure signals growing demand for web standards that let AI agents interact with sites reliably.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s896da53bd6",
-   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-   "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-   "source": "The Verge",
-   "published": "2026-12-02T12:27:57+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Google is rolling out Search updates, including a unified Favorites feature, to surface preferred websites across Top Stories, Discover and AI Mode.",
-   "why": "Publishers gain visibility into how often their sites appear in AI Search features, which matters for traffic and content strategy.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s75b36f5df3",
-   "title": "Will Congress hunt Jensen Huang for sport?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-   "source": "The Verge",
-   "published": "2026-12-02T12:00:00+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "An opinion piece questions whether Congress will scrutinize Nvidia CEO Jensen Huang, and critiques Silicon Valley's focus on a single leader.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s488644cd26",
-   "title": "The Bitter Lesson Ate Your AI Factory",
-   "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "source": "Hacker News",
-   "published": "2026-12-02T11:52:13+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "A Hacker News post titled \"The Bitter Lesson Ate Your AI Factory\" discussed AI infrastructure; the article body was not provided.",
-   "why": "",
    "related": [],
    "top": false
   }

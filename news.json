@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-04T19:10:09.421938+00:00",
+ "updated": "2026-12-05T01:51:26.879885+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s1df613d9bd",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T01:29:08+00:00",
+   "topics": [
+    "Enterprise",
+    "Regulation"
+   ],
+   "summary": "Nvidia's late quarterly SEC filing blames a problem with the \"tone at the top\" as a Huang probe continues.",
+   "why": "Governance issues at a major chip supplier could affect investor confidence and supply chain planning.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sc41741ad76",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T00:14:47+00:00",
+   "topics": [
+    "Models",
+    "Funding"
+   ],
+   "summary": "OpenAI's annualized revenue reportedly stalled around $50B, with a billing issue on its two new frontier models and ad revenue possibly improving.",
+   "why": "Revenue stagnation and billing problems on new frontier models may signal pricing and monetization pressure for AI platform customers.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s552772799c",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T22:07:35+00:00",
+   "topics": [
+    "Infrastructure",
+    "Enterprise"
+   ],
+   "summary": "TSMC will invest another $100 billion in its Arizona chip factory amid strong demand for chips.",
+   "why": "Expanded US fab capacity may ease future chip supply constraints for teams building AI and hardware products.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sde80ce686b",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T21:02:42+00:00",
+   "topics": [
+    "Safety",
+    "Research"
+   ],
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints, according to an Apollo Research executive.",
+   "why": "Restrictions on third-party evaluators affect how independently frontier model safety claims can be verified.",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1a7d017212",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "link": "https://github.com/needlestack/lest-c64",
+   "source": "Hacker News",
+   "published": "2026-12-04T19:33:25+00:00",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary": "A developer shared a C64 3D first-person game written in assembly by an LLM, drawing attention on Hacker News.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "s7bbc7bca5d",
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -29,7 +104,7 @@
    "summary": "President Trump said Jensen Huang had shown nothing criminal after two days of Senate Banking Committee hearings, though a day earlier he had said Republicans should act otherwise.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s28b623dd60",
@@ -105,7 +180,7 @@
    "summary": "DoorDash disclosed a data breach exposing user addresses and contact information from a November cyberattack, which it says used automated AI tools.",
    "why": "AI-automated attacks on production systems show why teams need to harden access controls and monitor for automated intrusion.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sf9fe623a4f",
@@ -164,7 +239,7 @@
    "summary": "The Verge reports new AI video tools can anchor generated video to real footage, making fake camera angles on real people possible and harder to detect.",
    "why": "Realistic reframing of real footage raises the bar for deepfake detection and provenance checks in media and trust workflows.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s31294d3d13",
@@ -13603,20 +13678,6 @@
    ],
    "summary": "Study using the PRISM dataset compares LLM attribute priorities users state in surveys with those implied by their ratings, testing whether eliciting preferences actually personalizes.",
    "why": "Suggests stated preferences may not predict revealed ones, so product teams should not assume explicit preference settings improve personalization.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "scdef79e1a2",
-   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-   "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "source": "Ars Technica",
-   "published": "2026-12-01T19:17:08+00:00",
-   "topics": [
-    "Research"
-   ],
-   "summary": "Ars Technica examines Anthropic's encryption paper, reporting that the new algorithm is wildly impractical but still matters.",
-   "why": "The text gives little detail on the algorithm's technical content, so the practical takeaway is limited to its impracticality.",
    "related": [],
    "top": false
   }

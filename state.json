@@ -1,20 +1,5 @@
 {
  "stories": {
-  "scdef79e1a2": {
-   "id": "scdef79e1a2",
-   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-   "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "source": "Ars Technica",
-   "category": "Industry",
-   "published": "2026-12-01T19:17:08+00:00",
-   "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
-   "related": [],
-   "summary": "Ars Technica examines Anthropic's encryption paper, reporting that the new algorithm is wildly impractical but still matters.",
-   "why": "The text gives little detail on the algorithm's technical content, so the practical takeaway is limited to its impracticality.",
-   "topics": [
-    "Research"
-   ]
-  },
   "s29a3cc365a": {
    "id": "s29a3cc365a",
    "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
@@ -14525,10 +14510,89 @@
     "Regulation",
     "Infrastructure"
    ]
+  },
+  "s1a7d017212": {
+   "id": "s1a7d017212",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "link": "https://github.com/needlestack/lest-c64",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-04T19:33:25+00:00",
+   "description": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 103 # Comments: 33",
+   "related": [],
+   "summary": "A developer shared a C64 3D first-person game written in assembly by an LLM, drawing attention on Hacker News.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ]
+  },
+  "sde80ce686b": {
+   "id": "sde80ce686b",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-04T21:02:42+00:00",
+   "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "related": [],
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints, according to an Apollo Research executive.",
+   "why": "Restrictions on third-party evaluators affect how independently frontier model safety claims can be verified.",
+   "topics": [
+    "Safety",
+    "Research"
+   ]
+  },
+  "s552772799c": {
+   "id": "s552772799c",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-04T22:07:35+00:00",
+   "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "related": [],
+   "summary": "TSMC will invest another $100 billion in its Arizona chip factory amid strong demand for chips.",
+   "why": "Expanded US fab capacity may ease future chip supply constraints for teams building AI and hardware products.",
+   "topics": [
+    "Infrastructure",
+    "Enterprise"
+   ]
+  },
+  "sc41741ad76": {
+   "id": "sc41741ad76",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-05T00:14:47+00:00",
+   "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "related": [],
+   "summary": "OpenAI's annualized revenue reportedly stalled around $50B, with a billing issue on its two new frontier models and ad revenue possibly improving.",
+   "why": "Revenue stagnation and billing problems on new frontier models may signal pricing and monetization pressure for AI platform customers.",
+   "topics": [
+    "Models",
+    "Funding"
+   ]
+  },
+  "s1df613d9bd": {
+   "id": "s1df613d9bd",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-05T01:29:08+00:00",
+   "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "related": [],
+   "summary": "Nvidia's late quarterly SEC filing blames a problem with the \"tone at the top\" as a Huang probe continues.",
+   "why": "Governance issues at a major chip supplier could affect investor confidence and supply chain planning.",
+   "topics": [
+    "Enterprise",
+    "Regulation"
+   ]
   }
  },
  "seen": {
-  "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means": "scdef79e1a2",
   "https://arxiv.org/abs/2612.00004": "s29a3cc365a",
   "https://arxiv.org/abs/2612.00012": "saf357f0ce8",
   "https://arxiv.org/abs/2612.00018": "s6cd45dd194",
@@ -15438,6 +15502,11 @@
   "https://openai.com/index/expanding-ai-access-california-government": "s9d20888656",
   "https://an.dywa.ng/ecc.html": "s28b623dd60",
   "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": "s4e02ed2490",
-  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": "s7bbc7bca5d"
+  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": "s7bbc7bca5d",
+  "https://github.com/needlestack/lest-c64": "s1a7d017212",
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": "sde80ce686b",
+  "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": "s552772799c",
+  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": "sc41741ad76",
+  "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues": "s1df613d9bd"
  }
 }

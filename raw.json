@@ -1,14 +1,54 @@
 {
- "updated": "2026-12-04T19:10:00.295643+00:00",
+ "updated": "2026-12-05T01:51:20.645381+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-05T01:29:08+00:00",
+   "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+  },
+  {
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-05T00:14:47+00:00",
+   "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+  },
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-04T22:07:35+00:00",
+   "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-04T21:02:42+00:00",
+   "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+  },
+  {
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "link": "https://github.com/needlestack/lest-c64",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-04T19:33:25+00:00",
+   "description": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 103 # Comments: 33"
+  },
   {
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
    "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
    "source": "TechCrunch",
    "category": "Industry",
    "published": "2026-12-04T18:52:15+00:00",
-   "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect."
+   "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
   },
   {
    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -24,7 +64,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T16:00:11+00:00",
-   "description": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 382 # Comments: 251"
+   "description": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 767 # Comments: 544"
   },
   {
    "title": "Expanding AI access for California’s public servants",
@@ -64,7 +104,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T13:35:38+00:00",
-   "description": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 448 # Comments: 244"
+   "description": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 567 # Comments: 319"
   },
   {
    "title": "The biggest obstacle to runaway AI is paying for compute",
@@ -80,7 +120,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T12:52:27+00:00",
-   "description": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 58 # Comments: 78"
+   "description": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 66 # Comments: 90"
   },
   {
    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
@@ -96,7 +136,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T07:24:44+00:00",
-   "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 350 # Comments: 283"
+   "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 482 # Comments: 345"
   },
   {
    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
@@ -2361,46 +2401,6 @@
    "category": "Research",
    "published": "2026-12-04T05:00:00+00:00",
    "description": "arXiv:2612.06312v1 Announce Type: cross Abstract: Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional "
-  },
-  {
-   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-   "link": "https://arxiv.org/abs/2612.06318",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2612.06318v1 Announce Type: cross Abstract: Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce T"
-  },
-  {
-   "title": "Agentic Geometric Perception",
-   "link": "https://arxiv.org/abs/2612.06322",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2612.06322v1 Announce Type: cross Abstract: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inf"
-  },
-  {
-   "title": "LEMMA-RCA: A Large Multi-modal Multi-domain Dataset for Root Cause Analysis",
-   "link": "https://arxiv.org/abs/2406.05375",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2406.05375v5 Announce Type: replace Abstract: Root cause analysis (RCA) is crucial for enhancing the reliability and performance of complex systems. However, progress in this field has been hindered by the lack of large-scale, open-source datasets tailored for RCA. To bridge this gap, we introduce LEMMA-RCA, a large dataset designed for diverse RCA tasks across multiple domains and modalities. LEMMA-RCA features various real-world fault scenarios from Information Technology (IT) and Operational Technology (OT) systems, including microservices, water distribution, and water treatment systems, with hundreds of system entities involved. We evaluate the performance of six baseline methods on LEMMA-RCA across various settings, including offline and online models, as well as single and mul"
-  },
-  {
-   "title": "Graph-to-Vision: Benchmarking Multi-Graph Visual Reasoning with Vision-Language Models",
-   "link": "https://arxiv.org/abs/2503.21435",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2503.21435v4 Announce Type: replace Abstract: Recent advances in Vision-Language Models (VLMs) have shown promising capabilities in interpreting visualized graph data, offering a perspective on graph-structured reasoning that complements traditional Graph Neural Networks (GNNs) by dispensing with explicit graph construction. However, existing studies focus primarily on single-graph reasoning, leaving the critical challenge of multi-graph visual reasoning (MGVR) underexplored. In this work, we introduce the first comprehensive benchmark designed to evaluate and enhance the MGVR abilities of VLMs. Our benchmark covers four common graph types - knowledge graphs, flowcharts, mind maps, and route maps - and supports both homogeneous and heterogeneous graph groupings with tasks of increasi"
-  },
-  {
-   "title": "Large Language Models for Drug Overdose Prediction from Longitudinal Medical Records",
-   "link": "https://arxiv.org/abs/2504.11792",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-04T05:00:00+00:00",
-   "description": "arXiv:2504.11792v2 Announce Type: replace Abstract: The ability to predict drug overdose risk from a patient's medical records is crucial for timely intervention and prevention. Traditional machine learning models have shown promise in analyzing longitudinal medical records for this task. However, recent advancements in large language models (LLMs) offer an opportunity to enhance prediction performance by leveraging their ability to process long textual data and their inherent prior knowledge across diverse tasks. In this study, we assess the effectiveness of OpenAI's GPT-4o and Google's MedGemma-27B LLMs in predicting drug overdose events using patients' longitudinal insurance claims records. We evaluate their performance in both fine-tuned and zero-shot settings, comparing them to strong"
   }
  ]
 }

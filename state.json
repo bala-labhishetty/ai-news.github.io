@@ -9833,122 +9833,6 @@
     "Regulation"
    ]
   },
-  "s82621b6b31": {
-   "id": "s82621b6b31",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-02T19:29:16+00:00",
-   "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "related": [],
-   "summary": "Perplexity says it caught an autonomous AI hacking attempt to steal tokens, carried out with an open source harness called Cairn, similar to the Artex hacking tool.",
-   "why": "Shows autonomous AI agents being used as attack tools, underscoring the need to secure API tokens and monitor for automated intrusions.",
-   "topics": [
-    "Safety",
-    "Agents"
-   ]
-  },
-  "sf2921a4160": {
-   "id": "sf2921a4160",
-   "title": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-02T20:00:00+00:00",
-   "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "related": [],
-   "summary": "OpenAI Economic Research examines growing business use of frontier reasoning models and how usage varies across roles and capabilities.",
-   "why": "Usage data across roles can inform how enterprises prioritize reasoning model deployments and where adoption is strongest.",
-   "topics": [
-    "Research",
-    "Enterprise"
-   ]
-  },
-  "s94e1925493": {
-   "id": "s94e1925493",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-02T20:00:00+00:00",
-   "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "related": [],
-   "summary": "Leave a Nest's CIO describes how a visual check caught an outdated slide before a seminar and how he uses the same tool to handle IT requests in Slack.",
-   "why": "",
-   "topics": [
-    "Enterprise"
-   ]
-  },
-  "sde332f5138": {
-   "id": "sde332f5138",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-02T20:46:53+00:00",
-   "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "related": [
-    {
-     "source": "Hacker News",
-     "link": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
-     "title": "Sanders Declares a National Emergency on AI"
-    }
-   ],
-   "summary": "Senator Bernie Sanders declared AI a national emergency and urged Congress to prevent a catastrophe for humanity.",
-   "why": "A high-profile call for emergency congressional action signals possible future AI regulation that could affect product and compliance plans.",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  "s91372320f6": {
-   "id": "s91372320f6",
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-02T21:26:00+00:00",
-   "description": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 999 # Comments: 236",
-   "related": [],
-   "summary": "A WireGuard mailing list post proposes a post-quantum WireGuard and a WireGuard v2, along with other AI-related discoveries.",
-   "why": "Post-quantum VPN design is relevant to teams planning quantum-resistant networking, though the text provides limited detail.",
-   "topics": [
-    "Open source",
-    "Safety"
-   ]
-  },
-  "s3396674485": {
-   "id": "s3396674485",
-   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-   "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-02T21:58:18+00:00",
-   "description": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-   "related": [],
-   "summary": "The US Department of Energy and NVIDIA discussed the first year of the Genesis Mission, which has moved from executive order to hundreds of projects.",
-   "why": "",
-   "topics": [
-    "Research",
-    "Infrastructure"
-   ]
-  },
-  "s1dddb530f1": {
-   "id": "s1dddb530f1",
-   "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
-   "link": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-03T00:23:12+00:00",
-   "description": "Article URL: https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana Comments URL: https://news.ycombinator.com/item?id=50738805 Points: 55 # Comments: 24",
-   "related": [],
-   "summary": "Iran threatened to attack AI data centers, and US residents have reportedly sent facility addresses of sites in Texas, Arizona, Ohio and Louisiana.",
-   "why": "Physical threats to data center sites raise security and resilience concerns for infrastructure operators and their planning.",
-   "topics": [
-    "Infrastructure",
-    "Safety"
-   ]
-  },
   "sa2bbe83533": {
    "id": "sa2bbe83533",
    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -10356,6 +10240,75 @@
    "topics": [
     "Regulation",
     "Products"
+   ]
+  },
+  "s04429c3ba4": {
+   "id": "s04429c3ba4",
+   "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+   "link": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-05T17:04:27+00:00",
+   "description": "Article URL: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/ Comments URL: https://news.ycombinator.com/item?id=50775498 Points: 56 # Comments: 5",
+   "related": [],
+   "summary": "Google reportedly replaced a Chrome P-256 signing key 11 days before an NSA warning about AI and cryptography.",
+   "why": "Key rotation timing around a government cryptography warning suggests security teams should review signing key lifecycles and crypto agility.",
+   "topics": [
+    "Safety",
+    "Infrastructure"
+   ]
+  },
+  "saa094c6772": {
+   "id": "saa094c6772",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-05T19:49:32+00:00",
+   "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+   "related": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+    }
+   ],
+   "summary": "OpenAI and Anthropic said they separately found weaknesses in the mathematics underlying internet cryptography and disclosed them to the US government.",
+   "why": "Flaws in foundational cryptographic systems could affect security planning, so engineers should watch for guidance on migration and mitigation.",
+   "topics": [
+    "Safety",
+    "Research"
+   ]
+  },
+  "s94cee7c058": {
+   "id": "s94cee7c058",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-05T21:20:56+00:00",
+   "description": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 154 # Comments: 50",
+   "related": [],
+   "summary": "Brazil is reportedly seeking payment from Google over AI-generated fake doctors appearing on YouTube.",
+   "why": "Shows governments may hold platforms financially liable for AI-generated medical misinformation, a compliance risk for teams deploying generative content.",
+   "topics": [
+    "Regulation",
+    "Safety"
+   ]
+  },
+  "sf9c8f6bb2c": {
+   "id": "sf9c8f6bb2c",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-05T22:46:47+00:00",
+   "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+   "related": [],
+   "summary": "Pioneer Works, a Red Hook arts nonprofit, apologized and faced backlash from artists after hosting Palantir's holiday party, and cancelled its Press Play festival.",
+   "why": "",
+   "topics": [
+    "Enterprise"
    ]
   }
  },
@@ -10976,14 +10929,6 @@
   "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": "s552772799c",
   "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": "sc41741ad76",
   "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues": "s1df613d9bd",
-  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens": "s82621b6b31",
-  "https://openai.com/index/the-demand-for-frontier-intelligence": "sf2921a4160",
-  "https://openai.com/business/customer-stories/leave-a-nest": "s94e1925493",
-  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity": "sde332f5138",
-  "https://lists.zx2c4.com/pipermail/wireguard/2026-december/009817.html": "s91372320f6",
-  "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": "s3396674485",
-  "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana": "s1dddb530f1",
-  "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai": "sde332f5138",
   "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex": "sa2bbe83533",
   "https://openai.com/business/customer-stories/pillsbury": "s66a22631f3",
   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026": "s62820b412c",
@@ -11012,6 +10957,11 @@
   "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": "s84099a80f3",
   "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada": "se6ea7913a4",
   "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall": "s7bbc7bca5d",
-  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": "s7a276583ac"
+  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": "s7a276583ac",
+  "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa": "s04429c3ba4",
+  "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "saa094c6772",
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": "saa094c6772",
+  "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors": "s94cee7c058",
+  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "sf9c8f6bb2c"
  }
 }

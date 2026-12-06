@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-05T19:19:03.236928+00:00",
+ "updated": "2026-12-06T01:43:59.022677+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sf9c8f6bb2c",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge",
+   "published": "2026-12-05T22:46:47+00:00",
+   "topics": [
+    "Enterprise"
+   ],
+   "summary": "Pioneer Works, a Red Hook arts nonprofit, apologized and faced backlash from artists after hosting Palantir's holiday party, and cancelled its Press Play festival.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s94cee7c058",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "source": "Hacker News",
+   "published": "2026-12-05T21:20:56+00:00",
+   "topics": [
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "Brazil is reportedly seeking payment from Google over AI-generated fake doctors appearing on YouTube.",
+   "why": "Shows governments may hold platforms financially liable for AI-generated medical misinformation, a compliance risk for teams deploying generative content.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "saa094c6772",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge",
+   "published": "2026-12-05T19:49:32+00:00",
+   "topics": [
+    "Safety",
+    "Research"
+   ],
+   "summary": "OpenAI and Anthropic said they separately found weaknesses in the mathematics underlying internet cryptography and disclosed them to the US government.",
+   "why": "Flaws in foundational cryptographic systems could affect security planning, so engineers should watch for guidance on migration and mitigation.",
+   "related": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+   ],
+   "top": true
+  },
   {
    "id": "s7a276583ac",
    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
@@ -15,7 +64,22 @@
    "summary": "YouTube says it will cut off 'fully AI' music tracks from subscription payouts, but stopped short of removing or fully demonetizing AI-generated music.",
    "why": "Platform payout rules for AI-generated content affect creators, music rights holders, and any team building monetization or content-moderation policies around AI media.",
    "related": [],
-   "top": false
+   "top": true
+  },
+  {
+   "id": "s04429c3ba4",
+   "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+   "link": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+   "source": "Hacker News",
+   "published": "2026-12-05T17:04:27+00:00",
+   "topics": [
+    "Safety",
+    "Infrastructure"
+   ],
+   "summary": "Google reportedly replaced a Chrome P-256 signing key 11 days before an NSA warning about AI and cryptography.",
+   "why": "Key rotation timing around a government cryptography warning suggests security teams should review signing key lifecycles and crypto agility.",
+   "related": [],
+   "top": true
   },
   {
    "id": "se6ea7913a4",
@@ -75,7 +139,7 @@
    "summary": "Nvidia's late quarterly SEC filing blames a problem with the \"tone at the top\" as a Huang probe continues.",
    "why": "Governance issues at a major chip supplier could affect investor confidence and supply chain planning.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sc41741ad76",
@@ -90,7 +154,7 @@
    "summary": "OpenAI's annualized revenue reportedly stalled around $50B, with a billing issue on its two new frontier models and ad revenue possibly improving.",
    "why": "Revenue stagnation and billing problems on new frontier models may signal pricing and monetization pressure for AI platform customers.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s552772799c",
@@ -105,7 +169,7 @@
    "summary": "TSMC will invest another $100 billion in its Arizona chip factory amid strong demand for chips.",
    "why": "Expanded US fab capacity may ease future chip supply constraints for teams building AI and hardware products.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sde80ce686b",
@@ -120,7 +184,7 @@
    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints, according to an Apollo Research executive.",
    "why": "Restrictions on third-party evaluators affect how independently frontier model safety claims can be verified.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s1a7d017212",
@@ -9601,114 +9665,6 @@
    ],
    "summary": "OpenAI has reversed a decision to cut off Cursor, reaching a new deal with SpaceX.",
    "why": "Changes in access to Cursor, a widely used coding tool, may affect developer tooling choices and vendor dependencies.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s1dddb530f1",
-   "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
-   "link": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-   "source": "Hacker News",
-   "published": "2026-12-03T00:23:12+00:00",
-   "topics": [
-    "Infrastructure",
-    "Safety"
-   ],
-   "summary": "Iran threatened to attack AI data centers, and US residents have reportedly sent facility addresses of sites in Texas, Arizona, Ohio and Louisiana.",
-   "why": "Physical threats to data center sites raise security and resilience concerns for infrastructure operators and their planning.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s3396674485",
-   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-   "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-   "source": "NVIDIA",
-   "published": "2026-12-02T21:58:18+00:00",
-   "topics": [
-    "Research",
-    "Infrastructure"
-   ],
-   "summary": "The US Department of Energy and NVIDIA discussed the first year of the Genesis Mission, which has moved from executive order to hundreds of projects.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s91372320f6",
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "source": "Hacker News",
-   "published": "2026-12-02T21:26:00+00:00",
-   "topics": [
-    "Open source",
-    "Safety"
-   ],
-   "summary": "A WireGuard mailing list post proposes a post-quantum WireGuard and a WireGuard v2, along with other AI-related discoveries.",
-   "why": "Post-quantum VPN design is relevant to teams planning quantum-resistant networking, though the text provides limited detail.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sde332f5138",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch",
-   "published": "2026-12-02T20:46:53+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "Senator Bernie Sanders declared AI a national emergency and urged Congress to prevent a catastrophe for humanity.",
-   "why": "A high-profile call for emergency congressional action signals possible future AI regulation that could affect product and compliance plans.",
-   "related": [
-    {
-     "source": "Hacker News",
-     "link": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/"
-    }
-   ],
-   "top": false
-  },
-  {
-   "id": "sf2921a4160",
-   "title": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "source": "OpenAI",
-   "published": "2026-12-02T20:00:00+00:00",
-   "topics": [
-    "Research",
-    "Enterprise"
-   ],
-   "summary": "OpenAI Economic Research examines growing business use of frontier reasoning models and how usage varies across roles and capabilities.",
-   "why": "Usage data across roles can inform how enterprises prioritize reasoning model deployments and where adoption is strongest.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s94e1925493",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "source": "OpenAI",
-   "published": "2026-12-02T20:00:00+00:00",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary": "Leave a Nest's CIO describes how a visual check caught an outdated slide before a seminar and how he uses the same tool to handle IT requests in Slack.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s82621b6b31",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch",
-   "published": "2026-12-02T19:29:16+00:00",
-   "topics": [
-    "Safety",
-    "Agents"
-   ],
-   "summary": "Perplexity says it caught an autonomous AI hacking attempt to steal tokens, carried out with an open source harness called Cairn, similar to the Artex hacking tool.",
-   "why": "Shows autonomous AI agents being used as attack tools, underscoring the need to secure API tokens and monitor for automated intrusions.",
    "related": [],
    "top": false
   }

@@ -1,14 +1,46 @@
 {
- "updated": "2026-12-06T10:27:48.447379+00:00",
+ "updated": "2026-12-06T19:19:18.665079+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-06T19:11:59+00:00",
+   "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
+  },
+  {
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-06T16:32:36+00:00",
+   "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+  },
+  {
+   "title": "YouTube is demonetizing AI music",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-06T16:21:15+00:00",
+   "description": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]"
+  },
+  {
+   "title": "LLM UI Smells and How to Avoid Them",
+   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-06T13:36:11+00:00",
+   "description": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 395 # Comments: 175"
+  },
   {
    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
    "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-06T02:30:00+00:00",
-   "description": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 71 # Comments: 14"
+   "description": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 103 # Comments: 34"
   },
   {
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -24,7 +56,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-05T21:20:56+00:00",
-   "description": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 184 # Comments: 72"
+   "description": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 196 # Comments: 86"
   },
   {
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -56,7 +88,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-05T17:04:27+00:00",
-   "description": "Article URL: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/ Comments URL: https://news.ycombinator.com/item?id=50775498 Points: 58 # Comments: 6"
+   "description": "Article URL: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/ Comments URL: https://news.ycombinator.com/item?id=50775498 Points: 60 # Comments: 6"
   },
   {
    "title": "Jensen Huang does not recall",
@@ -72,7 +104,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-05T15:34:07+00:00",
-   "description": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 81 # Comments: 12"
+   "description": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 82 # Comments: 12"
   },
   {
    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -88,7 +120,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-05T14:23:49+00:00",
-   "description": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 141 # Comments: 52"
+   "description": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 148 # Comments: 59"
   },
   {
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -136,7 +168,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T19:33:25+00:00",
-   "description": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 128 # Comments: 53"
+   "description": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 129 # Comments: 55"
   },
   {
    "title": "Who is accountable for the acts of AI systems?",
@@ -144,7 +176,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T19:20:57+00:00",
-   "description": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 56 # Comments: 73"
+   "description": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 57 # Comments: 74"
   },
   {
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -176,7 +208,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T16:00:11+00:00",
-   "description": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 986 # Comments: 672"
+   "description": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 992 # Comments: 675"
   },
   {
    "title": "Expanding AI access for California’s public servants",
@@ -216,7 +248,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T13:35:38+00:00",
-   "description": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 615 # Comments: 349"
+   "description": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 620 # Comments: 353"
   },
   {
    "title": "The biggest obstacle to runaway AI is paying for compute",
@@ -232,7 +264,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T12:52:27+00:00",
-   "description": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 85 # Comments: 109"
+   "description": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 86 # Comments: 110"
   },
   {
    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
@@ -248,7 +280,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-04T07:24:44+00:00",
-   "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 702 # Comments: 479"
+   "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 713 # Comments: 481"
   },
   {
    "title": "I quit big tech to build with AI",
@@ -336,15 +368,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-03T20:58:47+00:00",
-   "description": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 264 # Comments: 242"
-  },
-  {
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-03T20:22:46+00:00",
-   "description": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]"
+   "description": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 265 # Comments: 242"
   },
   {
    "title": "The most important indicator in AI hasn’t turned red yet",
@@ -377,14 +401,6 @@
    "category": "AI Labs",
    "published": "2026-12-03T18:00:00+00:00",
    "description": "Mid-conversation instruction and tool changes preview"
-  },
-  {
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-03T18:00:00+00:00",
-   "description": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]"
   },
   {
    "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
@@ -467,14 +483,6 @@
    "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
   },
   {
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-03T14:20:33+00:00",
-   "description": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
-  },
-  {
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
    "link": "https://openai.com/business/customer-stories/intuit",
    "source": "OpenAI",
@@ -520,7 +528,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-03T08:18:38+00:00",
-   "description": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 547 # Comments: 463"
+   "description": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 548 # Comments: 465"
   },
   {
    "title": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -544,7 +552,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-03T01:34:12+00:00",
-   "description": "Article URL: https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/ Comments URL: https://news.ycombinator.com/item?id=50739428 Points: 58 # Comments: 49"
+   "description": "Article URL: https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/ Comments URL: https://news.ycombinator.com/item?id=50739428 Points: 58 # Comments: 50"
   },
   {
    "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
@@ -568,7 +576,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-02T21:26:00+00:00",
-   "description": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1003 # Comments: 238"
+   "description": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 1005 # Comments: 238"
   },
   {
    "title": "The demand for frontier intelligence",
@@ -585,14 +593,6 @@
    "category": "AI Labs",
    "published": "2026-12-02T20:00:00+00:00",
    "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-  },
-  {
-   "title": "AI adoption is an org design problem",
-   "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-02T18:22:32+00:00",
-   "description": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 199 # Comments: 180"
   },
   {
    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",

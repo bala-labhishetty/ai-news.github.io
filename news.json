@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-06T19:19:24.167855+00:00",
+ "updated": "2026-12-07T01:54:01.893306+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s7e6dd98f87",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T21:42:49+00:00",
+   "topics": [
+    "Products",
+    "Developer tools",
+    "Funding"
+   ],
+   "summary": "Vibe-coding startup Anything is shutting down its AI app builder, about a year after reaching a $100M valuation, and recommending customers migrate to Replit.",
+   "why": "Shows how quickly AI app-builder startups can fail, and gives teams relying on such platforms a reason to plan for vendor exit.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s57f715b733",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T21:03:40+00:00",
+   "topics": [
+    "Regulation"
+   ],
+   "summary": "Saturday Night Live satirized Nvidia CEO Jensen Huang's Senate hearing and its bipartisan tone.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s92867ef7c2",
+   "title": "StudyBolt – Every AI study tool combined into one platform",
+   "link": "https://studybolt.ai/",
+   "source": "Hacker News",
+   "published": "2026-12-06T20:59:31+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "StudyBolt, a new platform, aims to combine all AI study tools into one place, and was posted on Hacker News.",
+   "why": "A consolidated study product is a minor consumer offering with little direct relevance to engineering or technical leadership.",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s2a38e38936",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T20:29:22+00:00",
+   "topics": [
+    "Regulation"
+   ],
+   "summary": "U.S. Attorney General Todd Blanche appeared on several Sunday news shows to defend Nvidia and said it did not commit any crimes.",
+   "why": "Government scrutiny of a leading AI chipmaker could affect supply, regulation and enterprise planning, though the text gives few details.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "scd4c629de4",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "source": "Hacker News",
+   "published": "2026-12-06T20:29:13+00:00",
+   "topics": [
+    "Regulation",
+    "Research"
+   ],
+   "summary": "Reuters reports the U.S. NSA is weighing restrictions on AI-powered cryptography work.",
+   "why": "Possible limits on AI-driven cryptography research could affect security engineering teams and their research and tooling plans.",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s4b3fac51bd",
+   "title": "Learnings from running an LLM honeypot network",
+   "link": "https://vectoral.com/blog/llm-honeypot-network",
+   "source": "Hacker News",
+   "published": "2026-12-06T20:02:17+00:00",
+   "topics": [
+    "Safety",
+    "Research"
+   ],
+   "summary": "A blog post shares lessons learned from running a network of LLM honeypots, decoys designed to attract and observe attacks.",
+   "why": "Practical operational findings from LLM-based honeypots may help security teams studying threats against AI systems.",
+   "related": [],
+   "top": false
+  },
   {
    "id": "sde9e873ad9",
    "title": "Apple could build an App Store for AI agents",
@@ -31,7 +119,7 @@
    "summary": "Pangram CEO Max Spero says its AI detection tool should not be treated as infallible.",
    "why": "Engineers relying on AI-text detectors should account for error rates and avoid treating their outputs as definitive proof.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "see15c5b8f7",
@@ -89,7 +177,7 @@
    "summary": "Brazil is reportedly seeking payment from Google over AI-generated fake doctors appearing on YouTube.",
    "why": "Shows governments may hold platforms financially liable for AI-generated medical misinformation, a compliance risk for teams deploying generative content.",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "saa094c6772",
@@ -109,7 +197,7 @@
      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     }
    ],
-   "top": true
+   "top": false
   },
   {
    "id": "s7a276583ac",
@@ -4958,226 +5046,6 @@
    ],
    "summary": "Researchers introduce MAGE, a multi-agent self-evolution framework that stores agent self-knowledge in a four-subgraph co-evolutionary knowledge graph.",
    "why": "Suggests a structured knowledge-graph memory approach for improving frozen, weaker LLM backbones at inference time.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6adc200fb4",
-   "title": "I quit big tech to build with AI",
-   "link": "https://drawsolve.com/blog/building-with-ai",
-   "source": "Hacker News",
-   "published": "2026-12-04T00:55:48+00:00",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ],
-   "summary": "A former Big Tech hardware engineer describes building a physics engine solo with coding agents, cutting a 89-step pipeline to 15 steps as newer models improved.",
-   "why": "Offers a firsthand example of how rapidly improving frontier models can make complex engineering pipelines obsolete and simpler.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s98d7e4733e",
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "source": "TechCrunch",
-   "published": "2026-12-04T00:35:52+00:00",
-   "topics": [
-    "Regulation",
-    "Infrastructure"
-   ],
-   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang's credibility over chip smuggling to China, his ties to Trump, and an affair with a former Megaspeed executive.",
-   "why": "Scrutiny of Nvidia leadership and China chip export enforcement could affect supply, export compliance, and sector regulation.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s043c60839e",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "source": "TechCrunch",
-   "published": "2026-12-04T00:14:12+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "Senate Banking Committee's top Democrat Elizabeth Warren said she would discuss referring Jensen Huang to the Justice Department for possible prosecution.",
-   "why": "A possible criminal referral of a major chip executive could create legal and supply-chain uncertainty for companies depending on Nvidia.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6c7d117aaa",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "source": "OpenAI",
-   "published": "2026-12-04T00:00:00+00:00",
-   "topics": [
-    "Developer tools",
-    "Enterprise"
-   ],
-   "summary": "Sierra says it used OpenAI's Codex to complete three months of work in two days while building and scaling an internal AI platform.",
-   "why": "A concrete case of coding agents being used to build internal AI platforms, though the article's details on methods and results are limited.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sdbb2285f26",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "link": "https://huggingface.co/blog/qwen4",
-   "source": "Hugging Face",
-   "published": "2026-12-04T00:00:00+00:00",
-   "topics": [
-    "Models",
-    "Open source"
-   ],
-   "summary": "Hugging Face announced Qwen 4, a model it describes as cutting-edge intelligence for on-device use.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sef6f5fe531",
-   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-   "source": "NVIDIA",
-   "published": "2026-12-03T23:53:06+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "NVIDIA's Gilad Shainer, speaking at GTC Washington, said networking connects racks of servers into a single unit of computing for AI factories.",
-   "why": "Highlights that networking fabric is becoming central to how large AI clusters operate as one system.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "scf0ab39016",
-   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
-   "source": "NVIDIA",
-   "published": "2026-12-03T23:41:53+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "NVIDIA's Warren Barkley says next-generation AI data centers can adjust computing load like a dimmer to ease grid strain, rather than running like an on-off switch.",
-   "why": "Grid-responsive data center design affects power planning and how infrastructure teams manage compute demand.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sa9a9d5e638",
-   "title": "Silicon Valley, is this your king?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "source": "The Verge",
-   "published": "2026-12-03T23:15:00+00:00",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary": "A Verge opinion piece questions the claim that Jensen Huang is indispensable, citing his Senate Banking Committee testimony.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sdd65416516",
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "source": "The Verge",
-   "published": "2026-12-03T22:59:14+00:00",
-   "topics": [
-    "Safety",
-    "Research"
-   ],
-   "summary": "Warnings from Cloudflare's CEO and others about AI breaking encryption, including calls for stronger standards, are described as largely rumor-driven.",
-   "why": "Frames the encryption-threat debate, which matters for planning cryptographic migration timelines without overreacting to hype.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s5b9ed455b4",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T22:22:38+00:00",
-   "topics": [
-    "Products",
-    "Developer tools"
-   ],
-   "summary": "Emergent and Replit are integrating Google Ads into their AI vibe-coding platforms to help users attract customers.",
-   "why": "Signals monetization shifts in AI coding platforms and raises spam and quality concerns for platform operators.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s4e8d462775",
-   "title": "Redmond WA Police secretly implemented AI mass surveillance",
-   "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "source": "Hacker News",
-   "published": "2026-12-03T20:58:47+00:00",
-   "topics": [
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "Eastside Watch reports that Redmond, Washington police secretly implemented AI mass surveillance.",
-   "why": "Undisclosed AI surveillance raises accountability and privacy issues that matter for engineers building or deploying such systems.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s868471174b",
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "source": "The Verge",
-   "published": "2026-12-03T20:22:46+00:00",
-   "topics": [
-    "Regulation",
-    "Infrastructure"
-   ],
-   "summary": "A complaint filed with the UN Human Rights Council alleges OpenAI fails to prevent human rights harms from climate effects of its energy-hungry data centers.",
-   "why": "Puts AI data center energy use into a human rights framing, which may influence future reporting and regulatory expectations.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s705fe42cba",
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T19:59:55+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "GPU rental prices are holding steady, suggesting the compute market is not yet signaling trouble for Nvidia.",
-   "why": "GPU rental pricing is a useful indicator for teams planning compute costs and capacity.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s28ab320617",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "source": "TechCrunch",
-   "published": "2026-12-03T19:52:11+00:00",
-   "topics": [
-    "Regulation",
-    "Infrastructure"
-   ],
-   "summary": "Nvidia CEO Jensen Huang told a Senate hearing that supply chain leakages make it impossible to reliably track chips once customers resell them.",
-   "why": "Shows regulators' focus on chip export compliance and tracking, which affects how hardware buyers and cloud operators document and control GPU distribution.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s1951457b69",
-   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-   "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-   "source": "Ars Technica",
-   "published": "2026-12-03T19:28:02+00:00",
-   "topics": [
-    "Safety",
-    "Regulation"
-   ],
-   "summary": "The NSA advised organizations to move immediately to quantum-safe cryptography, though the article gives few specifics about the reasoning.",
-   "why": "Signals urgency for planning post-quantum cryptography migration, though the source gives little detail on timelines or specific requirements.",
    "related": [],
    "top": false
   }

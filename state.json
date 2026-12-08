@@ -1,298 +1,5 @@
 {
  "stories": {
-  "sd344f88211": {
-   "id": "sd344f88211",
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-04T12:00:00+00:00",
-   "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-   "related": [],
-   "summary": "The Verge reports new AI video tools can anchor generated video to real footage, making fake camera angles on real people possible and harder to detect.",
-   "why": "Realistic reframing of real footage raises the bar for deepfake detection and provenance checks in media and trust workflows.",
-   "topics": [
-    "Products",
-    "Safety"
-   ]
-  },
-  "s49db83e253": {
-   "id": "s49db83e253",
-   "title": "Ask HN: What non-AI products are you working on?",
-   "link": "https://news.ycombinator.com/item?id=50760079",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-04T12:52:27+00:00",
-   "description": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 58 # Comments: 78",
-   "related": [],
-   "summary": "A Hacker News question asks developers what non-AI products they are building, noting many products do not need AI features.",
-   "why": "",
-   "topics": [
-    "Products"
-   ]
-  },
-  "s0acf9cc3b8": {
-   "id": "s0acf9cc3b8",
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-04T13:00:00+00:00",
-   "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-   "related": [],
-   "summary": "An article argues that finding and paying for compute may be the mundane obstacle slowing AI agents from spreading unchecked.",
-   "why": "Compute access and payment, not only model capability, may constrain how autonomous agents scale in practice.",
-   "topics": [
-    "Agents",
-    "Infrastructure"
-   ]
-  },
-  "sf9fe623a4f": {
-   "id": "sf9fe623a4f",
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-04T13:35:38+00:00",
-   "description": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 448 # Comments: 244",
-   "related": [],
-   "summary": "A Hacker News post says a Google Cloud AI usage alert fired about 10 hours late, leading to a reported $76K bill.",
-   "why": "Delayed billing alerts on Vertex AI can cause large unexpected charges, so teams should verify alert timing and set hard spending limits.",
-   "topics": [
-    "Infrastructure",
-    "Developer tools"
-   ]
-  },
-  "s3acae8b228": {
-   "id": "s3acae8b228",
-   "title": "DoorDash systems were hacked using ‘automated AI tools’",
-   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-04T13:57:34+00:00",
-   "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-   "related": [],
-   "summary": "DoorDash disclosed a data breach exposing user addresses and contact information from a November cyberattack, which it says used automated AI tools.",
-   "why": "AI-automated attacks on production systems show why teams need to harden access controls and monitor for automated intrusion.",
-   "topics": [
-    "Safety",
-    "Enterprise"
-   ]
-  },
-  "sebae6aa04a": {
-   "id": "sebae6aa04a",
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-04T15:30:06+00:00",
-   "description": "",
-   "related": [],
-   "summary": "Hugging Face announced Ash, a physical AI model built for edge devices.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Infrastructure"
-   ]
-  },
-  "sfbb2fc1e71": {
-   "id": "sfbb2fc1e71",
-   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-   "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-04T15:47:36+00:00",
-   "description": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
-   "related": [],
-   "summary": "AWS published a guide to setting up four native usage datasets for AWS Quick and Kiro, covering adoption, usage, agent hours and access control.",
-   "why": "Platform leads can use these datasets to track agent usage and costs across their organization and control who can read them.",
-   "topics": [
-    "Developer tools",
-    "Enterprise",
-    "Agents"
-   ]
-  },
-  "s9d20888656": {
-   "id": "s9d20888656",
-   "title": "Expanding AI access for California’s public servants",
-   "link": "https://openai.com/index/expanding-ai-access-california-government",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-04T16:00:00+00:00",
-   "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "related": [],
-   "summary": "OpenAI is offering eligible California state and local agencies ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
-   "why": "Public-sector teams can evaluate discounted enterprise AI access, with a quote request process for eligible agencies.",
-   "topics": [
-    "Enterprise",
-    "Products"
-   ]
-  },
-  "s28b623dd60": {
-   "id": "s28b623dd60",
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "link": "https://an.dywa.ng/ecc.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-04T16:00:11+00:00",
-   "description": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 382 # Comments: 251",
-   "related": [
-    {
-     "source": "OpenAI",
-     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-    }
-   ],
-   "summary": "A Hacker News thread asks whether AI rediscovered a cryptographic attack the NSA had known since 2015; the linked article is the only source.",
-   "why": "The text gives too little detail on the claim to say what it means for cryptographic practice.",
-   "topics": [
-    "Research",
-    "Safety"
-   ]
-  },
-  "s4e02ed2490": {
-   "id": "s4e02ed2490",
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-04T18:45:03+00:00",
-   "description": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
-   "related": [],
-   "summary": "President Trump said Jensen Huang had shown nothing criminal after two days of Senate Banking Committee hearings, though a day earlier he had said Republicans should act otherwise.",
-   "why": "",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  "s7bbc7bca5d": {
-   "id": "s7bbc7bca5d",
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-04T18:52:15+00:00",
-   "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
-   "related": [],
-   "summary": "Nvidia CEO Jensen Huang testified on Capitol Hill to counter a chip-smuggling story, but his appearance reportedly deepened the controversy.",
-   "why": "Export-control and smuggling scrutiny of Nvidia chips could affect supply, compliance and procurement planning for teams relying on its hardware.",
-   "topics": [
-    "Regulation",
-    "Infrastructure"
-   ]
-  },
-  "s1a7d017212": {
-   "id": "s1a7d017212",
-   "title": "C64 3D first person game written in assembly by an LLM",
-   "link": "https://github.com/needlestack/lest-c64",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-04T19:33:25+00:00",
-   "description": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 103 # Comments: 33",
-   "related": [],
-   "summary": "A developer shared a C64 3D first-person game written in assembly by an LLM, drawing attention on Hacker News.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ]
-  },
-  "sde80ce686b": {
-   "id": "sde80ce686b",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-04T21:02:42+00:00",
-   "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "related": [],
-   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already drawing complaints, according to an Apollo Research executive.",
-   "why": "Restrictions on third-party evaluators affect how independently frontier model safety claims can be verified.",
-   "topics": [
-    "Safety",
-    "Research"
-   ]
-  },
-  "s552772799c": {
-   "id": "s552772799c",
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-04T22:07:35+00:00",
-   "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-   "related": [],
-   "summary": "TSMC will invest another $100 billion in its Arizona chip factory amid strong demand for chips.",
-   "why": "Expanded US fab capacity may ease future chip supply constraints for teams building AI and hardware products.",
-   "topics": [
-    "Infrastructure",
-    "Enterprise"
-   ]
-  },
-  "sc41741ad76": {
-   "id": "sc41741ad76",
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-05T00:14:47+00:00",
-   "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-   "related": [],
-   "summary": "OpenAI's annualized revenue reportedly stalled around $50B, with a billing issue on its two new frontier models and ad revenue possibly improving.",
-   "why": "Revenue stagnation and billing problems on new frontier models may signal pricing and monetization pressure for AI platform customers.",
-   "topics": [
-    "Models",
-    "Funding"
-   ]
-  },
-  "s1df613d9bd": {
-   "id": "s1df613d9bd",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-05T01:29:08+00:00",
-   "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-   "related": [],
-   "summary": "Nvidia's late quarterly SEC filing blames a problem with the \"tone at the top\" as a Huang probe continues.",
-   "why": "Governance issues at a major chip supplier could affect investor confidence and supply chain planning.",
-   "topics": [
-    "Enterprise",
-    "Regulation"
-   ]
-  },
-  "sf72950c679": {
-   "id": "sf72950c679",
-   "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-04T18:44:07+00:00",
-   "description": "Article URL: https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html Comments URL: https://news.ycombinator.com/item?id=50765013 Points: 52 # Comments: 30",
-   "related": [],
-   "summary": "Bitcoin fell below $50,000 amid fears that AI could eventually break its cryptographic encryption.",
-   "why": "Shows market concern about AI threatening current cryptography, a risk relevant to planning post-quantum and encryption migration.",
-   "topics": [
-    "Safety",
-    "Research"
-   ]
-  },
-  "s145f49263e": {
-   "id": "s145f49263e",
-   "title": "Who is accountable for the acts of AI systems?",
-   "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-04T19:20:57+00:00",
-   "description": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 53 # Comments: 68",
-   "related": [],
-   "summary": "Harvard Magazine article examines who bears legal responsibility for the actions of AI systems.",
-   "why": "Liability for AI-caused harm remains unsettled, which affects how engineers document, test, and assign ownership of AI-driven systems.",
-   "topics": [
-    "Regulation",
-    "Safety"
-   ]
-  },
   "sefc461748e": {
    "id": "sefc461748e",
    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
@@ -5395,32 +5102,597 @@
     "Infrastructure",
     "Models"
    ]
+  },
+  "s779e4d3c7e": {
+   "id": "s779e4d3c7e",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-07T11:21:08+00:00",
+   "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+   "related": [],
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s7afd873653": {
+   "id": "s7afd873653",
+   "title": "Welcome to the age of AI paranoia",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-07T12:30:00+00:00",
+   "description": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
+   "related": [],
+   "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when…",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s768d5fffc4": {
+   "id": "s768d5fffc4",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T13:00:00+00:00",
+   "description": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "related": [],
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "why": "",
+   "topics": [
+    "Funding"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s9f4d02c551": {
+   "id": "s9f4d02c551",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T14:00:00+00:00",
+   "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+   "related": [],
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Open source",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s89b592d257": {
+   "id": "s89b592d257",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T14:09:15+00:00",
+   "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "related": [],
+   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "why": "",
+   "topics": [
+    "Funding"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sdde32f4c69": {
+   "id": "sdde32f4c69",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T15:47:33+00:00",
+   "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "related": [],
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s399dec7e48": {
+   "id": "s399dec7e48",
+   "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:01:53+00:00",
+   "description": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, namespace design patterns, and security.",
+   "related": [],
+   "summary": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code.",
+   "why": "",
+   "topics": [
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s0fc19f9595": {
+   "id": "s0fc19f9595",
+   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:03:32+00:00",
+   "description": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand.",
+   "related": [],
+   "summary": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sea9c4bd2f1": {
+   "id": "sea9c4bd2f1",
+   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:04:49+00:00",
+   "description": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. See how Telia built it on Amazon Bedrock AgentCore.",
+   "related": [],
+   "summary": "Fewer than half of enterprise AI pilots reach production.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Developer tools",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s96d9bee915": {
+   "id": "s96d9bee915",
+   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:07:56+00:00",
+   "description": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation, per-item cost accounting, and no API keys or internet egress.",
+   "related": [],
+   "summary": "You built an agent CLI that works on a single item.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc98b6d0aad": {
+   "id": "sc98b6d0aad",
+   "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:10:22+00:00",
+   "description": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+   "related": [],
+   "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s3d4a1f5ce8": {
+   "id": "s3d4a1f5ce8",
+   "title": "Foundation first: an agentic approach to foundation model development",
+   "link": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:12:16+00:00",
+   "description": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't close the gap.",
+   "related": [],
+   "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s89e57fcc67": {
+   "id": "s89e57fcc67",
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:13:29+00:00",
+   "description": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in Strands Agents and AI Functions.",
+   "related": [],
+   "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Open source",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s2b3ff94d57": {
+   "id": "s2b3ff94d57",
+   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+   "link": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:15:32+00:00",
+   "description": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.",
+   "related": [],
+   "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s871e7b1ed8": {
+   "id": "s871e7b1ed8",
+   "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:16:39+00:00",
+   "description": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model.",
+   "related": [],
+   "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s5d94d1309a": {
+   "id": "s5d94d1309a",
+   "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:19:03+00:00",
+   "description": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
+   "related": [],
+   "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature.",
+   "why": "",
+   "topics": [
+    "Open source",
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s4945a78c42": {
+   "id": "s4945a78c42",
+   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:20:15+00:00",
+   "description": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three decisions that let a second workload reuse the foundation.",
+   "related": [],
+   "summary": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda.",
+   "why": "",
+   "topics": [
+    "Developer tools",
+    "Products",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s9670c5327b": {
+   "id": "s9670c5327b",
+   "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+   "link": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:20:50+00:00",
+   "description": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+   "related": [],
+   "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning.",
+   "why": "",
+   "topics": [
+    "Funding",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sedd33ae5f1": {
+   "id": "sedd33ae5f1",
+   "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:22:10+00:00",
+   "description": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
+   "related": [],
+   "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s44da750797": {
+   "id": "s44da750797",
+   "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:24:27+00:00",
+   "description": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result.",
+   "related": [],
+   "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s3512e873a6": {
+   "id": "s3512e873a6",
+   "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:24:34+00:00",
+   "description": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.",
+   "related": [],
+   "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Research"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s007e03f65a": {
+   "id": "s007e03f65a",
+   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:25:10+00:00",
+   "description": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
+   "related": [],
+   "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s4e05c7e476": {
+   "id": "s4e05c7e476",
+   "title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:45:13+00:00",
+   "description": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+   "related": [],
+   "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s0b2eba8cf0": {
+   "id": "s0b2eba8cf0",
+   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:54:18+00:00",
+   "description": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+   "related": [],
+   "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one.",
+   "why": "",
+   "topics": [
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s664c1a72d8": {
+   "id": "s664c1a72d8",
+   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T17:08:31+00:00",
+   "description": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
+   "related": [],
+   "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s84c676fec8": {
+   "id": "s84c676fec8",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-07T18:00:00+00:00",
+   "description": "Abstract intersecting boxes",
+   "related": [],
+   "summary": "Abstract intersecting boxes",
+   "why": "",
+   "topics": [
+    "Funding",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s3f1b15fb07": {
+   "id": "s3f1b15fb07",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-07T18:26:12+00:00",
+   "description": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+   "related": [],
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.",
+   "why": "",
+   "topics": [
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sf5e8afd938": {
+   "id": "sf5e8afd938",
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-07T18:28:21+00:00",
+   "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+   "related": [],
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
+   "why": "",
+   "topics": [
+    "Developer tools",
+    "Products",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s8e8c2c00b5": {
+   "id": "s8e8c2c00b5",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T20:00:00+00:00",
+   "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+   "related": [],
+   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd081aecc0d": {
+   "id": "sd081aecc0d",
+   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T21:20:42+00:00",
+   "description": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+   "related": [],
+   "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sefa09eb4f9": {
+   "id": "sefa09eb4f9",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T21:23:35+00:00",
+   "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "related": [],
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "scda57030a0": {
+   "id": "scda57030a0",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "source": "NVIDIA",
+   "category": "AI Labs",
+   "published": "2026-12-07T22:09:17+00:00",
+   "description": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+   "related": [],
+   "summary": "Researchers are best equipped to solve the problems that have long stumped their fields.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Research"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s7f97220b93": {
+   "id": "s7f97220b93",
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "source": "NVIDIA",
+   "category": "AI Labs",
+   "published": "2026-12-07T23:05:46+00:00",
+   "description": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+   "related": [],
+   "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future.",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s2343c14ddc": {
+   "id": "s2343c14ddc",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T23:21:34+00:00",
+   "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "related": [],
+   "summary": "Want AI to order a burrito for you?",
+   "why": "",
+   "topics": [
+    "Agents"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": "sd344f88211",
-  "https://news.ycombinator.com/item": "s49db83e253",
-  "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute": "s0acf9cc3b8",
-  "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai": "sf9fe623a4f",
-  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": "s3acae8b228",
-  "https://huggingface.co/blog/multiversecomputingcai/ash-a-compact-robot-model": "sebae6aa04a",
-  "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization": "sfbb2fc1e71",
-  "https://openai.com/index/expanding-ai-access-california-government": "s9d20888656",
-  "https://an.dywa.ng/ecc.html": "s28b623dd60",
-  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": "s4e02ed2490",
-  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger": "s7bbc7bca5d",
-  "https://github.com/needlestack/lest-c64": "s1a7d017212",
-  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": "sde80ce686b",
-  "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips": "s552772799c",
-  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": "sc41741ad76",
-  "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues": "s1df613d9bd",
-  "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html": "sf72950c679",
-  "https://www.harvardmagazine.com/ai/ai-legal-responsibility": "s145f49263e",
-  "https://openai.com/index/joint-statement-recent-advances-cryptography": "s28b623dd60",
   "https://journals.sagepub.com/doi/10.1177/10949968261487442": "sefc461748e",
   "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": "s84099a80f3",
   "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada": "se6ea7913a4",
-  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall": "s7bbc7bca5d",
   "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": "s7a276583ac",
   "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa": "s04429c3ba4",
   "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "saa094c6772",
@@ -5737,6 +6009,40 @@
   "https://arxiv.org/abs/2607.10474": "sc6bf0a3ad2",
   "https://arxiv.org/abs/2608.01271": "s68081aa494",
   "https://arxiv.org/abs/2608.02948": "s467c75d395",
-  "https://arxiv.org/abs/2608.03447": "sa8b24a712b"
+  "https://arxiv.org/abs/2608.03447": "sa8b24a712b",
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": "s779e4d3c7e",
+  "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": "s7afd873653",
+  "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety": "s768d5fffc4",
+  "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": "s9f4d02c551",
+  "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": "s89b592d257",
+  "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations": "sdde32f4c69",
+  "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore": "s399dec7e48",
+  "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore": "s0fc19f9595",
+  "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore": "sea9c4bd2f1",
+  "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock": "s96d9bee915",
+  "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock": "sc98b6d0aad",
+  "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development": "s3d4a1f5ce8",
+  "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents": "s89e57fcc67",
+  "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning": "s2b3ff94d57",
+  "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore": "s871e7b1ed8",
+  "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai": "s5d94d1309a",
+  "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock": "s4945a78c42",
+  "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies": "s9670c5327b",
+  "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore": "sedd33ae5f1",
+  "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick": "s44da750797",
+  "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation": "s3512e873a6",
+  "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai": "s007e03f65a",
+  "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage": "s4e05c7e476",
+  "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": "s0b2eba8cf0",
+  "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": "s664c1a72d8",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027": "s84c676fec8",
+  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": "s3f1b15fb07",
+  "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away": "sf5e8afd938",
+  "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label": "s8e8c2c00b5",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "sd081aecc0d",
+  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": "sefa09eb4f9",
+  "https://blogs.nvidia.com/blog/neurips-open-models-research": "scda57030a0",
+  "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": "s7f97220b93",
+  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries": "s2343c14ddc"
  }
 }

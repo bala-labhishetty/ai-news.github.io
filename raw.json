@@ -1,7 +1,279 @@
 {
- "updated": "2026-12-07T11:38:54.228156+00:00",
+ "updated": "2026-12-08T02:07:28.423075+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T23:21:34+00:00",
+   "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+  },
+  {
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "source": "NVIDIA",
+   "category": "AI Labs",
+   "published": "2026-12-07T23:05:46+00:00",
+   "description": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]"
+  },
+  {
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "source": "NVIDIA",
+   "category": "AI Labs",
+   "published": "2026-12-07T22:09:17+00:00",
+   "description": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]"
+  },
+  {
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T21:23:35+00:00",
+   "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+  },
+  {
+   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T21:20:42+00:00",
+   "description": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands."
+  },
+  {
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T20:00:00+00:00",
+   "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+  },
+  {
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-07T18:28:21+00:00",
+   "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…"
+  },
+  {
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-07T18:26:12+00:00",
+   "description": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]"
+  },
+  {
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-07T18:00:00+00:00",
+   "description": "Abstract intersecting boxes"
+  },
+  {
+   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T17:08:31+00:00",
+   "description": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency."
+  },
+  {
+   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:54:18+00:00",
+   "description": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials."
+  },
+  {
+   "title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:45:13+00:00",
+   "description": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%."
+  },
+  {
+   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:25:10+00:00",
+   "description": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city."
+  },
+  {
+   "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:24:34+00:00",
+   "description": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it."
+  },
+  {
+   "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:24:27+00:00",
+   "description": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result."
+  },
+  {
+   "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:22:10+00:00",
+   "description": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code."
+  },
+  {
+   "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+   "link": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:20:50+00:00",
+   "description": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines."
+  },
+  {
+   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:20:15+00:00",
+   "description": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three decisions that let a second workload reuse the foundation."
+  },
+  {
+   "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:19:03+00:00",
+   "description": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints."
+  },
+  {
+   "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:16:39+00:00",
+   "description": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model."
+  },
+  {
+   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+   "link": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:15:32+00:00",
+   "description": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%."
+  },
+  {
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:13:29+00:00",
+   "description": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in Strands Agents and AI Functions."
+  },
+  {
+   "title": "Foundation first: an agentic approach to foundation model development",
+   "link": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:12:16+00:00",
+   "description": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't close the gap."
+  },
+  {
+   "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:10:22+00:00",
+   "description": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS."
+  },
+  {
+   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:07:56+00:00",
+   "description": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation, per-item cost accounting, and no API keys or internet egress."
+  },
+  {
+   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:04:49+00:00",
+   "description": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. See how Telia built it on Amazon Bedrock AgentCore."
+  },
+  {
+   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:03:32+00:00",
+   "description": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand."
+  },
+  {
+   "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-07T16:01:53+00:00",
+   "description": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, namespace design patterns, and security."
+  },
+  {
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T15:47:33+00:00",
+   "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+  },
+  {
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T14:09:15+00:00",
+   "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+  },
+  {
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T14:00:00+00:00",
+   "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+  },
+  {
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-07T13:00:00+00:00",
+   "description": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+  },
+  {
+   "title": "Welcome to the age of AI paranoia",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-07T12:30:00+00:00",
+   "description": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]"
+  },
+  {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-07T11:21:08+00:00",
+   "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…"
+  },
   {
    "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
    "link": "https://arxiv.org/abs/2612.06323",
@@ -2129,278 +2401,6 @@
    "category": "Research",
    "published": "2026-12-07T05:00:00+00:00",
    "description": "arXiv:2510.14211v4 Announce Type: replace-cross Abstract: Multi-stage reasoning has emerged as an effective strategy for improving the reasoning capability of small language models by decomposing complex problems into sequential sub-stages. However, this comes at the cost of increased latency. We observe that existing adaptive acceleration techniques, such as layer skipping, struggle to balance efficiency and accuracy in this setting due to two key challenges: (1) stage-wise variation in skip sensitivity, and (2) extra generation of output tokens. To address these, we propose LiteStage, a latency-aware layer-skipping framework for multi-stage reasoning. LiteStage combines a stage-wise offline search that allocates optimal layer budgets with an online confidence-based generation early exit "
-  },
-  {
-   "title": "GENESIS: A Genetic Encoding for Simultaneous Genetic Optimisation of Network Service Function Chain Embeddings",
-   "link": "https://arxiv.org/abs/2512.09318",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2512.09318v2 Announce Type: replace-cross Abstract: Genetic algorithms (GA) have been widely used to address the $\\mathcal{NP}$-hard problem of embedding virtualised software network function chains in communication networks. Embedding of these service function chains consists of three sub-problems: chain composition, virtual network function embedding, and virtual link embedding. Despite the popularity of GA-based approaches, existing methods to address these sub-problems do so either sequentially or in partial combinations, overlooking their interdependencies and limiting the quality of the resulting solutions. A key challenge is the limitations of existing genetic encoding schemes. We propose a real-coded genetic encoding scheme called GENESIS to enable simultaneous solving of all"
-  },
-  {
-   "title": "Leviathan: Decoupling Input and Output Representations in Language Models",
-   "link": "https://arxiv.org/abs/2601.22040",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2601.22040v3 Announce Type: replace-cross Abstract: Many language models use a single matrix for input embedding and output projection. This couples two distinct objectives: token representation and discrimination over a vocabulary. This work introduces Leviathan, a transformer architecture that replaces the input embedding matrix with learned embedding vectorization (LEV), a compact continuous mapping from token indices to embeddings. Leviathan's output head remains untied for a parameter increase of as low as 0.2%. Under controlled comparisons with identical transformer backbones, Leviathan consistently improves language modeling performance over standard tied-embedding baselines across a 200M--1.2B parameter regime on The Pile with gains that grow during training. At 1.2B scale, L"
-  },
-  {
-   "title": "Complexity-theoretic tradeoffs between precision and expressivity in transformers",
-   "link": "https://arxiv.org/abs/2602.02707",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2602.02707v2 Announce Type: replace-cross Abstract: A common technique to accelerate inference and reduce the memory costs of transformers and related models is to restrict to low-precision weights and arithmetic. On the other hand, limiting numerical precision can constrain the set of functions that a transformer can represent. However, the precise relationship between precision and expressivity remains poorly understood. In this paper, we demonstrate a fine-grained theoretical tradeoff between expressivity and precision: For every $p$ we exhibit a function $\\Gamma$ which tests equalities, and prove that a one-layer softmax transformer can compute $\\Gamma$, with $p$ bits of precision, but not with $p\\!-\\!1$ bits of precision. Equality testing arises, both explicitly and implicitly, "
-  },
-  {
-   "title": "SLUM-i: Semi-Supervised Learning for Urban Mapping of Informal Settlements",
-   "link": "https://arxiv.org/abs/2602.04525",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2602.04525v4 Announce Type: replace-cross Abstract: Maps of informal settlements (slums) support urban planning, but segmenting them in satellite imagery requires pixel-level labels, which take local knowledge to draw and exist for few cities. Semi-supervised segmentation reduces this need by also learning from unlabelled images. Existing methods such as FixMatch, UniMatch, and UniMatch V2 keep a pseudo-labelled pixel only if its confidence reaches a fixed threshold. Slums are the minority class, and the model is less confident about them, so this threshold discards slum pixels far more often than background pixels. The class-adaptive threshold of FreeMatch scales with class prevalence, which keeps the slum threshold so low that the model over-predicts slums. We make two contribution"
-  },
-  {
-   "title": "Spectral Collapse in Diffusion Inversion",
-   "link": "https://arxiv.org/abs/2602.13303",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2602.13303v2 Announce Type: replace-cross Abstract: Conditional diffusion inversion enables unpaired image-to-image translation by mapping a source image to a Gaussian noise map used for conditional generation in a target domain. However, we show that standard DDIM inversion can produce noise maps that deviate from Gaussian-prior diagnostics: their spectra remain source-dependent, with diminished high-frequency content and insufficient independent variation for target-domain texture sampling. This issue is exacerbated on tasks with spectral imbalance: when the source specifies structure but the target domain contains richer texture, as in super-resolution, sketch-to-image, and mask-to-image translation. We show that this bias is associated with, and becomes more severe under, a spect"
-  },
-  {
-   "title": "Decoder-based Sense Knowledge Distillation",
-   "link": "https://arxiv.org/abs/2602.22351",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2602.22351v2 Announce Type: replace-cross Abstract: Large language models (LLMs) learn contextual embeddings that capture rich semantic information, yet they often overlook structured lexical knowledge such as word senses and relationships. Prior work has shown that incorporating sense dictionaries can improve knowledge distillation for encoder models, but their application to decoders as generative models remains challenging. In this paper, we introduce Decoder-based Sense Knowledge Distillation (DSKD), a framework that integrates lexical resources into the training of decoder-style LLMs without requiring dictionary lookup at inference time. Extensive experiments on diverse benchmarks demonstrate that DSKD significantly enhances knowledge distillation performance for decoders, allow"
-  },
-  {
-   "title": "When Does Multimodal Learning Help in Healthcare? A Benchmark on EHR and Chest X-Ray Fusion",
-   "link": "https://arxiv.org/abs/2602.23614",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2602.23614v2 Announce Type: replace-cross Abstract: Machine learning holds promise for advancing clinical decision support, yet it remains unclear when multimodal learning truly helps in practice, particularly under modality missingness and fairness constraints. We conduct a systematic benchmark of multimodal fusion between Electronic Health Records (EHR) and chest X-rays (CXR) on standardized cohorts from MIMIC-IV and MIMIC-CXR, aiming to answer four fundamental questions: when multimodal fusion improves clinical prediction, how different fusion strategies compare, how robust existing methods are to missing modalities, and whether multimodal models achieve algorithmic fairness. Our study reveals several key insights. Multimodal fusion improves performance when modalities are complet"
-  },
-  {
-   "title": "When AI Fails, What's Next? A Data-Driven Taxonomy of Real-World AI Incident Responses",
-   "link": "https://arxiv.org/abs/2603.04259",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2603.04259v3 Announce Type: replace-cross Abstract: Large language models (LLMs) are now part of many high-stakes workflows. When they fail, the harm can go beyond the model and cause legal, reputational and financial damage. This paper describes the publicly reported responses of organizations and other stakeholders to such incidents. We use 9,705 incident entries from three repositories of publicly reported AI incidents: AIID, AIAAIC and the OECD AI Incidents Monitor (AIM). Each entry is represented by one media article. We extract mitigation actions with structured prompting and classify 6,893 entries. We also propose an LLM-based pipeline for this task, which we expect to become better and more reliable over time as language models improve. Building upon MIT's AI Risk Mitigation "
-  },
-  {
-   "title": "Human-AI Divergence in Ego-centric Action Recognition under Spatial and Spatiotemporal Manipulations",
-   "link": "https://arxiv.org/abs/2603.08317",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2603.08317v2 Announce Type: replace-cross Abstract: Humans consistently outperform state-of-the-art AI models in action recognition, particularly in challenging real-world conditions involving low resolution, occlusion, and visual clutter. Understanding the sources of this performance gap is essential for developing more robust and human-aligned models. In this paper, we present a large-scale human-AI comparative study of egocentric action recognition using Minimal Identifiable Recognition Crops (MIRCs), defined as the smallest spatial or spatiotemporal regions sufficient for reliable human recognition. We used our previously introduced, Epic ReduAct, a systematically spatially reduced and temporally scrambled dataset derived from 36 EPIC KITCHENS videos, spanning multiple spatial re"
-  },
-  {
-   "title": "KernelClaw: A Multi-Agent Framework for GPU Kernel Optimization with Dual-Memory Mechanisms",
-   "link": "https://arxiv.org/abs/2603.10085",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2603.10085v3 Announce Type: replace-cross Abstract: Improving GPU kernel efficiency is crucial for efficient AI systems. Recent work has explored leveraging large language models (LLMs) for GPU kernel generation and optimization. However, existing LLM-based kernel optimization pipelines typically rely on opaque, implicitly learned heuristics within the LLMs to determine optimization strategies. This leads to inefficient trial-and-error and weakly interpretable optimizations. Our key insight is to replace implicit heuristics with expert optimization knowledge that is aware of task trajectories. Specifically, we present KernelClaw, a multi-agent framework with a dual-level memory architecture. KernelClaw operates by coordinating agents with long-term memory of reusable expert knowledge"
-  },
-  {
-   "title": "MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios",
-   "link": "https://arxiv.org/abs/2603.28130",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2603.28130v2 Announce Type: replace-cross Abstract: We introduce Multilingual Document Parsing Benchmark, the first benchmark for multilingual digital and photographed document parsing. Document parsing has made remarkable strides, yet almost exclusively on clean, digital, well-formatted pages in a handful of dominant languages. No systematic benchmark exists to evaluate how models perform on digital and photographed documents across diverse scripts and low-resource languages. MDPBench comprises 3,400 document images spanning 17 languages, diverse scripts, and varied photographic conditions, with high-quality annotations produced through a rigorous pipeline of expert model labeling, manual correction, and human verification. To ensure fair comparison and prevent data leakage, we main"
-  },
-  {
-   "title": "Distilling LLM Ensemble Annotations for Weakly Supervised Malware Classification Using QLoRA",
-   "link": "https://arxiv.org/abs/2604.02490",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2604.02490v2 Announce Type: replace-cross Abstract: The limited availability of reliably annotated malware datasets presents a significant challenge for developing scalable machine learning-based malware classification systems. Large language models (LLMs) offer a promising approach to generating semantic annotations from malware source code, potentially reducing dependence on extensive manual labeling. This study proposes a weakly supervised framework that transfers ensemble-generated annotations to a parameter-efficient language model for malware classification. The framework introduces three complementary methodological contributions: (1) an expert-calibrated, reliability-weighted LLM ensemble that generates consensus annotations by accounting for the individual performance of fou"
-  },
-  {
-   "title": "In-Context Learning in Speech Language Models: Analyzing the Role of Acoustic Features, Linguistic Structure, and Induction Heads",
-   "link": "https://arxiv.org/abs/2604.06356",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2604.06356v2 Announce Type: replace-cross Abstract: In-Context Learning (ICL) has been extensively studied in text-only LLMs, but remains largely unexplored in the speech domain. In this paper, we develop a framework for investigating ICL in Speech Language Models, which can learn both from spoken and textual demonstrations. We focus on the Text-to-Speech (TTS) task and study two forms of ICL behavior: (1) task performance (learning to generate speech that matches the input text), and (2) acoustic mimicking (reproducing the acoustic characteristics of demonstration speech). We apply our framework to SpiritLM-Base and SpiritLM-Expressive and identify a trade-off between the two types of ICL behavior: the Base model is better at learning the TTS task, while the Expressive model more cl"
-  },
-  {
-   "title": "Loop Corrections in Random Feature Models: Mixed Train-Test Covariances Beyond the Mean Kernel",
-   "link": "https://arxiv.org/abs/2604.12827",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2604.12827v5 Announce Type: replace-cross Abstract: We study how joint fluctuations of the training and test kernels affect fixed-design random feature ridge regression with frozen features. A centered second-order resolvent expansion gives corrections to the feature-ensemble averages of the training error, the test error, and their conditional gap. An integral Taylor remainder controls the training expansion with only a third moment of the kernel fluctuation. For Gaussian features we derive a sufficient width for this control, compute the predictor bias and variance in closed form, and identify the part captured by the effective-ridge approximation; centered quadratic features give a nonlinear benchmark with exact fourth moments. We then construct two bounded feature ensembles with "
-  },
-  {
-   "title": "ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety",
-   "link": "https://arxiv.org/abs/2605.14152",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2605.14152v3 Announce Type: replace-cross Abstract: Safety evaluations for large language models (LLMs) increasingly target high-stakes National Security and Public Safety (NSPS) risks, yet multilingual safety is mostly assessed through translation-only benchmarks that preserve the underlying scenario, leaving how language and geopolitical context interact largely unexamined. We introduce ROK-FORTRESS, a bilingual, culturally adversarial NSPS benchmark that uses the English-Korean language pair and U.S.-Republic of Korea (ROK) geopolitical axis as a case study. A transcreation matrix separates the effects of language and geopolitical grounding: adversarial intents are evaluated under controlled combinations of (i) English versus Korean language and (ii) U.S. versus Korean entities, i"
-  },
-  {
-   "title": "Auditing fraud-specific edge features in graph attention models for interbank fraud surveillance",
-   "link": "https://arxiv.org/abs/2605.18913",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2605.18913v2 Announce Type: replace-cross Abstract: Graph neural networks are increasingly proposed for anti-money laundering, often with claims that domain-specific edge features drive their gains. This paper audits such a claim. A seven-stage interbank fraud surveillance architecture with a fraud co-occurrence edge feature was evaluated on a synthetic interbank graph, simulated diagnostic graphs and the IBM AMLWorld dataset, using label-independent edge controls, a sanity-check baseline and a zero-parameter exposure baseline. An initial 15.9-percentage-point gain in precision- recall performance did not survive the audit: it coincided with a message-passing defect, and after correction a 20-seed paired comparison found no detectable advantage for the fraud- specific feature. On AML"
-  },
-  {
-   "title": "FastKernels: Benchmarking GPU Kernel Generation in Production",
-   "link": "https://arxiv.org/abs/2605.23215",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2605.23215v3 Announce Type: replace-cross Abstract: LLM-based agents for GPU kernel generation are advancing rapidly, but the benchmarks they optimize against evaluate kernels in isolation, with synthetic inputs and weak baselines, rewarding sandbox speedups that break or vanish in real inference systems. We introduce FastKernels, a benchmark of 384 tasks drawn from 47 representative architectures across 8 categories, whose kernels suffice to reimplement 94.6% (472/499) of HuggingFace Transformers architectures with outputs matching the native implementations. Each task mirrors the interface of the corresponding production module and is scored against the kernels production frameworks ship, and tasks form a compositional hierarchy, from primitives to full models, in which higher-leve"
-  },
-  {
-   "title": "MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding",
-   "link": "https://arxiv.org/abs/2605.30794",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2605.30794v3 Announce Type: replace-cross Abstract: Multimodal Large Language Models (MLLMs) have demonstrated significant achievements in general visual question answering (VQA) tasks. However, they remain brittle on mechanical engineering drawings, where high annotation density and weak domain knowledge, compounded by unreliable spatial relation reasoning under strict projection rules and geometric constraints, make decisive cues easy to miss and frequently lead to wrong answers. To bridge this gap, we introduce the first comprehensive mechanical drawing understanding dataset, MechVQA, created through a semi-automated construction and quality-control pipeline. MechVQA contains 3.3k high-density pictures with 21K question-answer pairs, spanning 10 different fine-grained tasks across"
-  },
-  {
-   "title": "Strong Stochastic Flow Maps",
-   "link": "https://arxiv.org/abs/2606.01086",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.01086v2 Announce Type: replace-cross Abstract: Flow and diffusion models generate high-quality samples in many modalities; however, many network evaluations are required during inference due to numerical integration of an underlying differential equation. Flow maps alleviate this problem by learning the solution map of the differential equation directly, enabling few-step sampling. Yet, current methods are restricted to approximating the solution map of ODEs. These methods can be used to learn the transition kernel of an SDE, thereby obtaining a solution map that recovers the marginal distributions of the process (weak convergence) rather than the solution path (strong convergence). We propose Strong Stochastic Flow Maps (SSFMs) as a novel framework for learning the strong solut"
-  },
-  {
-   "title": "VLBM: Variational Latent Basis Modeling for OOD Robust Multivariate Time Series Forecasting",
-   "link": "https://arxiv.org/abs/2606.02138",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.02138v2 Announce Type: replace-cross Abstract: Out of distribution (OOD) events in multivariate time series forecasting are rare but often dominate real world risk, making average case forecasting insufficient for reliable deployment. Under standard average risk training on mixed ID/OOD distributions, optimization signals from rare OOD events can be overwhelmed by frequent in distribution (ID) patterns, so strong benchmark accuracy may not translate into reliability under high impact shifts. To address this issue, we propose VLBM (Variational Latent Basis Model), a theory guided latent forecasting framework that separates stable dynamics from OOD induced deviations. VLBM learns a shared latent basis that defines a low rank subspace for stable ID dynamics, explicitly decomposes i"
-  },
-  {
-   "title": "Don't Ask Agents to Do Everything: Selective Agentic Reasoning for Single-Image 3D Indoor Scene Generation",
-   "link": "https://arxiv.org/abs/2606.08402",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.08402v4 Announce Type: replace-cross Abstract: Recent agentic scene generation frameworks often rely on holistic pipelines that ask agents to resolve multiple entangled factors at once, which limits their performance in complex real-world environments. We propose a framework for single-image 3D indoor scene generation that builds a complete 3D scene in three stages, i.e., scene initialization, environment construction, and scene refinement. Our key idea, termed selective agentic reasoning, is to compute what can be measured geometrically and to leave agents mainly the decisions that remain ambiguous, most of which are simple accept-or-reject questions about candidates proposed from geometry. During initialization, an inspector agent segments and describes the objects in the imag"
-  },
-  {
-   "title": "Local Is Not a Sufficient Privacy Boundary: Governing OS-Integrated On-Device AI",
-   "link": "https://arxiv.org/abs/2606.10173",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.10173v4 Announce Type: replace-cross Abstract: On-device inference limits remote exposure but does not establish privacy when an operating-system assistant assembles cross-application data, retains derived state, or delegates actions. We present a feature-boundary audit method combining six privacy-failure surfaces, a five-dimension rubric with separate evidence grades, and records for adjacent data and authority paths. We apply it to Apple Foundation Models, Apple Private Cloud Compute, Android AICore/Gemini Nano, and Microsoft Recall using primary public documentation. A formative comparison of two 20-item assessment records identifies ambiguities in notice, retention, path ownership, and accountability. Across the four boundaries, D1 and D2 reach level 1 while D4 remains unde"
-  },
-  {
-   "title": "Overcoming State Inertia in Full-Duplex Spoken Language Models via Activation Steering",
-   "link": "https://arxiv.org/abs/2606.11386",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.11386v2 Announce Type: replace-cross Abstract: Full-duplex spoken language models (FD-SLMs) process incoming speech while generating spoken responses, but do they reliably understand user speech while speaking? We find that these models can miss critical semantic information at the onset of user interruptions, even though their input channels remain active. To systematically evaluate this failure, we introduce the Zero-Buffer Benchmark (ZBB), which places the critical semantic keyword at the beginning of an interrupting utterance without leading filler or an acoustic buffer. Across multiple FD-SLMs, interruptions reduce response correctness and Initial Word Occurrence Rate (IWOR), a behavioral indicator of initial-word recognition. To investigate these failures, we analyze FD-SL"
-  },
-  {
-   "title": "Separable neural architectures: a structured capacity allocation primitive for prediction, generation and PDE solution",
-   "link": "https://arxiv.org/abs/2606.14934",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.14934v2 Announce Type: replace-cross Abstract: This work introduces the Separable Neural Architecture (SNA), a structured function-approximation framework used for prediction, conditional generation and PDE solution. The SNA decouples localized coordinate functions -- atoms -- from global interactions, governed by a sparse interaction object. This architecture supports compact, differentiable representations suited to PDE approximation. Under the \\emph{variational} SNA (VSNA) framework, discrete residual minimization over nonlinear trial classes provides rank-unrestricted discrete well-posedness and conditional stability, quasi-optimality and convergence estimates. In high-dimensional spatiotemporal--parametric PDEs, the VSNA avoids full tensor-product assembly, with per-iterati"
-  },
-  {
-   "title": "CAOA - Completion-Assisted Object-CAD Alignment",
-   "link": "https://arxiv.org/abs/2606.18429",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.18429v3 Announce Type: replace-cross Abstract: Accurately aligning CAD models to their corresponding objects in indoor RGB-D scans is a central challenge in 3D semantic reconstruction. The task requires estimating a 9-Degree-of-Freedom (DoF) pose-position, rotation, and scale along three axes-but is hindered by noisy and incomplete scans, as well as segmentation errors that cause geometric distortions. We present Completion-Assisted Object-CAD Alignment (CAOA), a method that integrates a semantically and contextually aware point cloud completion module with a symmetry-aware relative pose estimation algorithm, enabling precise alignment of CAD models to scanned objects. Existing completion methods are typically trained and evaluated on synthetic datasets, which often fail to gene"
-  },
-  {
-   "title": "The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures",
-   "link": "https://arxiv.org/abs/2606.21008",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.21008v5 Announce Type: replace-cross Abstract: Benchmarks for language models usually rest on a ground truth fixed in advance: answer keys, labels or human panels. The metanym game needs none; it is self-contained. It is a word game for language models. They invent analogies and metaphors, which a long tradition in cognitive science places at the core of intelligence, and rate each other's contributions. A council of strong models rates whether every sentence is factually correct, and the plain average of its ratings is the score. The score correlates with other benchmarks, such as MMLU-Pro and the Artificial Analysis Coding and Agentic indices. The council can seat the best models as they appear, so the benchmark rises with the models it measures."
-  },
-  {
-   "title": "Halt Fast! Early Stopping for Certified Robustness",
-   "link": "https://arxiv.org/abs/2606.27694",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.27694v2 Announce Type: replace-cross Abstract: Randomized Smoothing (RS) provides rigorous robustness guarantees for neural networks without architectural constraints, yet its adoption is limited by its computational costs. However much of this compute is wasted through over-sampling. To resolve this, we introduce Meta E-Value (MEV) Certifications, which employ an adaptive streaming process with anytime statistical guarantees. Our framework establishes a controllable operating spectrum: in a High-Fidelity regime, meta-learned priors match $96$--$99\\%$ of a $10{,}000$-sample certification's radius with up to $3\\times$ fewer samples; in a Maximum-Efficiency regime, an adaptive efficient exit can deliver up to $11.6\\times$ sample reductions while providing strong certification perf"
-  },
-  {
-   "title": "What Was That Again? Certified Robustness for Automatic Speech Recognition",
-   "link": "https://arxiv.org/abs/2606.27698",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.27698v3 Announce Type: replace-cross Abstract: Automatic Speech Recognition systems are notoriously both sensitive to adversarial and benign perturbations. While this has been repeatedly demonstrated using reference datasets, detecting such behaviors in deployed systems is incredibly challenging, due to the absence of oracle knowledge of the true transcription. We demonstrate that employing a certification-inspired mechanism can significantly decrease WER, increase recall, and decrease the Spearman correlation between confidence and WER. We achieve this through a dual-gate diagnostic pipeline: a Two-Sided Atomic Audit that accumulates statistical wealth to certify both token existence and adversarial exclusion, and a Rank-Based Tournament that selects the winning sequence. Our e"
-  },
-  {
-   "title": "Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA",
-   "link": "https://arxiv.org/abs/2606.28446",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2606.28446v2 Announce Type: replace-cross Abstract: Light curves describe temporal variations in the brightness of celestial objects. Learning robust representations of light curves is essential for large-scale automatic discovery in the dynamic universe, but existing time-series foundation models often struggle with the uneven sampling, complex noise, and wide range of physical timescales that characterize astronomical observations. We propose a domain-informed representation learning framework for irregular astronomical time series with Joint-Embedding predictive architecture (JEPA), combining semantics-preserving views, uncertainty-aware tokenization, and multi-view self-supervision. The model instantiates this framework with three views of each light curve: the raw sequence, the "
-  },
-  {
-   "title": "ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies",
-   "link": "https://arxiv.org/abs/2607.07235",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2607.07235v2 Announce Type: replace-cross Abstract: Explainability remains a key issue in reinforcement learning (RL). Distilling an interpretable policy from an agent trained in a complex environment is particularly challenging when the action space is continuous. We introduce ORCAID, a novel method for extracting interpretable rule-based policies from RL agents operating in mixed continuous-discrete environments with continuous action spaces. Our main contribution is an efficient oblique decision tree training algorithm that partitions the state space by hyperplanes and fits local linear models. The key idea lies in a three-stage split search: efficient random initialization, local refinement, and backward elimination. Finally, adjacent leaves are merged to yield a concise set of i"
-  },
-  {
-   "title": "Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards",
-   "link": "https://arxiv.org/abs/2607.10474",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2607.10474v2 Announce Type: replace-cross Abstract: Partial differential equations (PDEs) are foundational to modeling in science and engineering, but constructing reliable numerical solvers remains labor-intensive, demanding expert knowledge of discretization schemes, stability conditions, and boundary treatments. Recent work frames PDE solving as a code-generation task for large language models (LLMs), yet existing approaches operate primarily at inference time: relying on prompting, debugging, self-refinement, and test-time scaling rather than adapting the model itself. In parallel, reinforcement learning with verifiable rewards has emerged as a powerful post-training paradigm for code and math reasoning, but its verifiers are typically binary: a compiler runs, or a test passes. S"
-  },
-  {
-   "title": "Rethinking Video Token Compression with a Global Codebook: Learning Once, Compressing Everywhere",
-   "link": "https://arxiv.org/abs/2608.01271",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2608.01271v2 Announce Type: replace-cross Abstract: Video large language models (Video-LLMs) represent videos as dense sequences of visual tokens, whose length grows with the temporal and spatial extent of the input. These tokens often contain substantial redundancy arising from repeated visual patterns, leading to unnecessary computation in the subsequent language-model processing. Existing token compression methods, including pruning and merging, perform compression online during inference, repeatedly incurring additional computation for each input video and often relying on model-specific designs that limit their generality, we instead rethink this paradigm by shifting the costly compression process offline. We propose \\textbf{ONCE}, a plug-in video token compression framework tha"
-  },
-  {
-   "title": "Rubrics as Privileged Information for Open-Ended Generation",
-   "link": "https://arxiv.org/abs/2608.02948",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2608.02948v2 Announce Type: replace-cross Abstract: On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD to open-ended generation using soft PI in the form of rubrics that guide preferences but admit many valid responses. Rubrics have served as scalar rewards for reinforcement learning (RL); we show that they provide substantially richer signal as dense PI for distillation, and contrary to intuition, soft rubric PI provides a larger and more effective training signal on student roll-outs than hard reference completion PI in this regime. A r"
-  },
-  {
-   "title": "Approximate Speculative Decoding",
-   "link": "https://arxiv.org/abs/2608.03447",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-07T05:00:00+00:00",
-   "description": "arXiv:2608.03447v4 Announce Type: replace-cross Abstract: Speculative decoding accelerates autoregressive generation by verifying a draft block with a target model in parallel. Under standard greedy verification, decoding stops at the first draft token that differs from the target argmax, discarding the remaining target-scored suffix. Although accepting such a mismatch changes the decoding trajectory, it can make a contiguous suffix reusable when its tokens remain target-greedy under the realized prefix. In this paper, we introduce \\textbf{Approximate Speculative Decoding (ASD)}, a training-free verifier that replaces binary first-mismatch truncation with budgeted longest-prefix selection. ASD accepts selected mismatches subject to a local target-logit regret gate, a per-block exception ca"
   }
  ]
 }

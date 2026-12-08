@@ -1,7 +1,4770 @@
 {
- "updated": "2026-12-08T02:08:05.362593+00:00",
+ "updated": "2026-12-08T13:21:48.257225+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s1df6603832",
+   "title": "Local LLM Development is here?",
+   "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "source": "Hacker News",
+   "published": "2026-12-08T11:43:29+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 58 # Comments: 68",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sf5057674b7",
+   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge",
+   "published": "2026-12-08T11:35:34+00:00",
+   "topics": [
+    "Regulation"
+   ],
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s0d0d957bf3",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T11:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Infrastructure"
+   ],
+   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting…",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s4bb387ccff",
+   "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+   "link": "https://arxiv.org/abs/2612.08011",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sb865889974",
+   "title": "State Tokens for Learning Agents: Steering Values After Training",
+   "link": "https://arxiv.org/abs/2612.08012",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE:…",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s9cf7978225",
+   "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+   "link": "https://arxiv.org/abs/2612.08013",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9eb146efaf",
+   "title": "Answer Set Programs with Intensional Functions and Aggregates",
+   "link": "https://arxiv.org/abs/2612.08207",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Products"
+   ],
+   "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8822ad2f64",
+   "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+   "link": "https://arxiv.org/abs/2612.08225",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4ae5e03d43",
+   "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+   "link": "https://arxiv.org/abs/2612.08227",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s09ebfefe83",
+   "title": "A Common Decomposition of Errors in User Simulation",
+   "link": "https://arxiv.org/abs/2612.08240",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08240v1 Announce Type: new Abstract: Simulated users are increasingly used to evaluate and train interactive systems.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3e63990822",
+   "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+   "link": "https://arxiv.org/abs/2612.08245",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08245v1 Announce Type: new Abstract: Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1c19d64096",
+   "title": "Off-Policy Hindsight Distillation",
+   "link": "https://arxiv.org/abs/2612.08251",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08251v1 Announce Type: new Abstract: Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1e2bc0c9c6",
+   "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
+   "link": "https://arxiv.org/abs/2612.08258",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.08258v1 Announce Type: new Abstract: When a language model roleplays a character, it may represent the character's beliefs separately from a role-independent representation of truth.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9a9ac6ec8f",
+   "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
+   "link": "https://arxiv.org/abs/2612.08285",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08285v1 Announce Type: new Abstract: Studies of human behavior in rich, virtual environments, particularly those concerned with emotional and behavioral contagion, are typically analyzed through aggregated…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s09ad38f391",
+   "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+   "link": "https://arxiv.org/abs/2612.08291",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08291v1 Announce Type: new Abstract: Experience from a completed task can support later tasks only if an agent stores it in a reusable form, retrieves it when relevant, and revises it when later use exposes…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf77dd3cbdb",
+   "title": "Stress-Testing RL-based Capability Elicitation with Randomized Underperformance",
+   "link": "https://arxiv.org/abs/2612.08317",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08317v1 Announce Type: new Abstract: Reinforcement learning (RL) is increasingly used as an elicitation technique to assess the upper limits of language-model performance, including potentially hazardous…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s85411f52d7",
+   "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+   "link": "https://arxiv.org/abs/2612.08322",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08322v1 Announce Type: new Abstract: Reinforcement learning (RL) is central to frontier-model post-training, both for eliciting capabilities and for shaping dispositions, but models can strategically alter…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sca8cd2348d",
+   "title": "Speech-to-Text Translation for Swahili",
+   "link": "https://arxiv.org/abs/2612.08323",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.08323v1 Announce Type: new Abstract: We analyze speech-to-text translation for Swahili, a low-resource language, translating Swahili speech into English text with cascaded systems in a resource-scarce setting.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s2d2b59f5da",
+   "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
+   "link": "https://arxiv.org/abs/2612.08332",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08332v1 Announce Type: new Abstract: AI service providers supply safety and security signals, but enterprise agentic applications must decide how those signals translate into actions consistent with each…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s93b6ce8fe2",
+   "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+   "link": "https://arxiv.org/abs/2612.08350",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08350v1 Announce Type: new Abstract: Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se7d2b0d46c",
+   "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+   "link": "https://arxiv.org/abs/2612.08353",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.08353v1 Announce Type: new Abstract: Deploying large language models (LLMs) for reasoning-intensive tasks presents a fundamental cost-accuracy trade-off: frontier models achieve strong performance but incur…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s54329d2e16",
+   "title": "Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security",
+   "link": "https://arxiv.org/abs/2612.08363",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08363v1 Announce Type: new Abstract: Agentic memory has become a useful tool in many agentic applications.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s870de71c4a",
+   "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+   "link": "https://arxiv.org/abs/2612.08369",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08369v1 Announce Type: new Abstract: Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1a90e3270a",
+   "title": "Execution Fragility in LLM Inference: Margin-Displacement Geometry and Strong Baselines for Diversity-Driven Robustness Search",
+   "link": "https://arxiv.org/abs/2612.08372",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.08372v1 Announce Type: new Abstract: Execution-only changes can alter greedy LLM decisions even when model weights and the logical prefix are fixed.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4582cf7660",
+   "title": "Muon can fail silently on small blocks",
+   "link": "https://arxiv.org/abs/2612.08388",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08388v1 Announce Type: new Abstract: We identify silent failures of the Muon optimizer on small blocks, such as single attention heads or experts; these failures can pose as architectural effects.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf64747b1a3",
+   "title": "Count what repeats, spell what is rare: memories filled by counting mostly recall seen text",
+   "link": "https://arxiv.org/abs/2612.08392",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08392v1 Announce Type: new Abstract: Attention keeps a key and a value for every token; fixed-state models work at constant cost per token but recall less.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s65038416d6",
+   "title": "An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation",
+   "link": "https://arxiv.org/abs/2612.08405",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08405v1 Announce Type: new Abstract: Engineering simulation requires decisions about what to assess before numerical models can be built.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb74e65462c",
+   "title": "HeteroDDI: Heterogeneous Graph Learning for Iatrogenic Drug-Drug Interaction Severity Prediction",
+   "link": "https://arxiv.org/abs/2612.08413",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08413v1 Announce Type: new Abstract: Iatrogenic drug represents a major public health problem and can be caused by dosing errors, self-medication, or interactions between drugs (DDI), between drugs and…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7753d97113",
+   "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
+   "link": "https://arxiv.org/abs/2612.08419",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08419v1 Announce Type: new Abstract: Formalizing knowledge expressed in natural language is a key challenge of knowledge representation, and its bottleneck helped define knowledge engineering.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7a4385fffc",
+   "title": "The statistics of an abstaining seizure advisory system: chance levels and a Monte Carlo test for false reassurance",
+   "link": "https://arxiv.org/abs/2612.08439",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Safety",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08439v1 Announce Type: new Abstract: Objective: A seizure advisory shows high risk (a warning), low risk or, if it abstains, unknown.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s969a13041e",
+   "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+   "link": "https://arxiv.org/abs/2612.08441",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08441v1 Announce Type: new Abstract: As AI systems evolve into tool-using agents, open-ended optimization can proceed through repeated intervention and reliable evaluation.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc43c51b29d",
+   "title": "Mechanised Integrity Gates for Machine-Generated Papers: An Anti-Fabrication Validator and What It Caught",
+   "link": "https://arxiv.org/abs/2612.08443",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08443v1 Announce Type: new Abstract: Discussion of AI-written papers is largely normative.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s476289695a",
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "link": "https://arxiv.org/abs/2612.08451",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08451v1 Announce Type: new Abstract: Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s2d769a3a5e",
+   "title": "Learning the robust optimum: a single-loop Bayesian framework for multidisciplinary design optimization under uncertainty",
+   "link": "https://arxiv.org/abs/2612.08453",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08453v1 Announce Type: new Abstract: Modern aerospace system design increasingly relies on high-fidelity, multidisciplinary simulation models to assess performance and reliability.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s051c6c6863",
+   "title": "AI Versus Hackers in Sustained Offensive Cyber Engagements",
+   "link": "https://arxiv.org/abs/2612.08464",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08464v1 Announce Type: new Abstract: The financial and human resources required to execute cyberattacks have historically constrained their frequency and scale, but large language models are now rapidly…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6af8794393",
+   "title": "BadCoEvo: Backdooring Skill-Policy Co-Evolving Agents via Environment Interface Manipulation",
+   "link": "https://arxiv.org/abs/2612.08466",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08466v1 Announce Type: new Abstract: Skill-policy co-evolving LLM agents improve performance by jointly optimizing policies and distilling reusable skills from interaction experience, yet this coupled…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1e906f3696",
+   "title": "Who Is Responsible When Personal Agents Buy Insurance? The Case for the Personal-Agent Broker",
+   "link": "https://arxiv.org/abs/2612.08470",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08470v1 Announce Type: new Abstract: Consumers have started to buy insurance through their personal AI agents.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sbc19eaf7bc",
+   "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
+   "link": "https://arxiv.org/abs/2612.08483",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08483v1 Announce Type: new Abstract: Single-workflow browser benchmarks are saturating: top closed agents exceed 90% success on our prior 113-task suite (Simulations), yet fail on real office work combining…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s105472f8e7",
+   "title": "Information density of multimodal evidence across transportation tasks",
+   "link": "https://arxiv.org/abs/2612.08499",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.08499v1 Announce Type: new Abstract: More sensory evidence does not necessarily improve the decisions of multimodal systems.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s2a412db385",
+   "title": "A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data",
+   "link": "https://arxiv.org/abs/2612.08526",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08526v1 Announce Type: new Abstract: Anomaly detection identifies abnormal patterns in healthcare time series data but often lacks patient-specific context, explainability, and explicit temporal reasoning.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4dbdc618f6",
+   "title": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
+   "link": "https://arxiv.org/abs/2612.08539",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.08539v1 Announce Type: new Abstract: Games provide controllable microcosms of the real world, where reconstruction requires recovering visual appearance and the complex dynamics governing action-driven…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1d71903495",
+   "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation",
+   "link": "https://arxiv.org/abs/2612.08556",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08556v1 Announce Type: new Abstract: GUI agents are expensive to run: a major overhead comes from the screenshots, which the model needs to understand the task state and decide the next action.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb88d3ec18b",
+   "title": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
+   "link": "https://arxiv.org/abs/2612.08567",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08567v1 Announce Type: new Abstract: Single-cell foundation models are pretrained on millions of cells, yet their reproducibility remains largely untested.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s419a28a435",
+   "title": "Learning to imagine the engagement: a world model for planning asset defense under partial observability",
+   "link": "https://arxiv.org/abs/2612.08570",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08570v1 Announce Type: new Abstract: Defending ground assets against a raid hinges on when to commit limited resources and which threats to engage under imperfect information.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5a841d7eff",
+   "title": "matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data",
+   "link": "https://arxiv.org/abs/2612.08586",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08586v1 Announce Type: new Abstract: Language models show increasing capability for scientific reasoning yet struggle to turn results into publication-quality figures.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s81e62a3cee",
+   "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?",
+   "link": "https://arxiv.org/abs/2612.08593",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08593v1 Announce Type: new Abstract: AI agents increasingly act in worlds that do not wait for them, from software and games to robots: a dispatch queue fills while the agent reads it, a conveyor keeps…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5bf449070d",
+   "title": "A Two-Trace Criterion for Gyroscopic Stabilization: Orthogonal Compression and Uniform Decay Margins",
+   "link": "https://arxiv.org/abs/2612.08600",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08600v1 Announce Type: new Abstract: Consider a linear mechanical system with positive definite stiffness and symmetric, possibly indefinite, damping.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9ba95b0ac0",
+   "title": "The Autonomous Research Compiler for Physics-Verified Device Design",
+   "link": "https://arxiv.org/abs/2612.08604",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08604v1 Announce Type: new Abstract: The Autonomous Research Compiler (ARC) compiles 1,388,735 full-text scientific papers into 5,550,692 typed device graphs and runs a physics-verified closed research loop…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se5c7706d05",
+   "title": "ChemFlowAgent: Expert-Audited, Skill-Grounded Multi-Agent Generation of Executable IDAES Chemical Process Simulations",
+   "link": "https://arxiv.org/abs/2612.08634",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08634v1 Announce Type: new Abstract: Constructing reliable chemical-process simulations from natural-language requirements requires coordinated decisions about flowsheet topology, thermodynamic models,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1306361f94",
+   "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
+   "link": "https://arxiv.org/abs/2612.08648",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08648v1 Announce Type: new Abstract: Agent harnesses typically keep a failed tool call and its error message in the conversation, assuming that the error acts as corrective feedback.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf626025c77",
+   "title": "When FLOP-based Latency Rankings Reverse Across Accelerator Generations",
+   "link": "https://arxiv.org/abs/2612.08656",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.08656v1 Announce Type: new Abstract: FLOP counts are widely used as a hardware-independent proxy for inference cost, but execution latency depends on both arithmetic and data movement.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sdc28c408b7",
+   "title": "InSitu-Bench: Benchmarking MLLMs for In-Situ Scientific Process Understanding",
+   "link": "https://arxiv.org/abs/2612.08676",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08676v1 Announce Type: new Abstract: Scientific understanding often depends on reasoning about how physical, chemical, biological, and material processes evolve over time.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc7fa377404",
+   "title": "Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms",
+   "link": "https://arxiv.org/abs/2612.08683",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08683v1 Announce Type: new Abstract: In multi-agent LLM systems, workers usually communicate with the coordinator in English, which then needs to be decoded token by token.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s710ffbca2b",
+   "title": "Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning",
+   "link": "https://arxiv.org/abs/2612.08707",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08707v1 Announce Type: new Abstract: Centralized coordination of autonomous agents' movements improves operational performance of multi-agent traffic systems, but the large-scale deployment of full autonomy…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "seca9748101",
+   "title": "Narrowing LLM Capabilities: Principles, Trade-Offs and Safety",
+   "link": "https://arxiv.org/abs/2612.08716",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08716v1 Announce Type: new Abstract: We study the narrowing of broadly trained, generalist Large Language Models (LLMs), and how to turn them into specialists while remaining coherent, useful, and safe.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb868bd805f",
+   "title": "A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa",
+   "link": "https://arxiv.org/abs/2612.08729",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08729v1 Announce Type: new Abstract: Sub-Saharan Africa (SSA) offers high potential for solar energy, but the scarcity of ground measurements of Global Horizontal Irradiance (GHI) results in an over-reliance…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sccb33d831c",
+   "title": "Automated assessment of outcome reporting bias and safety signals across clinical trials using a domain-adapted language model",
+   "link": "https://arxiv.org/abs/2612.08747",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08747v1 Announce Type: new Abstract: Outcome reporting bias and incomplete safety reporting in clinical trials can distort systematic reviews and delay identification of potential harms, but current…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9034200bdd",
+   "title": "When Better Models Play Worse: Investigating Model Accuracy, Placement, and Search Effort in Competitive Pok\\'emon Search Agents",
+   "link": "https://arxiv.org/abs/2612.08749",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08749v1 Announce Type: new Abstract: Search agents for timed games are often built by choosing components that look better in isolation: a model with higher held-out accuracy, a faster simulator that…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se1efbb05c1",
+   "title": "Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation",
+   "link": "https://arxiv.org/abs/2612.08816",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08816v1 Announce Type: new Abstract: Motion streaming enables arbitrary-length synthesis by repeatedly extending motion history or refining future predictions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc820a9bb46",
+   "title": "PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent",
+   "link": "https://arxiv.org/abs/2612.08826",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08826v1 Announce Type: new Abstract: Proactive agents must decide whether and how to assist before users explicitly ask for help.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sbbcb6a6d11",
+   "title": "TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design",
+   "link": "https://arxiv.org/abs/2612.08840",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08840v1 Announce Type: new Abstract: Electrolytes critically determine ionic transport, electrochemical performance, and battery safety, making their rational design a key challenge for next-generation…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s27ea1bbe0c",
+   "title": "TIDE: Trajectory-Informed Distillation with Hierarchical Multi-Scale Alignment for Electrolyte Property Prediction",
+   "link": "https://arxiv.org/abs/2612.08844",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Safety",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08844v1 Announce Type: new Abstract: Accurate and efficient prediction of electrolyte properties is critical for accelerating electrolyte design, where candidate formulations must be screened across vast…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sfc81691392",
+   "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents",
+   "link": "https://arxiv.org/abs/2612.08852",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08852v1 Announce Type: new Abstract: Coding agents receive tool definitions and instructions for capabilities that a deployment may rarely use.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4d6a8bd18d",
+   "title": "Clinically grounded large language models for personalized diabetes management with continuous glucose monitoring",
+   "link": "https://arxiv.org/abs/2612.08854",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08854v1 Announce Type: new Abstract: The expanding use of continuous glucose monitoring (CGM) creates a growing need to support clinically grounded, individualized diabetes management without proportionally…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd7326a242a",
+   "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost",
+   "link": "https://arxiv.org/abs/2612.08857",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08857v1 Announce Type: new Abstract: Majority voting, or self-consistency, samples N rollouts per question and returns the most frequent answer.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s14450545a4",
+   "title": "Neural Null Spaces: From Local Jacobian Kernels to Classification",
+   "link": "https://arxiv.org/abs/2612.08862",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08862v1 Announce Type: new Abstract: This paper proposes a geometric formalism for analyzing how deep neural networks solve classification tasks through the structure of their null spaces.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s0def2cedd9",
+   "title": "Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering",
+   "link": "https://arxiv.org/abs/2612.08873",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08873v1 Announce Type: new Abstract: As foundation models scale and integrate into complex workflows, securing them against sophisticated adversarial attacks and structural jailbreaks remains a critical…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se28ee8127b",
+   "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+   "link": "https://arxiv.org/abs/2612.08874",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.08874v1 Announce Type: new Abstract: Looped Transformers reduce the memory required for model weights by repeatedly applying the same Transformer blocks, at the cost of increased decoding latency on mobile…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s0b530b78b9",
+   "title": "Event-driven state-adaptive spiking GNNs for sparse temporal graph forecasting",
+   "link": "https://arxiv.org/abs/2612.08878",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08878v1 Announce Type: new Abstract: Empirical studies in asset pricing indicate that the impact of market events on asset prices propagates along the correlation structure in a discontinuous, pulse-like…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6f047d02c9",
+   "title": "SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis",
+   "link": "https://arxiv.org/abs/2612.08880",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08880v1 Announce Type: new Abstract: Multimodal Sentiment Analysis (MSA) demands sensitive discernment of subtle emotional expressions across linguistic, acoustic, and visual cues.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s77e8775fe9",
+   "title": "From Refined Skills to Better Agents: Rewarding Skill Adherence",
+   "link": "https://arxiv.org/abs/2612.08883",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08883v1 Announce Type: new Abstract: Skills provide agents with guidance on how to solve complex language and visual tasks.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sce3de010a5",
+   "title": "Constrained Trajectory Optimization for Inference-Time Logic Recovery in Small Language Models",
+   "link": "https://arxiv.org/abs/2612.08888",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08888v1 Announce Type: new Abstract: The deployment of autonomous agents in high-stakes, in-the-wild environments is frequently compromised by the mechanical limitations of standard autoregressive decoding.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc31a0e298e",
+   "title": "Learning Structurally Terminating Indexical Policies with LLMs",
+   "link": "https://arxiv.org/abs/2612.08894",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08894v1 Announce Type: new Abstract: Classical planning solves one task at a time, whereas generalized planning seeks one policy for a class of problems.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s91f1460d97",
+   "title": "Language models misreport rarely in classic dishonesty experiments, and more often when they recognize the experiment",
+   "link": "https://arxiv.org/abs/2612.08897",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08897v1 Announce Type: new Abstract: Behavioral experiments are increasingly used to study artificial intelligence, yet language models are trained on descriptions of those experiments.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd57f998469",
+   "title": "ET-IEU: Entropy-Tempered Intrinsic Expert Uncertainty for Routing in Mixture-of-Experts Language Models",
+   "link": "https://arxiv.org/abs/2612.08911",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08911v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) architectures have emerged as an effective paradigm for scaling large language models (LLMs) by enabling conditional computation over a large…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3c3ed3c530",
+   "title": "Where the Answer Takes Shape: Shape-Change Peaks Mark Computational Boundaries in LLMs",
+   "link": "https://arxiv.org/abs/2612.08932",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08932v1 Announce Type: new Abstract: Steering, patching and probing act on a chosen layer, yet the layer at which a model's answer becomes controllable is usually found by sweeping.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc551a0a68f",
+   "title": "Prompt, Prove, Patch: The Neuro-Symbolic Loop for General Policy Synthesis",
+   "link": "https://arxiv.org/abs/2612.08961",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08961v1 Announce Type: new Abstract: Generalized planning seeks a general policy that solves every solvable task in a problem class.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7c96c0c8b7",
+   "title": "When Not to Exploit: LLM Poker Agents with Hierarchical Opponent Memory and Confidence Gates",
+   "link": "https://arxiv.org/abs/2612.08993",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08993v1 Announce Type: new Abstract: In poker, profit against non-balanced opponents comes from modeling the specific opponent instead of playing well in isolation.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8dcb083454",
+   "title": "The Idea Gap: Why Open LLM Agents Fail New Environments",
+   "link": "https://arxiv.org/abs/2612.08999",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08999v1 Announce Type: new Abstract: When a language-model agent fails an unseen task, the score does not say what was missing: context, tools, time, a world model, a larger model, or the idea.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s2aa670ce75",
+   "title": "MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration",
+   "link": "https://arxiv.org/abs/2612.09006",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09006v1 Announce Type: new Abstract: Agentic workflow orchestration has emerged as a promising paradigm for improving LLM-based multi-agent systems, yet adapting workflow topology to individual queries…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scb395ad64c",
+   "title": "Missing or Misranked? Two Ways a Sampling Solver Loses Right Answers",
+   "link": "https://arxiv.org/abs/2612.09009",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09009v1 Announce Type: new Abstract: A solver that generates many candidate answers and submits a few can lose a right answer in two ways: it is never generated (missing), or it is generated and ranked below…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scb4932a875",
+   "title": "Verbind: A Universal Spatial Client and Consent-Gated Runtime for ECMA-430 NLIP Agents",
+   "link": "https://arxiv.org/abs/2612.09034",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09034v1 Announce Type: new Abstract: The growing number of AI agents available for travel, finance, and other high-impact tasks has become a significant coordination concern.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s42a8bd36a7",
+   "title": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+   "link": "https://arxiv.org/abs/2612.09085",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09085v1 Announce Type: new Abstract: Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sed795bd10e",
+   "title": "Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation",
+   "link": "https://arxiv.org/abs/2612.09097",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.09097v1 Announce Type: new Abstract: Linear probes are increasingly used to detect unsafe properties such as deception in large language models (LLMs).",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4654905113",
+   "title": "Formal Libraries Amplify AI Reasoning: A First Empirical Study with CSLib",
+   "link": "https://arxiv.org/abs/2612.09110",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09110v1 Announce Type: new Abstract: We investigate the extent to which formal libraries can amplify AI reasoning capabilities independently of advances in the underlying AI models.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5e2e02ef98",
+   "title": "Crosscut Model for Discovery and Insight",
+   "link": "https://arxiv.org/abs/2612.09146",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09146v1 Announce Type: new Abstract: In a knowledge graph, discovery can arise by establishing a crosscut between distant branches of knowledge, making previously unrepresented relationships accessible in a…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8a045fe1e4",
+   "title": "TokenSpend: Performance--Cost Management for Multi-Model LLM Routing",
+   "link": "https://arxiv.org/abs/2612.09187",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09187v1 Announce Type: new Abstract: The proposed TokenSpend is a performance and cost aware framework for multi-model large language model (LLM) task routing.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s52078477fa",
+   "title": "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback",
+   "link": "https://arxiv.org/abs/2612.09188",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.09188v1 Announce Type: new Abstract: Gender bias in LLM-generated formative feedback is increasingly documented as an educational fairness concern, yet current evaluation methods often compress disparities…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb967eece72",
+   "title": "System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost",
+   "link": "https://arxiv.org/abs/2612.09244",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09244v1 Announce Type: new Abstract: Artificial Intelligence systems that converse directly with patients, popularly termed as \"AI doctors\", are often evaluated by having a second AI model (LLM judge) score…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb4f59c3046",
+   "title": "Where Is the Bird? A Benchmark for Camouflaged Bird Detection in Ecological Conservation",
+   "link": "https://arxiv.org/abs/2612.09283",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.09283v1 Announce Type: new Abstract: Camouflaged Object Detection (COD) aims to segment objects that blend into their surroundings.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s0ed65cc772",
+   "title": "Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference",
+   "link": "https://arxiv.org/abs/2612.09298",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.09298v1 Announce Type: new Abstract: Deep research agents are multi-agent systems that search, read, and write long, citation-grounded reports.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s32015060c8",
+   "title": "Ask Twice, Search Once: Semantic Query Augmentation with a Weighted Retriever",
+   "link": "https://arxiv.org/abs/2612.09303",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.09303v1 Announce Type: new Abstract: Retrieval quality is often limited by the query itself: a single user query rarely matches the phrasing of relevant documents in the target collection.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sa148dbe537",
+   "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
+   "link": "https://arxiv.org/abs/2612.09309",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09309v1 Announce Type: new Abstract: The Platonic Representation Hypothesis posits that as neural networks become more capable, their internal representations converge toward a shared model of the world that…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9972edffe7",
+   "title": "Dependency Matters: Enhancing LLM Reasoning with Explicit Knowledge Grounding",
+   "link": "https://arxiv.org/abs/2612.09317",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09317v1 Announce Type: new Abstract: Large language models (LLMs) often produce reasoning steps that are superficially coherent yet internally inconsistent, leading to unreliable outputs.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s751bcc6513",
+   "title": "Learning Multi-Turn Search with Sibling Action Values in Partial Trees",
+   "link": "https://arxiv.org/abs/2612.09357",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09357v1 Announce Type: new Abstract: In multi-turn question answering, a search agent uses retrieved text to decide what to search for next and when to answer.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8f792846c8",
+   "title": "Localizing Hallucinations:Weakly Supervised Spatio-Temporal Uncertainty Quantification in LLM Activations",
+   "link": "https://arxiv.org/abs/2612.09359",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.09359v1 Announce Type: new Abstract: Hallucinations in Large Language Models (LLMs) pose reliability risks in long-form generations where supported and unsupported claims can appear in the same response.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd035c06034",
+   "title": "VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies",
+   "link": "https://arxiv.org/abs/2612.09365",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.09365v1 Announce Type: new Abstract: LLMs can draft an ontology for an AI agent from business documents, but a human approval of a drafted element is only as good as the text it was checked against, and that…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s55b70cb642",
+   "title": "Text2EMG: Text-Conditioned Multichannel sEMG Generation via Flow Matching",
+   "link": "https://arxiv.org/abs/2612.09418",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.09418v1 Announce Type: new Abstract: Surface electromyography (sEMG) records muscle activity and supports motor intent recognition and human-computer interaction.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sfe2f4dbe6e",
+   "title": "RIPPLE: Exploiting Token Stability Propagation for Efficient Diffusion LLM Decoding",
+   "link": "https://arxiv.org/abs/2612.09434",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09434v1 Announce Type: new Abstract: Masked diffusion large language models (dLLMs) promise fast generation through parallel token unmasking, yet their practical decoding efficiency is often limited by…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf80e582c08",
+   "title": "HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling",
+   "link": "https://arxiv.org/abs/2612.09456",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09456v1 Announce Type: new Abstract: World models are emerging as a direction for electronic health record (EHR) modeling because they naturally align with the dynamic and interventional nature of clinical…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s2fe6b93c35",
+   "title": "Simulating the Patient, Not Just the Population: Aligning Autoregressive Patient Simulators for Clinical Faithfulness",
+   "link": "https://arxiv.org/abs/2612.09457",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09457v1 Announce Type: new Abstract: Autoregressive patient simulators can match population-level electronic health record statistics while generating clinically inappropriate individual trajectories, e.g.,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sdf46e59ccb",
+   "title": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery",
+   "link": "https://arxiv.org/abs/2612.09490",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09490v1 Announce Type: new Abstract: Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s59d0dc28e7",
+   "title": "The Dark Side of AI Creativity: Exploring the values and harms of LLM-generated solutions",
+   "link": "https://arxiv.org/abs/2612.09546",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09546v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used for tasks that involve creative problem solving and idea generation.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7730a076c4",
+   "title": "EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding",
+   "link": "https://arxiv.org/abs/2612.09566",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09566v1 Announce Type: new Abstract: Visual autoregressive image generation requires hundreds or thousands of sequential target-model decisions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1f13cad7c7",
+   "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+   "link": "https://arxiv.org/abs/2612.09581",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09581v1 Announce Type: new Abstract: Coding agents excel when rules are fully specified, yet scientific and engineering work often requires experimental discovery: probing unfamiliar systems under a budget…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s93947afe35",
+   "title": "QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology",
+   "link": "https://arxiv.org/abs/2612.09587",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09587v1 Announce Type: new Abstract: Retopology, which rebuilds a dense surface as a clean quad mesh whose edge loops follow its shape and deformation, is an essential but still largely manual step in 3D…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sde73741a7f",
+   "title": "TranSMT: Joint Semantic Reasoning for String Transformation Constraints",
+   "link": "https://arxiv.org/abs/2612.09621",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09621v1 Announce Type: new Abstract: SMT string solvers support symbolic execution, security analysis, and program verification, where inputs undergo operations such as replacement, encoding, sanitization,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd1251b7f49",
+   "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
+   "link": "https://arxiv.org/abs/2612.09625",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.09625v1 Announce Type: new Abstract: Generating correct and efficient Ascend C kernels remains challenging for large language models (LLMs).",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s0b6cd8523c",
+   "title": "Now, Not Next: Current-Correctness Supervision for Adaptive Computation",
+   "link": "https://arxiv.org/abs/2612.09641",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.09641v1 Announce Type: new Abstract: Language models operating with fixed network depths or predefined reasoning budgets may expend additional computation even after obtaining correct answers.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s305c8ecf16",
+   "title": "Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis",
+   "link": "https://arxiv.org/abs/2612.09697",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09697v1 Announce Type: new Abstract: Conversational Speech Synthesis (CSS) aims to generate natural and empathic speech in user-agent interactions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se4b29200bb",
+   "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+   "link": "https://arxiv.org/abs/2612.09708",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.09708v1 Announce Type: new Abstract: We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s58d992f76b",
+   "title": "QCG: Calibrated Directed Geometry for Planning with Visual World Models",
+   "link": "https://arxiv.org/abs/2612.09709",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.09709v1 Announce Type: new Abstract: Visual world models support goal-image planning by predicting the consequences of candidate actions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se7eb26746b",
+   "title": "The Direction-Radius Law",
+   "link": "https://arxiv.org/abs/2612.09733",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09733v1 Announce Type: new Abstract: A transformer hidden state has two geometric coordinates: its direction and its length.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s89719a3bf9",
+   "title": "Equip, Don't Replace: Query-Time Memory Organisation with Retrieval as a Tool",
+   "link": "https://arxiv.org/abs/2612.09750",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09750v1 Announce Type: new Abstract: A personal AI assistant must answer questions whose evidence lies scattered across years of its user's photographs, videos, and emails.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s273b1df06f",
+   "title": "OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents",
+   "link": "https://arxiv.org/abs/2612.09760",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.09760v1 Announce Type: new Abstract: AI-infrastructure agents that tune GPU kernels or quantize models rely on automated verdicts to promote and deliver candidates, yet hardware noise, adaptive search, and…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3f62ba24d4",
+   "title": "Past the Plateau: Offline Optimization of Already-Strong Prompts",
+   "link": "https://arxiv.org/abs/2612.09781",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.09781v1 Announce Type: new Abstract: A recurring situation in production NLP is a prompt that is already strong, written by domain experts and hardened through search-based optimizers until further manual…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se2845d7366",
+   "title": "CHASE: Conformal Heuristic Search for Multi-hop Evidence Retrieval on Knowledge Graphs",
+   "link": "https://arxiv.org/abs/2612.09862",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09862v1 Announce Type: new Abstract: We study bounded-hop evidence retrieval on knowledge graphs, where a system returns answer entities with evidence walks and aims for the set to contain at least one…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scc1402cd99",
+   "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+   "link": "https://arxiv.org/abs/2612.09905",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.09905v1 Announce Type: new Abstract: Autonomous research systems such as AI Scientist-v3 and EvoScientist, alongside general-purpose coding agents, now carry open scientific questions from literature review…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s182268680b",
+   "title": "Financial Forecasting from Documents Under a Fixed Inference Budget",
+   "link": "https://arxiv.org/abs/2612.09951",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.09951v1 Announce Type: new Abstract: This report describes our system for Track 4 of the Agenthon 2026 forecasting competition, where we placed 2nd of 63 teams.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s94df2c6389",
+   "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+   "link": "https://arxiv.org/abs/2612.09954",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.09954v1 Announce Type: new Abstract: Harness design shapes agent capability, yet its effects on agent behavior and safety are poorly understood.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sa506ff9212",
+   "title": "D\\'ej\\`a Vu in the Loss Curve? Model-generated material in evaluation data and the fall of pretraining loss",
+   "link": "https://arxiv.org/abs/2612.10008",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10008v1 Announce Type: new Abstract: In late 2026, OpenAI and Anthropic published the pretraining loss of their models over time.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s30f64f3cf5",
+   "title": "Where Do My Picojoules Go? Characterizing and Modeling Energy-Optimal SM Settings for Transformer Workloads",
+   "link": "https://arxiv.org/abs/2612.10019",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.10019v1 Announce Type: new Abstract: Finding energy-efficient operating points for DVFS-enabled accelerators such as GPUs is challenging.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4cf8d072b3",
+   "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+   "link": "https://arxiv.org/abs/2612.10052",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10052v1 Announce Type: new Abstract: Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb45967254e",
+   "title": "Can Decision Models Authorize Actions Safely When Visual Relations Change?",
+   "link": "https://arxiv.org/abs/2612.10068",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10068v1 Announce Type: new Abstract: Decision models providing low-cost structured judgments are increasingly important while authorization may rely on interface screenshots or status displays.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s46121e1c82",
+   "title": "Mixed Canonical League Play for Skat: A Network-Agnostic Policy Framework with a Search Player as Teacher, Examiner, and Benchmark",
+   "link": "https://arxiv.org/abs/2612.10070",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.10070v1 Announce Type: new Abstract: We train a neural Skat card-play policy in C++ with proximal policy optimization.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s96dce89715",
+   "title": "Trustworthy Large Language Models in Organisations: A Competence-Based Alignment Framework",
+   "link": "https://arxiv.org/abs/2612.10071",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.10071v1 Announce Type: new Abstract: Large language models (LLMs) increasingly influence strategic decision-making in organisations, yet their alignment with organisational culture, values, and goals (OCVG)…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s805a13bf9c",
+   "title": "Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild",
+   "link": "https://arxiv.org/abs/2612.10165",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.10165v1 Announce Type: new Abstract: Building systems that can carry out scientific research is a central goal of AI.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8519a37e1f",
+   "title": "Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models",
+   "link": "https://arxiv.org/abs/2612.10185",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.10185v1 Announce Type: new Abstract: Quantization has been widely adopted to enable the efficient deployment of large language models (LLMs), yet its impact on alignment-related behaviors remains poorly…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6f41501a0f",
+   "title": "Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions",
+   "link": "https://arxiv.org/abs/2612.10187",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10187v1 Announce Type: new Abstract: Evaluations of large multimodal models (LMMs) often conflate behavioral task success with true physical understanding.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd3985b617b",
+   "title": "Wander, Don't Drift: Controlling Radial Excess in Latent Reasoning",
+   "link": "https://arxiv.org/abs/2612.10208",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10208v1 Announce Type: new Abstract: Large Language Model (LLM) implicit reasoning, which performs multi-step computation in continuous latent space, has emerged as a promising alternative to traditional…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5e5cb19e39",
+   "title": "Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas",
+   "link": "https://arxiv.org/abs/2612.10211",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10211v1 Announce Type: new Abstract: Rank-1 activation interventions based on steering or persona vectors are an efficient but unreliable way to control the outputs of language models.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se6764e1f1c",
+   "title": "OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",
+   "link": "https://arxiv.org/abs/2612.10226",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10226v1 Announce Type: new Abstract: Enterprise data agents increasingly rely on an ontology (a structured semantic layer specifying physical schemas, column mappings, and domain concepts) to reason over…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se2e5392442",
+   "title": "Grounding Safety Principles in Task-Specific Constraints",
+   "link": "https://arxiv.org/abs/2612.10243",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10243v1 Announce Type: new Abstract: A tool-using agent can follow every rule it writes for a task and still violate the safety principle those rules were meant to preserve.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s436f0be5eb",
+   "title": "CodeRouteBench: A Quality-Constrained Benchmark for Cost-Optimal Model Routing in Coding Assistants",
+   "link": "https://arxiv.org/abs/2612.10245",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.10245v1 Announce Type: new Abstract: Coding assistants increasingly route requests among large language models (LLMs) with different capabilities and inference costs, but existing code benchmarks primarily…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1dfbea4351",
+   "title": "Relay-Router: A Model Routing System for Real-World Agents",
+   "link": "https://arxiv.org/abs/2612.10269",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10269v1 Announce Type: new Abstract: Model routing aims to deliver frontier agent quality at lower inference cost, yet routers calibrated on list prices and static single-turn benchmarks falter in real-world…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sad32c9d6b7",
+   "title": "CalibHAI: Uncertainty-Enhanced Human-AI Aggregation with Adaptive Calibration",
+   "link": "https://arxiv.org/abs/2612.10274",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Funding",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10274v1 Announce Type: new Abstract: As a key form of human--AI collaboration, human--AI aggregation combines human and AI predictions to improve the reliability of final decisions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s83848eba5a",
+   "title": "NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting",
+   "link": "https://arxiv.org/abs/2612.10303",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10303v1 Announce Type: new Abstract: Precipitation nowcasting has made substantial progress with data-driven models, yet extending forecast lead times remains underexplored.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd4e101ea40",
+   "title": "Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control",
+   "link": "https://arxiv.org/abs/2612.10340",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10340v1 Announce Type: new Abstract: Reducing action-generation steps is useful only if a robot policy retains high task success.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7bb3355e9c",
+   "title": "On the Reliability of Neural Surrogates for Control: From Closed-Loop Data",
+   "link": "https://arxiv.org/abs/2612.10341",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Safety",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10341v1 Announce Type: new Abstract: Existing studies of neural surrogates for control typically generate training data on demand with numerical solvers, using richly exciting inputs.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s78855bb7e2",
+   "title": "LLM personas reverse where human political disagreement is greatest",
+   "link": "https://arxiv.org/abs/2612.10342",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10342v1 Announce Type: new Abstract: Large language models (LLMs) have emerged as potential low-cost substitutes for human survey respondents.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sff76827d41",
+   "title": "Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images",
+   "link": "https://arxiv.org/abs/2612.10350",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10350v1 Announce Type: new Abstract: Subcellular localization is fundamental to understanding protein function and identifying drug targets.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4682838198",
+   "title": "Nanolize Code with Agents",
+   "link": "https://arxiv.org/abs/2612.10354",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10354v1 Announce Type: new Abstract: Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s844707352d",
+   "title": "Aligning LLMs with Strategic Human Feedback: Truthful Aggregation without Monetary Incentives",
+   "link": "https://arxiv.org/abs/2612.10364",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.10364v1 Announce Type: new Abstract: To better serve users' demands, it is crucial to tightly align LLM-generated content with user preferences.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6fd2f98549",
+   "title": "Agreement of chest CT report metrics with radiologist-adjudicated errors",
+   "link": "https://arxiv.org/abs/2612.10377",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10377v1 Announce Type: new Abstract: Claims of progress in radiology report generation rest on automated metrics rather than radiologist review.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf819283217",
+   "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+   "link": "https://arxiv.org/abs/2612.10395",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.10395v1 Announce Type: new Abstract: AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8545a76903",
+   "title": "CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection",
+   "link": "https://arxiv.org/abs/2612.10399",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Funding",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10399v1 Announce Type: new Abstract: Recent representation-based methods have advanced multivariate time series anomaly detection (MTSAD) by measuring deviations between test samples and normal references in…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5d32b0be68",
+   "title": "RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems",
+   "link": "https://arxiv.org/abs/2612.10404",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.10404v1 Announce Type: new Abstract: LLM-based multi-agent systems (MAS) are increasingly used in open-ended decision-making and simulation tasks, yet final outputs alone do not reveal whether their…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s25db0d5426",
+   "title": "Symmetry Reasoning for Lazy Conflict-Based Search in Multi-Agent Path Finding",
+   "link": "https://arxiv.org/abs/2612.10429",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10429v1 Announce Type: new Abstract: Lazy-CBS is a well-known algorithm for optimal MAPF that replaces conventional constraint-tree search with constraint programming and nogood learning -- strategies which…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sba6617cc5d",
+   "title": "TCSC: Time-Consistent Synchronization and Completion for Bridging the Temporal Sim-to-Real Gap in Embodied Intelligence",
+   "link": "https://arxiv.org/abs/2612.10438",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Safety",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10438v1 Announce Type: new Abstract: Temporal misalignment arising from heterogeneous hardware sampling rates and network jitter poses a critical challenge in embodied intelligence, especially for…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s105a6bb464",
+   "title": "Anydev-Auto: A Self-Improving System, from Human-in-the-Loop to Fully Automatic. Recursive Self-Improvement for AI Inference Infrastructure",
+   "link": "https://arxiv.org/abs/2612.10445",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10445v1 Announce Type: new Abstract: Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s04c4ff64e0",
+   "title": "BizTrans-Bench: A Traceable, Layered Benchmark for Evaluating LLM Translation in Real-World Business Scenarios",
+   "link": "https://arxiv.org/abs/2612.10447",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.10447v1 Announce Type: new Abstract: The translation capability of large language models (LLMs) has improved rapidly, with open-source models approaching closed-source performance on major language pairs…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8b60a0d104",
+   "title": "PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing",
+   "link": "https://arxiv.org/abs/2612.10454",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10454v1 Announce Type: new Abstract: Multivariate Time Series (MTS) analysis is fundamental to a wide range of applications, e.g., human health monitoring and industrial time series forecasting.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5e8a979bed",
+   "title": "PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation",
+   "link": "https://arxiv.org/abs/2612.10478",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.10478v1 Announce Type: new Abstract: Academic peer review rebuttal generation requires authors to strategically persuade reviewers by leveraging effective argumentation patterns while avoiding ineffective…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s68e23688f6",
+   "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
+   "link": "https://arxiv.org/abs/2612.10481",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10481v1 Announce Type: new Abstract: Graph-based Retrieval-Augmented Generation (GraphRAG) supports Knowledge Graph Question Answering (KGQA) by retrieving relational evidence with a Graph Neural Network…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s19427b4f1a",
+   "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+   "link": "https://arxiv.org/abs/2612.10511",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10511v1 Announce Type: new Abstract: As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sef84b35e91",
+   "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+   "link": "https://arxiv.org/abs/2612.10515",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10515v1 Announce Type: new Abstract: In this paper, we present BiomedEureka, a self-improving agentic AI framework that aims to turn population-scale real-world patient data from passive observations into an…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sa11e021794",
+   "title": "BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks",
+   "link": "https://arxiv.org/abs/2612.10537",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.10537v1 Announce Type: new Abstract: Can a language model write a working ML predictor, weight by weight, from what it knows?",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scd128d980e",
+   "title": "CADS-Eval: A Quality Evaluation Framework for Chinese Ambient Digital Scribing",
+   "link": "https://arxiv.org/abs/2612.10545",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10545v1 Announce Type: new Abstract: Considering Chinese linguistic features and clinical documentation standards, this study proposes a novel multidimensional evaluation framework for Ambient Digital…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s97c6763654",
+   "title": "Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents",
+   "link": "https://arxiv.org/abs/2612.10557",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10557v1 Announce Type: new Abstract: Long-term memory enables large language model (LLM) agents to retain user preferences and personalize assistance across interactions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "saecaeea987",
+   "title": "RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied Tasks",
+   "link": "https://arxiv.org/abs/2612.10561",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.10561v1 Announce Type: new Abstract: In embodied tasks, agents must link what they observe, what they remember, how they act, and when they verify.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scf0cf0866f",
+   "title": "Does Blocking One Action Help LLM Agents Learn Better Skills?",
+   "link": "https://arxiv.org/abs/2612.10564",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10564v1 Announce Type: new Abstract: A successful run can include steps the agent could have skipped.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s282d8fd609",
+   "title": "MathClarify: Proactive Clarification for Real-World Multimodal Mathematical Reasoning",
+   "link": "https://arxiv.org/abs/2612.10588",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10588v1 Announce Type: new Abstract: Multimodal mathematical reasoning benchmarks are currently dominated by clean images, on which MLLM-based methods have achieved impressive performance.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s58613d0b67",
+   "title": "Downstream Transfer of Scaling in Molecular Language Models",
+   "link": "https://arxiv.org/abs/2612.10613",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10613v1 Announce Type: new Abstract: Pretraining loss of chemical language models (CLMs) decreases predictably with parameter count, yet downstream transfer to realistic drug-design benchmarks remains poorly…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1482847ff7",
+   "title": "Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure",
+   "link": "https://arxiv.org/abs/2612.10679",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.10679v1 Announce Type: new Abstract: Large language models have demonstrated strong reasoning capabilities through Reinforcement Learning with Verifiable Rewards (RLVR).",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sbc4a574c40",
+   "title": "Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement",
+   "link": "https://arxiv.org/abs/2612.10684",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10684v1 Announce Type: new Abstract: Mixed-integer linear programming (MILP) instances are essential for developing and evaluating modern solvers, yet real-world datasets are often scarce and limited in…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sdcb22f6871",
+   "title": "TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans",
+   "link": "https://arxiv.org/abs/2612.10698",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10698v1 Announce Type: new Abstract: Large language models are increasingly proposed as high-level planners for assistant robots, including in caregiving.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4b87bab897",
+   "title": "When There Is No Single Right Answer: Do Sycophantic Judgment Changes Persist?",
+   "link": "https://arxiv.org/abs/2612.10749",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10749v1 Announce Type: new Abstract: Evaluating large language models (LLMs) for decision support requires assessing sycophancy in tasks without reference answers.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sffe83862d3",
+   "title": "Production-Scale Explainable AI: An Empirical Study of Cost, Stability, and Explanation Policies",
+   "link": "https://arxiv.org/abs/2612.10772",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10772v1 Announce Type: new Abstract: As machine-learning predictions enter operational workflows, explanations must meet constraints on latency, computational cost, and reliability.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb57b3dfab9",
+   "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+   "link": "https://arxiv.org/abs/2612.10785",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10785v1 Announce Type: new Abstract: Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd3e393a1e2",
+   "title": "DERM-Clu: A Diffusion-based Explainable Representation Model using Clustering for Skin Lesion Classification",
+   "link": "https://arxiv.org/abs/2612.10858",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10858v1 Announce Type: new Abstract: Accurate and interpretable clinical decision support is critical in dermatology, particularly for melanoma classification.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3ea7284b41",
+   "title": "BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design",
+   "link": "https://arxiv.org/abs/2612.10870",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.10870v1 Announce Type: new Abstract: De novo drug design is a burgeoning frontier in AI for Science, where candidate molecules are typically optimized via computational predictions of protein--ligand binding…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se2bc34d49e",
+   "title": "Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task",
+   "link": "https://arxiv.org/abs/2612.10909",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.10909v1 Announce Type: new Abstract: The aim of this work is to demonstrate that executable ontologies (using the boldsea system as an example) are applicable to a complex temporal task typically addressed…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s23cd2d0f2c",
+   "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+   "link": "https://arxiv.org/abs/2612.10949",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Products"
+   ],
+   "summary": "arXiv:2612.10949v1 Announce Type: new Abstract: Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sfc43231df7",
+   "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+   "link": "https://arxiv.org/abs/2612.10955",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10955v1 Announce Type: new Abstract: In multi-agent workflows, transferring internal states during cross-model communication can spare the receiving model from repeating prefill over context already…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scc98a1d777",
+   "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
+   "link": "https://arxiv.org/abs/2612.10964",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.10964v1 Announce Type: new Abstract: Amid persistent shortages in mental health services, large language models (LLMs) have emerged as promising tools for psychological counseling support.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s373b32e369",
+   "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+   "link": "https://arxiv.org/abs/2612.10971",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.10971v1 Announce Type: new Abstract: Assertion-based verification (ABV) is widely used to verify the intended behavior of hardware designs.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4b31d022ee",
+   "title": "Combining Shapes and Rules",
+   "link": "https://arxiv.org/abs/2612.11016",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.11016v1 Announce Type: new Abstract: Shape languages such as SHACL allow verifying structural properties of graph-shaped data.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc09c4d957e",
+   "title": "Large language model priors for small-sample mode choice modelling",
+   "link": "https://arxiv.org/abs/2612.11017",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11017v1 Announce Type: new Abstract: Limited human choice data can undermine prediction and preference estimation in mode choice models.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6faabd9bdd",
+   "title": "CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring",
+   "link": "https://arxiv.org/abs/2612.11019",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.11019v1 Announce Type: new Abstract: Standard LLM agent evaluation relies on costly live rollouts that primarily capture coarse-grained agentic capabilities and are impractical for unadapted base models.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb59bd2ce23",
+   "title": "On Counterfactual Explanations and~Adversarial Examples for~Set-Valued Classifiers",
+   "link": "https://arxiv.org/abs/2612.11051",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11051v1 Announce Type: new Abstract: Counterfactual explanations and adversarial examples are established tools for understanding and evaluating machine learning classifiers.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sda72455ab2",
+   "title": "Cross-model Refusal Transfer",
+   "link": "https://arxiv.org/abs/2612.11053",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.11053v1 Announce Type: new Abstract: Safety alignment in large language models normally requires post-training repeated from scratch for every new model family.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9d1299fa63",
+   "title": "SciNA-Bloom: Science-guided AI model for cyanobacterial bloom prediction and quantitative analysis for bloom development and toxicity",
+   "link": "https://arxiv.org/abs/2612.11059",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11059v1 Announce Type: new Abstract: AI for environmental science is crucial for early-warning predictions, quantitative ecological analysis, and contamination modeling.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s901d359807",
+   "title": "Consistency Is Not Correctness: Measuring Surface-Form Sensitivity and Misgeneralization in Language Models",
+   "link": "https://arxiv.org/abs/2612.11105",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11105v1 Announce Type: new Abstract: Consistency across paraphrases is a common criterion in evaluating language models, and is sometimes read as evidence of robust, rule-like behaviour.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sedb9f364a7",
+   "title": "SceneFabric: Compiling Language into Executable Dynamic Scenes",
+   "link": "https://arxiv.org/abs/2612.11115",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11115v1 Announce Type: new Abstract: Generating executable dynamic scenes from natural language is essential for simulation, interactive content creation, and embodied environments.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sef74da948a",
+   "title": "Enhancing Structural Fitness Evaluation Fidelity in LLM-driven Automated Heuristic Design via Affordable Parameter Optimization",
+   "link": "https://arxiv.org/abs/2612.11134",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11134v1 Announce Type: new Abstract: Existing Large Language Model-driven Heuristic Design (LHD) frameworks typically evaluate generated heuristics using the default parameters embedded within the generated…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9889208ffd",
+   "title": "Agentic Demand Curves: When Large Language Models Become Consumers",
+   "link": "https://arxiv.org/abs/2612.11150",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11150v1 Announce Type: new Abstract: As AI agents increasingly make purchasing decisions on behalf of consumers, demand is no longer generated solely by humans.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc713c9ac1e",
+   "title": "Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+   "link": "https://arxiv.org/abs/2612.11190",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11190v1 Announce Type: new Abstract: Prediction on tabular data is seldom restricted to the table alone.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3391b250c9",
+   "title": "Terminal-Bench-Science: A Task-Level Analysis",
+   "link": "https://arxiv.org/abs/2612.11203",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11203v1 Announce Type: new Abstract: AI agents could help researchers design more effective studies and accelerate scientific discovery.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8efb5d052b",
+   "title": "ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction",
+   "link": "https://arxiv.org/abs/2612.11226",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11226v1 Announce Type: new Abstract: Real-world human-robot interaction is inherently continuous, multimodal and situated: robots must perceive, communicate and act while coordinating with humans and the…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s977cd02331",
+   "title": "AHEAD: Association Hypergraph Enhanced Adaptive Dual-pathway Reasoning for Temporal Knowledge Graph Extrapolation",
+   "link": "https://arxiv.org/abs/2612.11236",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11236v1 Announce Type: new Abstract: Temporal knowledge graph extrapolation predicts future events from historical snapshots.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd13b025ce5",
+   "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+   "link": "https://arxiv.org/abs/2612.11277",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.11277v1 Announce Type: new Abstract: Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1d4a81de3d",
+   "title": "Programmatic Discovery of Physical Dynamics",
+   "link": "https://arxiv.org/abs/2612.11280",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11280v1 Announce Type: new Abstract: Science often advances when theory and measurement disagree.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9b60a51fd5",
+   "title": "What Remains After Retraction? Evidence Withdrawal in Medical VLMs",
+   "link": "https://arxiv.org/abs/2612.11284",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11284v1 Announce Type: new Abstract: Multimodal models deployed in clinical workflows accumulate context across a conversation, and some of that context is later invalidated.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s58394d77d8",
+   "title": "Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models",
+   "link": "https://arxiv.org/abs/2612.11290",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11290v1 Announce Type: new Abstract: Long reasoning helps large reasoning models solve difficult problems, but models often continue verifying after their answers stabilize.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8fe5a34edb",
+   "title": "Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories",
+   "link": "https://arxiv.org/abs/2612.11310",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11310v1 Announce Type: new Abstract: We introduce Decompile to Learn, a framework for skill-level recursive self-improvement in agentic 3D modeling.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf5fa77ce01",
+   "title": "TriCal: Joint Risk-Controlled Calibration of Sampling and Prediction Sets for Open-Ended Language Generation",
+   "link": "https://arxiv.org/abs/2612.11321",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.11321v1 Announce Type: new Abstract: Conformal prediction provides distribution-free risk control for open-ended large language model (LLM) generation, yet constructing a reliable prediction set depends on…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4917c50595",
+   "title": "Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning",
+   "link": "https://arxiv.org/abs/2612.11363",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11363v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) has substantially advanced language model reasoning, yet identifying base models with greater RL potential remains…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se969361571",
+   "title": "Tables as Graphs: A Unified GNN-Transformer Framework for In-Context Tabular Prediction",
+   "link": "https://arxiv.org/abs/2612.11366",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11366v1 Announce Type: new Abstract: We propose a tabular prediction model that explicitly encodes rows, column names and cells as three node types in a heterogeneous graph.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s339b43d1d9",
+   "title": "Parallelised Inference in the Event Calculus",
+   "link": "https://arxiv.org/abs/2612.11401",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11401v1 Announce Type: new Abstract: The Event Calculus (EC) is a logical formalism for modelling time-evolving domains and reasoning about the values of time-varying properties ('fluents') based on symbolic…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sfb22b33106",
+   "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
+   "link": "https://arxiv.org/abs/2612.11421",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11421v1 Announce Type: new Abstract: In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across devices, while…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5961b2e62d",
+   "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+   "link": "https://arxiv.org/abs/2612.11425",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11425v1 Announce Type: new Abstract: Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s329baf3290",
+   "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
+   "link": "https://arxiv.org/abs/2612.11426",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11426v1 Announce Type: new Abstract: Large Language Model (LLM)-based agents struggle with complex, long-horizon tasks due to bounded context windows, narrow reasoning trajectories, and limited…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s759e4634d2",
+   "title": "Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers",
+   "link": "https://arxiv.org/abs/2612.11428",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.11428v1 Announce Type: new Abstract: Extrusion-based three-dimensional concrete printing enables automated, formwork-free fabrication, but anisotropy and weak interlayer bonding complicate reliable…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s99d515e2ae",
+   "title": "Rosheta: Can Vision-Language Models Read What Pharmacists Read? A Benchmark for Handwritten, Code-Switched Prescriptions",
+   "link": "https://arxiv.org/abs/2612.11437",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11437v1 Announce Type: new Abstract: Misread handwritten prescriptions harm patients, yet no one has measured against an expert standard whether vision-language models (VLMs) can read them, meaning recover a…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd896585ca4",
+   "title": "Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems",
+   "link": "https://arxiv.org/abs/2612.11456",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11456v1 Announce Type: new Abstract: Digital twins of energy systems, from reactor coolant loops to cooling-water, pumped-storage and district-heating networks, drift as geometry, valves and hardware change.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s258c94ba86",
+   "title": "ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction",
+   "link": "https://arxiv.org/abs/2612.11458",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11458v1 Announce Type: new Abstract: Human-robot interaction and collective behavior understanding draw on multi-agent trajectory prediction in applications such as robot navigation among pedestrians and…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sdf22dbf049",
+   "title": "Make no mistakes: Autonomous companies in the wild",
+   "link": "https://arxiv.org/abs/2612.11474",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11474v1 Announce Type: new Abstract: Companies run autonomously by agents are no longer hypothetical.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s057cfc9d23",
+   "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+   "link": "https://arxiv.org/abs/2612.11484",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.11484v1 Announce Type: new Abstract: We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s664af87e9b",
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "link": "https://arxiv.org/abs/2612.11533",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.11533v1 Announce Type: new Abstract: Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s32319a83f9",
+   "title": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
+   "link": "https://arxiv.org/abs/2612.11547",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.11547v1 Announce Type: new Abstract: How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure?",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se0e97b5a48",
+   "title": "Keeping Safety Monitors When the Model Changes",
+   "link": "https://arxiv.org/abs/2612.11554",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.11554v1 Announce Type: new Abstract: Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sce0fbc0242",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "link": "https://arxiv.org/abs/2612.11568",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.11568v1 Announce Type: new Abstract: AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sbe7e8ae7d9",
+   "title": "Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance",
+   "link": "https://arxiv.org/abs/2612.11576",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11576v1 Announce Type: new Abstract: Machine learning (ML) signal detection for pharmacovigilance is typically evaluated using features computed from each drug-event pair's complete reporting history,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sdba540340b",
+   "title": "Reusable self-supervised multimodal foundation model for clinical prediction across hospital decision points",
+   "link": "https://arxiv.org/abs/2612.11579",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11579v1 Announce Type: new Abstract: Clinical prediction models often rely on information from the current encounter and may not fully use the longitudinal patient record.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s24dcb20476",
+   "title": "The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays",
+   "link": "https://arxiv.org/abs/2612.11587",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11587v1 Announce Type: new Abstract: Our hopes of aligning AI agents with human goals increasingly depend on how their interactions with one another are organized.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5526b84aef",
+   "title": "LLM agents refine a single-site water model",
+   "link": "https://arxiv.org/abs/2612.11592",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11592v1 Announce Type: new Abstract: Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s76fc2df7bb",
+   "title": "Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries",
+   "link": "https://arxiv.org/abs/2612.11599",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11599v1 Announce Type: new Abstract: LLM agents that use tools increasingly rely on escalation guided by uncertainty to decide when a stronger LLM should replace a base LLM's action.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s60ac95a382",
+   "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+   "link": "https://arxiv.org/abs/2612.11604",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11604v1 Announce Type: new Abstract: Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sdb25f4d339",
+   "title": "Can Ocean Dynamics Unlock Near Real-Time Underwater Acoustic Communications?",
+   "link": "https://arxiv.org/abs/2612.11612",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11612v1 Announce Type: new Abstract: Underwater acoustic communication (UWAC) fails most often not in the modem but in the medium.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3b3ef621e7",
+   "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+   "link": "https://arxiv.org/abs/2612.11614",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11614v1 Announce Type: new Abstract: Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s2e8f4f281b",
+   "title": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
+   "link": "https://arxiv.org/abs/2612.11641",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11641v1 Announce Type: new Abstract: A confidence gate uses a model's first answer to decide whether to spend more computation.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8c97770012",
+   "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+   "link": "https://arxiv.org/abs/2612.11646",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.11646v1 Announce Type: new Abstract: Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc20beb5d86",
+   "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+   "link": "https://arxiv.org/abs/2612.11667",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.11667v1 Announce Type: new Abstract: Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sa6164c394b",
+   "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+   "link": "https://arxiv.org/abs/2612.11677",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.11677v1 Announce Type: new Abstract: In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8e7663d58f",
+   "title": "Data-Aware Inductive Miner (Extended Version)",
+   "link": "https://arxiv.org/abs/2612.11704",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.11704v1 Announce Type: new Abstract: Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3f6a1b00c5",
+   "title": "Action Decision Models for Computer Use",
+   "link": "https://arxiv.org/abs/2612.11711",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.11711v1 Announce Type: new Abstract: Choosing a plausible action does not guarantee progress toward a computer-use task.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s14fc03144c",
+   "title": "A Unified XAI-NSAI Analytical Framework for Trustworthy IoT Anomaly Detection",
+   "link": "https://arxiv.org/abs/2610.41424",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2610.41424v1 Announce Type: cross Abstract: The widespread deployment of Internet of Things (IoT) devices in critical environments makes anomaly detection essential for identifying abnormal behaviors and…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sa340d8845a",
+   "title": "flavorSU(3): AI agent for flavor SU(3) analysis of heavy hadron weak decays",
+   "link": "https://arxiv.org/abs/2612.00923",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.00923v2 Announce Type: cross Abstract: Flavor SU(3) symmetry relates different heavy hadron weak decays through a finite set of irreducible amplitudes, providing a useful description of nonperturbative…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s94f1255d5a",
+   "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+   "link": "https://arxiv.org/abs/2612.08034",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.08034v1 Announce Type: cross Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb6624b0964",
+   "title": "AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots",
+   "link": "https://arxiv.org/abs/2612.08036",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Funding",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08036v1 Announce Type: cross Abstract: How do we evaluate robots?",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scf1a5e9dbd",
+   "title": "KOFIM: Kronecker-Outer Equivalence for Fisher Information Matrix Optimization and Redundancy Elimination",
+   "link": "https://arxiv.org/abs/2612.08076",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08076v1 Announce Type: cross Abstract: Second-order optimizers such as K-FAC, EKFAC, and AdaFisher use Fisher Information Matrix (FIM) curvature but incur overhead from repeated Kronecker-based operations.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3f81780c8e",
+   "title": "Automating Low-Code RAG Agent Service Operations through Diagnosis and Improvement Guidance",
+   "link": "https://arxiv.org/abs/2612.08102",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08102v1 Announce Type: cross Abstract: Enterprise low-code AI agent platforms enable business users to configure retrieval-augmented generation (RAG) agents, creating a need for operational services that…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s41e28104ac",
+   "title": "Mol-1: Open Frontier Biomolecular Intelligence",
+   "link": "https://arxiv.org/abs/2612.08103",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08103v1 Announce Type: cross Abstract: We introduce Mol-1, a biomolecular foundation model for predicting molecular complexes and incorporating biological knowledge into those predictions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf737c20865",
+   "title": "Do We Need Autoregression for Token-Based Speech Enhancement?",
+   "link": "https://arxiv.org/abs/2612.08104",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Products"
+   ],
+   "summary": "arXiv:2612.08104v1 Announce Type: cross Abstract: Autoregressive (AR) token generation has been increasingly adopted in neural audio codec-based speech enhancement, yet its necessity to achieve high-quality speech…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "saeefdd6478",
+   "title": "Spiking World Models with Persistent Dendritic Neurons",
+   "link": "https://arxiv.org/abs/2612.08109",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08109v1 Announce Type: cross Abstract: Spiking neural network (SNN) world models approach the control performance of artificial neural network (ANN) world models, but they struggle to recall cues from the…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s505879d1fa",
+   "title": "AVHB-Net: Hierarchical Cross-Modal Discrimination of Adjacent Feeding Intensity Levels for Precision Aquaculture",
+   "link": "https://arxiv.org/abs/2612.08110",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08110v1 Announce Type: cross Abstract: Automated fish feeding intensity assessment (FFIA) is essential for optimizing feed utilization and preventing water quality degradation in precision aquaculture.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf13e2a1d0f",
+   "title": "WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields",
+   "link": "https://arxiv.org/abs/2612.08113",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08113v1 Announce Type: cross Abstract: Room acoustics modeling requires capturing intricate wave phenomena beyond direct sound propagation, including reflections, refractions, and diffractions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sab8717f492",
+   "title": "SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting",
+   "link": "https://arxiv.org/abs/2612.08116",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08116v1 Announce Type: cross Abstract: 3D Gaussian Splatting (3DGS) reconstructs photorealistic scenes from ordinary video but does not provide spatial audio.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd959e23ed6",
+   "title": "Interpreting and Steering Visual Tokens through the Verbal Workspace of Vision-Language Models",
+   "link": "https://arxiv.org/abs/2612.08118",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08118v1 Announce Type: cross Abstract: Interpretability tools read and steer language models in their own vocabulary, but the visual tokens of vision-language models (VLMs) have remained opaque to them.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s164eebdf2c",
+   "title": "GeoSem4D: Enhancing Spatiotemporal Collaborative Multi-Agent Perception via Geometry-Semantic Evidence",
+   "link": "https://arxiv.org/abs/2612.08119",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08119v1 Announce Type: cross Abstract: Collaborative multi-agent perception integrates complementary observations for 3D detection and tracking, yet incomplete spatial grounding and unreliable historical…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1414530145",
+   "title": "LSLoRA: Leakage Suppression SVD-Based Low-Rank Adaptation for Reduced Forgetting",
+   "link": "https://arxiv.org/abs/2612.08130",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08130v1 Announce Type: cross Abstract: Pre-training on general data and adapting to specific tasks is central to machine learning, but fine-tuning all parameters becomes increasingly costly as models grow.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf5d9bbc1fc",
+   "title": "Beyond Vision-Language Pretraining: Distilling Longitudinal ECGs into Chest X-Ray Models",
+   "link": "https://arxiv.org/abs/2612.08132",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08132v1 Announce Type: cross Abstract: Image-report pretraining has advanced chest X-ray (CXR) models, but offers limited supervision for heart rate, rhythm, and conduction timing, which electrocardiograms…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se2f70c9e55",
+   "title": "Why Looking Again Works: A Causal Audit of Training-Free Visual Tool Use",
+   "link": "https://arxiv.org/abs/2612.08138",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.08138v1 Announce Type: cross Abstract: Letting a vision-language model crop the image and look again often raises its accuracy, but a tool call changes more than the pixels: the model writes a query, may get…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s49701ad423",
+   "title": "From Carrot to Soup: Tracing Ingredients Across Long Procedural Videos",
+   "link": "https://arxiv.org/abs/2612.08147",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08147v1 Announce Type: cross Abstract: Cooking is a long procedure that progressively transforms ingredients.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s528536e0a3",
+   "title": "The Shape of Speculation: Efficient Draft Topology for Speculative Jacobi Decoding in Autoregressive Image Generation",
+   "link": "https://arxiv.org/abs/2612.08149",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08149v1 Announce Type: cross Abstract: Speculative Jacobi Decoding (SJD) has recently emerged as an efficient way to accelerate autoregressive image generation by refining multiple tokens in parallel.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc1202c6e2f",
+   "title": "Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks",
+   "link": "https://arxiv.org/abs/2612.08151",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.08151v1 Announce Type: cross Abstract: We introduce Spike-FL, a Federated Learning (FL) framework for Spiking Neural Networks (SNNs), the fundamental computational model underlying neuromorphic computing.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7a6d01c99a",
+   "title": "Closing Equivariance Shortcuts: Per-Channel Normalized Regularization, Cross-Architecture Symmetry Transfer, and Modular Equivariance Buffering",
+   "link": "https://arxiv.org/abs/2612.08152",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08152v1 Announce Type: cross Abstract: Soft equivariance regularization adds a feature-map symmetry penalty to standard backbones without weight tying or inference overhead.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf23fbc7fdc",
+   "title": "SwiftEvGS: Efficient Event-Based Pose-Free Gaussian Splatting",
+   "link": "https://arxiv.org/abs/2612.08153",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08153v1 Announce Type: cross Abstract: Event cameras offer high temporal resolution and dynamic range for 3D Gaussian splatting (3DGS)-based novel view synthesis.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sae6cd20109",
+   "title": "CS:WM: A Coactive Code World Model for Multi-Agent Environments",
+   "link": "https://arxiv.org/abs/2612.08155",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08155v1 Announce Type: cross Abstract: World models simulate how an environment evolves under action and how that evolution appears to an observer.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s34c07a3121",
+   "title": "Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs",
+   "link": "https://arxiv.org/abs/2612.08163",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08163v1 Announce Type: cross Abstract: Multimodal Large Language Models (MLLMs) still face challenges with fine-grained visual understanding.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1606d3a94d",
+   "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+   "link": "https://arxiv.org/abs/2612.08167",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08167v1 Announce Type: cross Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision and has achieved…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6c30f69f5b",
+   "title": "Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation",
+   "link": "https://arxiv.org/abs/2612.08172",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Safety",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08172v1 Announce Type: cross Abstract: Modern digital substations increasingly integrate information and communication technologies (ICT) and cyber-physical systems (CPS) to enhance monitoring and control…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8e5ceb02ef",
+   "title": "Learning LiDAR-Derived Tree Geometry From RGB-D Toward Leaf Area Estimation",
+   "link": "https://arxiv.org/abs/2612.08176",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Funding",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08176v1 Announce Type: cross Abstract: Leaf area (LA) is a key canopy trait related to plant growth and physiological activity, making its estimation important for robotics and automation in agriculture and…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s99be952761",
+   "title": "EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities",
+   "link": "https://arxiv.org/abs/2612.08218",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08218v1 Announce Type: cross Abstract: Egocentric video is a promising scalable data source for robot learning, but training world and vision-language-action (VLA) models on it often requires fine-grained…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf8fa3eabc0",
+   "title": "WireDiT: A Vertex-Slot Diffusion Transformer for 3D Wireframe Reconstruction",
+   "link": "https://arxiv.org/abs/2612.08223",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08223v1 Announce Type: cross Abstract: We present WireDiT, a diffusion-transformer method for structured 3D building wireframe reconstruction from sparse ground-level observations: a noisy SfM point cloud,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se8d55a0f94",
+   "title": "SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy",
+   "link": "https://arxiv.org/abs/2612.08226",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08226v1 Announce Type: cross Abstract: A world model can follow a command faithfully and still be wrong about a flexible robot: between the motor that pushes the insertion tube of an endoscope and the camera…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s0cf0615e03",
+   "title": "CondGaze: Field-Mediated Gaze Forecasting and Generation in Video",
+   "link": "https://arxiv.org/abs/2612.08229",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08229v1 Announce Type: cross Abstract: Video saliency models predict where people tend to look; many applications need where a particular viewer will look next, and how that would change if the video did.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5365ea63ac",
+   "title": "Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing",
+   "link": "https://arxiv.org/abs/2612.08231",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08231v1 Announce Type: cross Abstract: Distributed Internet of Things (IoT) deployments increasingly require cross-domain analytics without transferring sensitive streams to a common administrative authority.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s00421d8ab1",
+   "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+   "link": "https://arxiv.org/abs/2612.08233",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08233v1 Announce Type: cross Abstract: Foundation models (FMs) are increasingly used for robotic control.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7fbd10eefa",
+   "title": "Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes",
+   "link": "https://arxiv.org/abs/2612.08243",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.08243v1 Announce Type: cross Abstract: Tool-using large language model (LLM) agents are being explored for security operations, yet how different reasoning strategies perform and fail in end-to-end security…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sfeafce9262",
+   "title": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
+   "link": "https://arxiv.org/abs/2612.08250",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08250v1 Announce Type: cross Abstract: Decision models offer a general-purpose, unified interface for answering natural-language classification schemas, but their industrial quality and cost remain…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s88534e8e4f",
+   "title": "Evaluating language agents on exact restatements of structural optimization benchmarks",
+   "link": "https://arxiv.org/abs/2612.08264",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.08264v1 Announce Type: cross Abstract: A language agent can report plausible compliance for a design that puts material in the wrong place.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s40d7845196",
+   "title": "TME-Context: Biologically Grounded Tumor Microenvironment Conditioning for Few-Shot Whole-Slide Image Classification",
+   "link": "https://arxiv.org/abs/2612.08269",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08269v1 Announce Type: cross Abstract: Cancer diagnosis and subtyping rely on interpreting tissue architecture, cellular morphology, and spatial organization in histopathology images.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6b376da77b",
+   "title": "Command by Counterfactual: Causally Steerable and Explainable Diffusion and Reinforcement Learning Policies\"",
+   "link": "https://arxiv.org/abs/2612.08280",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Products"
+   ],
+   "summary": "arXiv:2612.08280v1 Announce Type: cross Abstract: Imagine a world where we could ask our robots, \"what if you had chosen differently?\" We offer a way to not only ask this question but also direct a robot to act on it.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s0b8692d85f",
+   "title": "GuideDock: Geometry-Guided Diffusion for Rigid Protein-Protein Docking",
+   "link": "https://arxiv.org/abs/2612.08281",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08281v1 Announce Type: cross Abstract: Modeling 3D protein-protein interactions is central to structural biology and the design of drugs and therapeutics.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s839c4284d0",
+   "title": "Ensemble-IF: Ensemble-IF: Towards Protein Design for Target Conformational Populations",
+   "link": "https://arxiv.org/abs/2612.08313",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08313v1 Announce Type: cross Abstract: Designing amino acid sequences that adopt one or more target conformations is an important problem in protein engineering, with applications in antibody and GPCR design.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc175405d07",
+   "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+   "link": "https://arxiv.org/abs/2612.08326",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.08326v1 Announce Type: cross Abstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1b0aa99c5d",
+   "title": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
+   "link": "https://arxiv.org/abs/2612.08335",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08335v1 Announce Type: cross Abstract: Large language models (LLMs) increasingly extract structured clinical information from free text using domain expert-authored natural-language specifications, yet…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scdef2e714f",
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "link": "https://arxiv.org/abs/2612.08340",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08340v1 Announce Type: cross Abstract: Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb3868390e4",
+   "title": "After the Model Change: Answer History Predicts Brand Mentions in a New Gemini Model Better than Brand Memory",
+   "link": "https://arxiv.org/abs/2612.08345",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08345v1 Announce Type: cross Abstract: On 12 November 2026 Google brought Gemini 4 Hydrogen to Google Search for all users.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7537af7996",
+   "title": "Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs",
+   "link": "https://arxiv.org/abs/2612.08359",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08359v1 Announce Type: cross Abstract: Users, agents, and third parties increasingly act on LLM output, yet they cannot check that it is what the model computes.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s7750073ca0",
+   "title": "GenerativeCC: Chamberlin-Courant Elections with Generative Social Choice",
+   "link": "https://arxiv.org/abs/2612.08367",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08367v1 Announce Type: cross Abstract: Large language models (LLMs) present new opportunities for virtual democracy systems to faithfully condense and represent populous and diverse constituencies.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s80650d0672",
+   "title": "Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade-offs",
+   "link": "https://arxiv.org/abs/2612.08378",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08378v1 Announce Type: cross Abstract: Accurate mosquito detection supports automated behavioral analysis, but detector rankings depend on the measurement used and available computing resources.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s70730b3517",
+   "title": "Semantic Segmentation Through Aligned Generation",
+   "link": "https://arxiv.org/abs/2612.08380",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08380v1 Announce Type: cross Abstract: Unified models promise to combine visual perception and synthesis within a single network, yet their understanding often lags behind specialized models.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb2b795ab7c",
+   "title": "Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation",
+   "link": "https://arxiv.org/abs/2612.08387",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08387v1 Announce Type: cross Abstract: Computational antibody affinity maturation requires both variant affinity scoring and efficient sampling of multi-mutation variants.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6eccb9bc1c",
+   "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
+   "link": "https://arxiv.org/abs/2612.08402",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08402v1 Announce Type: cross Abstract: The broad introduction of generative AI into popular search engines is reshaping global information access.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s563191ba46",
+   "title": "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk",
+   "link": "https://arxiv.org/abs/2612.08421",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08421v1 Announce Type: cross Abstract: Whether frontier AI should be developed faster or slower depends partly on whether safety progress keeps pace with capability.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s475df5caf9",
+   "title": "Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning",
+   "link": "https://arxiv.org/abs/2612.08430",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08430v1 Announce Type: cross Abstract: Continually adapting large language models to new domains risks erasing capabilities acquired during pretraining.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se09a39711a",
+   "title": "Computationally Indistinguishable Learnig",
+   "link": "https://arxiv.org/abs/2612.08432",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Products"
+   ],
+   "summary": "arXiv:2612.08432v1 Announce Type: cross Abstract: Standard distribution learning and probably approximately correct (PAC) learning impose information-theoretic requirements on the learner's output.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1d63f51bd0",
+   "title": "Chatting with the Earth: Seismic Data Processing via Multimodal Time-Series Language Models",
+   "link": "https://arxiv.org/abs/2612.08456",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08456v1 Announce Type: cross Abstract: Recent advances in Large Language Models (LLMs) have opened transformative opportunities in the geosciences, yet their ability to natively process and reason over…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s10e810d36b",
+   "title": "Moved by Reasons: An Adaptive Method to Measure Normative Competence",
+   "link": "https://arxiv.org/abs/2612.08465",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08465v1 Announce Type: cross Abstract: Reasonable and rational agents are responsive to reasons.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s618db9fb84",
+   "title": "Privacy-Preserving Smart Insoles for Monitoring Mobility and Fall Risk in Dementia Care",
+   "link": "https://arxiv.org/abs/2612.08467",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Safety",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08467v1 Announce Type: cross Abstract: Individuals living with dementia often exhibit poor gait and erratic step timing, significantly increasing their risk of falls, raising the cost of healthcare,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scd4e874eab",
+   "title": "SN-Bridge: Stabilizing Off-Policy LLM Reinforcement Learning via Joint Self-Normalization",
+   "link": "https://arxiv.org/abs/2612.08480",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08480v1 Announce Type: cross Abstract: Decoupled asynchronous reinforcement learning for large language models separates rollout engines from distributed learners, introducing policy staleness,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s20df601e77",
+   "title": "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures",
+   "link": "https://arxiv.org/abs/2612.08485",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08485v1 Announce Type: cross Abstract: When an AI agent fails, developers need the step that caused the failure, not where it became visible.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3ecf6440df",
+   "title": "CODaC: Controlling Objects, Dynamics and Cameras in Video Generation",
+   "link": "https://arxiv.org/abs/2612.08504",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "arXiv:2612.08504v1 Announce Type: cross Abstract: We present CODaC, a framework for video generation and editing with explicit 3D control over camera motion and the motion trajectories of objects.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s43643a4610",
+   "title": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+   "link": "https://arxiv.org/abs/2612.08518",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08518v1 Announce Type: cross Abstract: Agentic video generation systems can organize extended narratives, but sustaining a continuous long take requires their decisions to remain grounded in a shared,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s645703a61f",
+   "title": "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
+   "link": "https://arxiv.org/abs/2612.08536",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08536v1 Announce Type: cross Abstract: Full-duplex spoken dialogue models can listen and speak simultaneously and perform well on conventional question answering.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9fff675550",
+   "title": "Reciprocal Label Diffusion for Learning with Noisy Labels",
+   "link": "https://arxiv.org/abs/2612.08537",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08537v1 Announce Type: cross Abstract: Deep neural networks are susceptible to overfitting noisy labels, resulting in poor generalization.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "see91a0572e",
+   "title": "UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games",
+   "link": "https://arxiv.org/abs/2612.08544",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Open source"
+   ],
+   "summary": "arXiv:2612.08544v1 Announce Type: cross Abstract: LLMs are fluent in high-resource languages but linguistically unreliable in low-resource ones, which limits applications that depend on correct grammar.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se6fcfdaad9",
+   "title": "Counterfactual Concept Edits for Grounded Analysis of Representations and Steering in Vision Models",
+   "link": "https://arxiv.org/abs/2612.08545",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.08545v1 Announce Type: cross Abstract: Vision foundation models such as CLIP, DINOv2 and SigLIP can encode biases and rely on spurious features.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc2293bc656",
+   "title": "How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems",
+   "link": "https://arxiv.org/abs/2612.08565",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08565v1 Announce Type: cross Abstract: LLM-based agents are rapidly moving into production.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s9d296eef7a",
+   "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+   "link": "https://arxiv.org/abs/2612.08574",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08574v1 Announce Type: cross Abstract: World models are becoming important for UAV embodied intelligence, as they enable agents to anticipate future environmental states before taking actions.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scfb2999424",
+   "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+   "link": "https://arxiv.org/abs/2612.08583",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ],
+   "summary": "arXiv:2612.08583v1 Announce Type: cross Abstract: Human-to-humanoid motion retargeting is the central operation in teleoperation data collection: it projects operator demonstrations onto a shared robot skeleton,…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sfd3492ca1b",
+   "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+   "link": "https://arxiv.org/abs/2612.08592",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "arXiv:2612.08592v1 Announce Type: cross Abstract: LLM agents invoke tools and external services on behalf of users, and permission control has become a central problem in agent security.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8e8930904f",
+   "title": "Mega-Prompt: Declarative Context Assembly",
+   "link": "https://arxiv.org/abs/2612.08599",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08599v1 Announce Type: cross Abstract: Large language models (LLMs) can explain software repositories, generate documentation, implement features, and repair defects.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sbfc5081aad",
+   "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+   "link": "https://arxiv.org/abs/2612.08622",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "arXiv:2612.08622v1 Announce Type: cross Abstract: Long-context inference with large language models (LLMs) incurs substantial latency and memory costs.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc95d5e2571",
+   "title": "FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization",
+   "link": "https://arxiv.org/abs/2612.08630",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "arXiv:2612.08630v1 Announce Type: cross Abstract: AI-text localization must combine a semantic sentence decision with token-level generation evidence, although the two signals use different representations and…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc9ced964ab",
+   "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
+   "link": "https://arxiv.org/abs/2612.08633",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-08T05:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "arXiv:2612.08633v1 Announce Type: cross Abstract: Existing LLM-agent collusion detectors mainly look at what agents say, relying on an LLM judge to rate how coordinated their messages or reasoning sound.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "s2343c14ddc",
    "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -14,7 +4777,7 @@
    "summary": "Want AI to order a burrito for you?",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s7f97220b93",
@@ -30,7 +4793,7 @@
    "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "scda57030a0",
@@ -45,7 +4808,7 @@
    "summary": "Researchers are best equipped to solve the problems that have long stumped their fields.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sefa09eb4f9",
@@ -59,7 +4822,7 @@
    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sd081aecc0d",
@@ -74,7 +4837,7 @@
    "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s8e8c2c00b5",

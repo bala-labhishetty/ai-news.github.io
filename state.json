@@ -1,144 +1,5 @@
 {
  "stories": {
-  "sefc461748e": {
-   "id": "sefc461748e",
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-   "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-05T14:23:49+00:00",
-   "description": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 56 # Comments: 12",
-   "related": [],
-   "summary": "A research paper in a SAGE journal examines how AI-driven scams exploit persuasion knowledge and consumer vulnerability.",
-   "why": "Engineers and leaders building customer-facing systems should understand how AI-enabled scams target users, since it shapes fraud defenses and trust-and-safety work.",
-   "topics": [
-    "Safety",
-    "Research"
-   ]
-  },
-  "s84099a80f3": {
-   "id": "s84099a80f3",
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-05T15:00:00+00:00",
-   "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-   "related": [],
-   "summary": "Decoder podcast episode, taped live at AWS re:Invent, features Odyssey CEO Oliver Cameron discussing world models that control robots and mechanical devices.",
-   "why": "World models for robot control signal where embodied AI is heading, though the description offers little concrete technical detail.",
-   "topics": [
-    "Research",
-    "Products"
-   ]
-  },
-  "se6ea7913a4": {
-   "id": "se6ea7913a4",
-   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-   "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-05T15:34:07+00:00",
-   "description": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 63 # Comments: 10",
-   "related": [],
-   "summary": "Canadian news outlet CTV reports on defence companies feeling exposed after an AI-enabled cyberattack on the Government of Canada.",
-   "why": "",
-   "topics": [
-    "Safety",
-    "Enterprise"
-   ]
-  },
-  "s7a276583ac": {
-   "id": "s7a276583ac",
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-05T18:51:03+00:00",
-   "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-   "related": [
-    {
-     "source": "The Verge",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-     "title": "YouTube is demonetizing AI music"
-    }
-   ],
-   "summary": "YouTube says it will cut off 'fully AI' music tracks from subscription payouts, but stopped short of removing or fully demonetizing AI-generated music.",
-   "why": "Platform payout rules for AI-generated content affect creators, music rights holders, and any team building monetization or content-moderation policies around AI media.",
-   "topics": [
-    "Regulation",
-    "Products"
-   ]
-  },
-  "s04429c3ba4": {
-   "id": "s04429c3ba4",
-   "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-   "link": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-05T17:04:27+00:00",
-   "description": "Article URL: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/ Comments URL: https://news.ycombinator.com/item?id=50775498 Points: 56 # Comments: 5",
-   "related": [],
-   "summary": "Google reportedly replaced a Chrome P-256 signing key 11 days before an NSA warning about AI and cryptography.",
-   "why": "Key rotation timing around a government cryptography warning suggests security teams should review signing key lifecycles and crypto agility.",
-   "topics": [
-    "Safety",
-    "Infrastructure"
-   ]
-  },
-  "saa094c6772": {
-   "id": "saa094c6772",
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-05T19:49:32+00:00",
-   "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
-   "related": [
-    {
-     "source": "TechCrunch",
-     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
-    }
-   ],
-   "summary": "OpenAI and Anthropic said they separately found weaknesses in the mathematics underlying internet cryptography and disclosed them to the US government.",
-   "why": "Flaws in foundational cryptographic systems could affect security planning, so engineers should watch for guidance on migration and mitigation.",
-   "topics": [
-    "Safety",
-    "Research"
-   ]
-  },
-  "s94cee7c058": {
-   "id": "s94cee7c058",
-   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-05T21:20:56+00:00",
-   "description": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 154 # Comments: 50",
-   "related": [],
-   "summary": "Brazil is reportedly seeking payment from Google over AI-generated fake doctors appearing on YouTube.",
-   "why": "Shows governments may hold platforms financially liable for AI-generated medical misinformation, a compliance risk for teams deploying generative content.",
-   "topics": [
-    "Regulation",
-    "Safety"
-   ]
-  },
-  "sf9c8f6bb2c": {
-   "id": "sf9c8f6bb2c",
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-05T22:46:47+00:00",
-   "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
-   "related": [],
-   "summary": "Pioneer Works, a Red Hook arts nonprofit, apologized and faced backlash from artists after hosting Palantir's holiday party, and cancelled its Press Play festival.",
-   "why": "",
-   "topics": [
-    "Enterprise"
-   ]
-  },
   "s58b91e16b6": {
    "id": "s58b91e16b6",
    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
@@ -11046,21 +10907,644 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "s9d8294588b": {
+   "id": "s9d8294588b",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-08T05:00:00+00:00",
+   "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "related": [],
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "scc87b25e86": {
+   "id": "scc87b25e86",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-08T08:00:00+00:00",
+   "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "related": [],
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s1d57f0c6bd": {
+   "id": "s1d57f0c6bd",
+   "title": "The Verge’s 2026 in review",
+   "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T13:35:49+00:00",
+   "description": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
+   "related": [],
+   "summary": "2026 was a year worth remembering, for better or worse.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s6ef683c0e4": {
+   "id": "s6ef683c0e4",
+   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T14:00:00+00:00",
+   "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+   "related": [],
+   "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party…",
+   "why": "",
+   "topics": [
+    "Models",
+    "Funding",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sdae8af6d85": {
+   "id": "sdae8af6d85",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "category": "AI Labs",
+   "published": "2026-12-08T14:20:38+00:00",
+   "description": "",
+   "related": [],
+   "summary": "",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc2bbf368ec": {
+   "id": "sc2bbf368ec",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T15:01:22+00:00",
+   "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "related": [],
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc315317a87": {
+   "id": "sc315317a87",
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T15:41:08+00:00",
+   "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+   "related": [],
+   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sa1a3b4d4bd": {
+   "id": "sa1a3b4d4bd",
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T15:47:40+00:00",
+   "description": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "related": [],
+   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "why": "",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s68ab7cd517": {
+   "id": "s68ab7cd517",
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T16:00:00+00:00",
+   "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+   "related": [],
+   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sce505b0728": {
+   "id": "sce505b0728",
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T16:00:00+00:00",
+   "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+   "related": [],
+   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s168f06d525": {
+   "id": "s168f06d525",
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T16:00:00+00:00",
+   "description": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+   "related": [],
+   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc04126a697": {
+   "id": "sc04126a697",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "source": "NVIDIA",
+   "category": "AI Labs",
+   "published": "2026-12-08T16:12:03+00:00",
+   "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+   "related": [],
+   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s5356b7cf09": {
+   "id": "s5356b7cf09",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "related": [],
+   "summary": "Create and edit images in Google Search with Nano Banana 3.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s04cd69e363": {
+   "id": "s04cd69e363",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "related": [],
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s681e416e3d": {
+   "id": "s681e416e3d",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "related": [],
+   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s6ba31eae9e": {
+   "id": "s6ba31eae9e",
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
+   "related": [],
+   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s696c49d846": {
+   "id": "s696c49d846",
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+   "related": [],
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sbb3d53942d": {
+   "id": "sbb3d53942d",
+   "title": "State of AI, 2026",
+   "link": "https://openrouter.ai/state-of-ai/2026",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-08T17:00:16+00:00",
+   "description": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 285 # Comments: 108",
+   "related": [],
+   "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 285 # Comments: 108",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s749c5dc272": {
+   "id": "s749c5dc272",
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T17:00:38+00:00",
+   "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+   "related": [],
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s32a73805d6": {
+   "id": "s32a73805d6",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-08T18:00:00+00:00",
+   "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "related": [],
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "why": "",
+   "topics": [
+    "Safety",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s58019c7e2b": {
+   "id": "s58019c7e2b",
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T18:00:00+00:00",
+   "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+   "related": [],
+   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "se76e2cccc9": {
+   "id": "se76e2cccc9",
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T18:00:00+00:00",
+   "description": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
+   "related": [],
+   "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sa12d468119": {
+   "id": "sa12d468119",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T18:04:02+00:00",
+   "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+   "related": [],
+   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+   "why": "",
+   "topics": [
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s4904b6c2b0": {
+   "id": "s4904b6c2b0",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T18:21:20+00:00",
+   "description": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+   "related": [],
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift…",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s9bf174e044": {
+   "id": "s9bf174e044",
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-08T19:17:05+00:00",
+   "description": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
+   "related": [],
+   "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Open source"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sa2c35f269a": {
+   "id": "sa2c35f269a",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T19:40:46+00:00",
+   "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+   "related": [],
+   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
+   "why": "",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s75868dfac9": {
+   "id": "s75868dfac9",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-12-08T19:44:47+00:00",
+   "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "related": [],
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sa05fdcb076": {
+   "id": "sa05fdcb076",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T19:45:07+00:00",
+   "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "related": [],
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s554819691c": {
+   "id": "s554819691c",
+   "title": "How CentralSquare builds and tests software with AI-driven development",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-08T19:52:51+00:00",
+   "description": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+   "related": [],
+   "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc4d12c020c": {
+   "id": "sc4d12c020c",
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-08T19:57:30+00:00",
+   "description": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 169 # Comments: 54",
+   "related": [],
+   "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 169 # Comments: 54",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s7f54199f24": {
+   "id": "s7f54199f24",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "link": "https://huggingface.co/blog/allenai/specter3",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-08T20:06:21+00:00",
+   "description": "",
+   "related": [],
+   "summary": "",
+   "why": "",
+   "topics": [
+    "Open source"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s8c07e2c3ac": {
+   "id": "s8c07e2c3ac",
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T20:08:46+00:00",
+   "description": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+   "related": [],
+   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s55e667c252": {
+   "id": "s55e667c252",
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T20:32:13+00:00",
+   "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+   "related": [],
+   "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "se94cbfe696": {
+   "id": "se94cbfe696",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T21:31:00+00:00",
+   "description": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+   "related": [],
+   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s085e8ace2e": {
+   "id": "s085e8ace2e",
+   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-08T21:31:51+00:00",
+   "description": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+   "related": [],
+   "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio.",
+   "why": "",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "se4507a5db6": {
+   "id": "se4507a5db6",
+   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+   "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-08T21:36:23+00:00",
+   "description": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+   "related": [],
+   "summary": "World models demand real-time inference, making latency a product constraint.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sa60ac911e7": {
+   "id": "sa60ac911e7",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T23:06:51+00:00",
+   "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+   "related": [],
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s3f850ce7c1": {
+   "id": "s3f850ce7c1",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T23:54:44+00:00",
+   "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+   "related": [],
+   "summary": "A whole list of reasons killed the merger.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://journals.sagepub.com/doi/10.1177/10949968261487442": "sefc461748e",
-  "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": "s84099a80f3",
-  "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada": "se6ea7913a4",
-  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": "s7a276583ac",
-  "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa": "s04429c3ba4",
-  "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "saa094c6772",
-  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": "saa094c6772",
-  "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors": "s94cee7c058",
-  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "sf9c8f6bb2c",
   "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key": "s58b91e16b6",
   "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": "see15c5b8f7",
-  "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": "s7a276583ac",
   "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": "sfb3623615b",
   "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": "sde9e873ad9",
   "https://vectoral.com/blog/llm-honeypot-network": "s4b3fac51bd",
@@ -11702,6 +12186,44 @@
   "https://arxiv.org/abs/2612.08633": "sc9ced964ab",
   "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": "s0d0d957bf3",
   "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": "sf5057674b7",
-  "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here": "s1df6603832"
+  "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here": "s1df6603832",
+  "https://openai.com/index/millennium-expands-openai-access": "s9d8294588b",
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": "scc87b25e86",
+  "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables": "s1d57f0c6bd",
+  "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million": "s6ef683c0e4",
+  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "sdae8af6d85",
+  "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": "sc2bbf368ec",
+  "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": "sc315317a87",
+  "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists": "sa1a3b4d4bd",
+  "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity": "s68ab7cd517",
+  "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": "sce505b0728",
+  "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones": "s168f06d525",
+  "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "sc04126a697",
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search": "s5356b7cf09",
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics": "s04cd69e363",
+  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers": "s681e416e3d",
+  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": "s6ba31eae9e",
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": "s696c49d846",
+  "https://openrouter.ai/state-of-ai/2026": "sbb3d53942d",
+  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed": "s749c5dc272",
+  "https://openai.com/index/vulnerability-response-with-ai": "s32a73805d6",
+  "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth": "s58019c7e2b",
+  "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": "se76e2cccc9",
+  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic": "sa12d468119",
+  "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": "s4904b6c2b0",
+  "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": "s9bf174e044",
+  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": "sa2c35f269a",
+  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand": "s75868dfac9",
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": "sa05fdcb076",
+  "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development": "s554819691c",
+  "https://web.eecs.umich.edu/~paulgrub/essay.html": "sc4d12c020c",
+  "https://huggingface.co/blog/allenai/specter3": "s7f54199f24",
+  "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500": "s8c07e2c3ac",
+  "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers": "s55e667c252",
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": "se94cbfe696",
+  "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": "s085e8ace2e",
+  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "se4507a5db6",
+  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": "sa60ac911e7",
+  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": "s3f850ce7c1"
  }
 }

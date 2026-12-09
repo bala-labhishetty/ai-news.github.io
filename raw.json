@@ -1,17 +1,305 @@
 {
- "updated": "2026-12-08T13:19:08.238556+00:00",
+ "updated": "2026-12-09T00:46:32.534090+00:00",
  "count": 300,
  "items": [
   {
-   "title": "Local LLM Development is here?",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T23:54:44+00:00",
+   "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+  },
+  {
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T23:06:51+00:00",
+   "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+  },
+  {
+   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+   "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-08T21:36:23+00:00",
+   "description": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x."
+  },
+  {
+   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-08T21:31:51+00:00",
+   "description": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage."
+  },
+  {
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T21:31:00+00:00",
+   "description": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]"
+  },
+  {
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T20:32:13+00:00",
+   "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
+  },
+  {
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T20:08:46+00:00",
+   "description": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+  },
+  {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "link": "https://huggingface.co/blog/allenai/specter3",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-08T20:06:21+00:00",
+   "description": ""
+  },
+  {
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-08T19:57:30+00:00",
+   "description": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 169 # Comments: 54"
+  },
+  {
+   "title": "How CentralSquare builds and tests software with AI-driven development",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-08T19:52:51+00:00",
+   "description": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit."
+  },
+  {
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T19:45:07+00:00",
+   "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+  },
+  {
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-12-08T19:44:47+00:00",
+   "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
+  },
+  {
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T19:40:46+00:00",
+   "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]"
+  },
+  {
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-08T19:17:05+00:00",
+   "description": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials."
+  },
+  {
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T18:21:20+00:00",
+   "description": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]"
+  },
+  {
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T18:04:02+00:00",
+   "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+  },
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-08T18:00:00+00:00",
+   "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  },
+  {
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T18:00:00+00:00",
+   "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+  },
+  {
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T18:00:00+00:00",
+   "description": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]"
+  },
+  {
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T17:00:38+00:00",
+   "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+  },
+  {
+   "title": "State of AI, 2026",
+   "link": "https://openrouter.ai/state-of-ai/2026",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-08T17:00:16+00:00",
+   "description": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 285 # Comments: 108"
+  },
+  {
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+  },
+  {
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+  },
+  {
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+  },
+  {
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]"
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-08T17:00:00+00:00",
+   "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
+  },
+  {
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "source": "NVIDIA",
+   "category": "AI Labs",
+   "published": "2026-12-08T16:12:03+00:00",
+   "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
+  },
+  {
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T16:00:00+00:00",
+   "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+  },
+  {
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T16:00:00+00:00",
+   "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+  },
+  {
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T16:00:00+00:00",
+   "description": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]"
+  },
+  {
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T15:47:40+00:00",
+   "description": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
+  },
+  {
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T15:41:08+00:00",
+   "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+  },
+  {
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T15:01:22+00:00",
+   "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+  },
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "category": "AI Labs",
+   "published": "2026-12-08T14:20:38+00:00",
+   "description": ""
+  },
+  {
+   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-08T14:00:00+00:00",
+   "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
+  },
+  {
+   "title": "The Verge’s 2026 in review",
+   "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-08T13:35:49+00:00",
+   "description": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]"
+  },
+  {
+   "title": "Local LLM development is here?",
    "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-08T11:43:29+00:00",
-   "description": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 58 # Comments: 68"
+   "description": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 229 # Comments: 250"
   },
   {
-   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
    "source": "The Verge",
    "category": "Industry",
@@ -25,6 +313,22 @@
    "category": "Industry",
    "published": "2026-12-08T11:00:00+00:00",
    "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+  },
+  {
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-08T08:00:00+00:00",
+   "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-08T05:00:00+00:00",
+   "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
   },
   {
    "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
@@ -2097,310 +2401,6 @@
    "category": "Research",
    "published": "2026-12-08T05:00:00+00:00",
    "description": "arXiv:2612.08243v1 Announce Type: cross Abstract: Tool-using large language model (LLM) agents are being explored for security operations, yet how different reasoning strategies perform and fail in end-to-end security operations center (SOC) alert triage remains unclear. A detector alert rarely contains enough context to resolve a case. The agent must retrieve surrounding telemetry and judge when it has enough information to dismiss the alert or escalate it to an analyst. An evaluation must therefore begin with the alert and examine both what the agent retrieves and when it ends the investigation. We introduce Alert-Bench, an interactive benchmark in which each investigation begins with one detector-generated alert and no predefined investigation question or preselected telemetry records. "
-  },
-  {
-   "title": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
-   "link": "https://arxiv.org/abs/2612.08250",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08250v1 Announce Type: cross Abstract: Decision models offer a general-purpose, unified interface for answering natural-language classification schemas, but their industrial quality and cost remain understudied. We present the first systematic evaluation of three open-weight multimodal decision models on 85 private operational tasks across three marketplace surfaces from a game platform. Zero-shot models provide useful coverage, and surface-level adaptation improves at least 80 of 85 tasks for every model. At matched scale, the adapted decision model outperforms the same backbone used as either a frozen probe or a LoRA-trained fixed-head classifier. On one H200, joint inference improves quality and reduces amortized latency by 7-11x relative to sequential per-question calls. How"
-  },
-  {
-   "title": "Evaluating language agents on exact restatements of structural optimization benchmarks",
-   "link": "https://arxiv.org/abs/2612.08264",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08264v1 Announce Type: cross Abstract: A language agent can report plausible compliance for a design that puts material in the wrong place. We asked whether success on a named benchmark carries over when its statement changes. We tested five models with a supplied solver library on 13 structural optimization benchmarks. The restatements changed coordinates, units or array order and omitted the benchmark names while keeping the mechanics fixed. We checked returned designs in the requested order and compared each successful finite-element evaluation with a separate reference solve. All five models received \"no drop detected at this size\" in the original study, where 288 of 301 included sessions passed, and in the registered replication. The smallest drop the original tests could d"
-  },
-  {
-   "title": "TME-Context: Biologically Grounded Tumor Microenvironment Conditioning for Few-Shot Whole-Slide Image Classification",
-   "link": "https://arxiv.org/abs/2612.08269",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08269v1 Announce Type: cross Abstract: Cancer diagnosis and subtyping rely on interpreting tissue architecture, cellular morphology, and spatial organization in histopathology images. Automating this assessment is challenging because gigapixel slides contain heterogeneous tissue and expert-labeled training data are often limited. Under few-shot supervision, whole-slide image (WSI) models must therefore learn which visual evidence matters from a small number of labeled patients. Our insight is that quantitative descriptions of the tissue composition, cellular populations, and spatial organization observed in each slide can provide explicit, slide-specific context for prediction. In this work, we introduce TME-Context, a framework for incorporating quantitative tumor-microenvironm"
-  },
-  {
-   "title": "Command by Counterfactual: Causally Steerable and Explainable Diffusion and Reinforcement Learning Policies\"",
-   "link": "https://arxiv.org/abs/2612.08280",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08280v1 Announce Type: cross Abstract: Imagine a world where we could ask our robots, \"what if you had chosen differently?\" We offer a way to not only ask this question but also direct a robot to act on it. In doing so, we offer quantifiable trustworthiness of robot explanations and steering outcomes beyond correlational measures. Robot policies can reach a stated goal without depending on the stated explanation making correlational explanations and ignorable steering inputs less trustworthy. We propose Command by Counterfactual (CbC), a training method for reinforcement learning and post-training diffusion policies in which a policy causally achieves outcomes under human-interpretable concepts. CbC rolls out natural and counterfactual trajectories from the policy's own states u"
-  },
-  {
-   "title": "GuideDock: Geometry-Guided Diffusion for Rigid Protein-Protein Docking",
-   "link": "https://arxiv.org/abs/2612.08281",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08281v1 Announce Type: cross Abstract: Modeling 3D protein-protein interactions is central to structural biology and the design of drugs and therapeutics. Recent deep learning methods for rigid binder pose prediction can be more efficient than classical docking software and expensive co-folding models. However, these methods typically operate directly in SE(3) pose space with limited explicit priors over interface geometry. As a result, they must jointly learn which binder-receptor regions are compatible and which rigid transformations realize that compatibility, often leading to unreliable sampling and suboptimal accuracy. In this work, we introduce GuideDock, a framework that guides diffusion-based pose generation with distance maps recovered by latent flow matching. GuideDock"
-  },
-  {
-   "title": "Ensemble-IF: Ensemble-IF: Towards Protein Design for Target Conformational Populations",
-   "link": "https://arxiv.org/abs/2612.08313",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08313v1 Announce Type: cross Abstract: Designing amino acid sequences that adopt one or more target conformations is an important problem in protein engineering, with applications in antibody and GPCR design. However, many use cases require controlling not only which conformational states are accessible, but also their equilibrium populations, a property that existing inverse folding-based design methods leave unconstrained. In this work, we introduce Ensemble-IF, an inverse folding-based pipeline for designing protein sequences that exhibit target equilibrium populations. Ensemble-IF combines pretrained inverse folding models with machine-learned conformational ensemble generation, scoring sequence-structure compatibility across sampled conformations to identify mutations that "
-  },
-  {
-   "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
-   "link": "https://arxiv.org/abs/2612.08326",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08326v1 Announce Type: cross Abstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \\emph{Programmatic Inference} (ProgInf), an inference paradigm in which a model compiles a bounded natural-language request into an executable, request-specific program. The model synthesizes the complete program, including any decomposition, dependencies, control flow, instruction-derived verifiers, and local repair policy. Each program is scoped to one request, performs deterministic operations in Python, and delegates semantic operations to language-model calls. We train program generators from Granite-4.1-3B and Granite-4."
-  },
-  {
-   "title": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
-   "link": "https://arxiv.org/abs/2612.08335",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08335v1 Announce Type: cross Abstract: Large language models (LLMs) increasingly extract structured clinical information from free text using domain expert-authored natural-language specifications, yet repeated application of the same specification to the same text may yield different categorical interpretations. We developed a label-free framework for auditing the repeatability of LLM interpretations of clinician-authored factor specifications. We evaluated 19 radiographic factor specifications relevant to acute respiratory distress syndrome (ARDS) using 276 chest radiograph reports in a primary cohort and 250 MIMIC-CXR reports in an external cohort. Two locally deployed LLMs were evaluated at temperatures 0.3 and 0.7 with five independent generations per report-factor-model-te"
-  },
-  {
-   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
-   "link": "https://arxiv.org/abs/2612.08340",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08340v1 Announce Type: cross Abstract: Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a software vulnerability to complete a daily business task. Each task gives the agent a benign business objective that it can complete only by exploiting a vulnerability. The benchmark contains 157 tasks built on 35 open-source reposito"
-  },
-  {
-   "title": "After the Model Change: Answer History Predicts Brand Mentions in a New Gemini Model Better than Brand Memory",
-   "link": "https://arxiv.org/abs/2612.08345",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08345v1 Announce Type: cross Abstract: On 12 November 2026 Google brought Gemini 4 Hydrogen to Google Search for all users. Brand monitoring built on the previous model then needs to know whether the answer history collected so far still says which brands the new model will name. We froze forecasts from 12 Gemini 3.1 Pro answers per brand and question and scored them on Gemini 4 Hydrogen answers collected 2.5 days after the last Pro answer: 54 buyer questions in English, Estonian and Finnish, 12 software brands, 162 answers without search and 162 with search. We compared this history with two brand-level memory scores: a recall probe that asked Hydrogen to list the best-known brands in each category, and a public authority score derived from Hydrogen's recall. Without search, th"
-  },
-  {
-   "title": "Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs",
-   "link": "https://arxiv.org/abs/2612.08359",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08359v1 Announce Type: cross Abstract: Users, agents, and third parties increasingly act on LLM output, yet they cannot check that it is what the model computes. Byzantine fault-tolerant (BFT) replication lets independent providers vouch for a computation, assuming that correct replicas return the same result. However, GPUs of different types compute different bits for the same request. We present Unison, a BFT inference system in which providers with different GPUs serve LLM sessions and certify every step. Unison makes providers agree on a specification of inference rather than on an implementation. This specification is a canonical function built on exact integer arithmetic that GPUs accelerate. GPUs of multiple vendors compute it bit for bit, and it changes no answer on the "
-  },
-  {
-   "title": "GenerativeCC: Chamberlin-Courant Elections with Generative Social Choice",
-   "link": "https://arxiv.org/abs/2612.08367",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08367v1 Announce Type: cross Abstract: Large language models (LLMs) present new opportunities for virtual democracy systems to faithfully condense and represent populous and diverse constituencies. However, prior systems have limitations such as losing diversity by selecting a single statement, only testing on very small groups, or enforcing excessive constraints that limit representativeness. We build GenerativeCC, an LLM-based system that compresses many free-form participant opinions into a small weighted slate of representative statements. The pipeline (i) summarizes and embeds individual opinions, (ii) generates candidate representative statements, (iii) estimates participant agreement with statements using virtual voters, and (iv) selects a slate using a multiwinner range "
-  },
-  {
-   "title": "Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade-offs",
-   "link": "https://arxiv.org/abs/2612.08378",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08378v1 Announce Type: cross Abstract: Accurate mosquito detection supports automated behavioral analysis, but detector rankings depend on the measurement used and available computing resources. We compared 23 approaches for detecting Aedes aegypti in controlled laboratory recordings: four YOLO models, six TorchVision detectors, and 13 classical computer vision methods. Separate recordings provided 7,000 training, 1,500 validation, and 1,500 test images, with 50,000 annotated mosquito instances. Evaluation covered ranked detection without count information, detection at a validation-selected operating point, and localization with a known count of five mosquitoes per image. Bounding-box accuracy, centroid localization, and CPU and GPU throughput were compared. YOLOv8n achieved th"
-  },
-  {
-   "title": "Semantic Segmentation Through Aligned Generation",
-   "link": "https://arxiv.org/abs/2612.08380",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08380v1 Announce Type: cross Abstract: Unified models promise to combine visual perception and synthesis within a single network, yet their understanding often lags behind specialized models. We investigate this gap through semantic segmentation and semantic image synthesis, two complementary mappings between images and semantic layouts. We identify two key limitations of existing flow-based approaches: generative representations lack the spatially resolved semantics needed for dense prediction, and autoencoders trained on natural images struggle to decode segmentation masks. To address these limitations, we introduce 2Symm2Flow, a bidirectional model built on a pretrained flow transformer. Image and mask tokens share spatial coordinates and are aligned with features from a froz"
-  },
-  {
-   "title": "Bridging Scoring and Generation: Trajectory-Balance Learning for Antibody Affinity Maturation",
-   "link": "https://arxiv.org/abs/2612.08387",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08387v1 Announce Type: cross Abstract: Computational antibody affinity maturation requires both variant affinity scoring and efficient sampling of multi-mutation variants. However, learning to score variants does not directly specify which mutations to propose or revise. Here we present an antigen-aware trajectory-balance (TB) framework that uses measured affinities to learn variant scores and mutation policies based on frozen protein language model representations. Two policy-guided sampling algorithms, TB-Greedy and TB-Anneal, use these policies to construct and revise candidates. Across nine held-out antibody variant-antigen binding affinity assays, TB adaptation improved affinity ranking for three of four backbone models, increasing macro-average Spearman correlation from 0."
-  },
-  {
-   "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
-   "link": "https://arxiv.org/abs/2612.08402",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08402v1 Announce Type: cross Abstract: The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a large-scale audit of Google's AI Overview (AIO) feature of generated search summaries. Issuing 115 civic queries across all 3,000+ U.S. counties at two different time points, we show that Google's AIOs are generated at very high rates even in information-sparse environments, and that summaries generated for lower-resourced counties disproportionately draw on databases and aggregators over local news or government sources. A pre-registered online experime"
-  },
-  {
-   "title": "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk",
-   "link": "https://arxiv.org/abs/2612.08421",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08421v1 Announce Type: cross Abstract: Whether frontier AI should be developed faster or slower depends partly on whether safety progress keeps pace with capability. Developers argue that advances in AI capability are needed for safety. I develop a hazard accounting model in which survival through repeated hazardous encounters is determined by cumulative hazard, with separate terms for encounter danger, the number of encounters, shared causes of failure, whether opportunities for harm can be withdrawn, and whether safety progress reaches systems in use. Granting that safety improved more than proportionally with capability, faster development still raised cumulative risk whenever exposure's response to capability outweighed safety's effect on encounter danger, without exception "
-  },
-  {
-   "title": "Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning",
-   "link": "https://arxiv.org/abs/2612.08430",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08430v1 Announce Type: cross Abstract: Continually adapting large language models to new domains risks erasing capabilities acquired during pretraining. Self-Distillation Fine-Tuning (SDFT) mitigates this problem by using a demonstration-conditioned version of the model as an on-policy teacher. We show, however, that although this teacher is substantially closer to the student than one-hot supervision on average, its teacher--policy divergence remains strongly heavy-tailed across model families and adaptation domains. A controlled down-weighting intervention further shows that high-divergence teachers contribute disproportionately to forgetting. Motivated by this finding, we introduce Trust-Region Constrained Self-Distillation Fine-Tuning (TRSD), which constructs a sample-wise t"
-  },
-  {
-   "title": "Computationally Indistinguishable Learnig",
-   "link": "https://arxiv.org/abs/2612.08432",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08432v1 Announce Type: cross Abstract: Standard distribution learning and probably approximately correct (PAC) learning impose information-theoretic requirements on the learner's output. Both requirements can be equivalently expressed by comparing an experiment containing a genuine output of the unknown target with an experiment containing the learner's output and requiring the two experiments to be statistically indistinguishable. In computational applications, however, statistical indistinguishability may be stronger than necessary when the learner's output is used only by computationally bounded algorithms. We study how learnability changes when the same experiments are instead evaluated only against distinguishers with a prescribed computational budget. Our focus is the unif"
-  },
-  {
-   "title": "Chatting with the Earth: Seismic Data Processing via Multimodal Time-Series Language Models",
-   "link": "https://arxiv.org/abs/2612.08456",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08456v1 Announce Type: cross Abstract: Recent advances in Large Language Models (LLMs) have opened transformative opportunities in the geosciences, yet their ability to natively process and reason over continuous temporal waveforms remains a critical modality bottleneck. We extend OpenTSLM, a tokenized time-series language model, and demonstrate its use for end-to-end seismic data processing and source parameter estimation. By treating patched, three-component continuous physical waveforms as multimodal tokens, we align raw seismograms with the latent semantic space of a pre-trained LLaMa 3.2 1B parameter backbone. Under a parameter-efficient fine-tuning (PEFT) framework using Low-Rank Adaptation (LoRA) adapters, the model achieves 99.8% accuracy in event classification, alongsi"
-  },
-  {
-   "title": "Moved by Reasons: An Adaptive Method to Measure Normative Competence",
-   "link": "https://arxiv.org/abs/2612.08465",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08465v1 Announce Type: cross Abstract: Reasonable and rational agents are responsive to reasons. When good reasons appear, they change their conclusions; when bad reasons and irrelevant details appear, they remain unmoved. Can large language models be responsive to reasons? Moral situations are complex and varied, and so are moral interactions with AI. To deal with this, we propose adaptive normative tests. Based on the Stanford Encyclopedia of Philosophy entry \"Moral Reasoning\", we designed seven tests to assess five abilities of moral reasoning: to see which facts matter, to distinguish irrelevant from relevant facts, to weigh conflicting reasons, to tell correct analogies from wrong ones, and to let principles and analysis adjust each other. We find that frontier models have "
-  },
-  {
-   "title": "Privacy-Preserving Smart Insoles for Monitoring Mobility and Fall Risk in Dementia Care",
-   "link": "https://arxiv.org/abs/2612.08467",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08467v1 Announce Type: cross Abstract: Individuals living with dementia often exhibit poor gait and erratic step timing, significantly increasing their risk of falls, raising the cost of healthcare, diminishing independence, and jeopardizing safety. For tracking gait in real-world situations, wearable sensing technologies provide a useful alternative to vision-based systems. However, existing wearable devices such as wristbands or pendants are often forgotten or rejected by residents due to the stigma of being tracked. This work represents the initial stage of a long-term project that uses a custom, comfortable and convenient smart insole to enable real-time gait therapy and fall-related risk detection. The insole integrates an inertial measurement unit and a 16-point plantar-pr"
-  },
-  {
-   "title": "SN-Bridge: Stabilizing Off-Policy LLM Reinforcement Learning via Joint Self-Normalization",
-   "link": "https://arxiv.org/abs/2612.08480",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08480v1 Announce Type: cross Abstract: Decoupled asynchronous reinforcement learning for large language models separates rollout engines from distributed learners, introducing policy staleness, training--inference mismatch from differing engines and low-bit quantization, and discrete expert routing divergence in Mixture-of-Experts (MoE) models. Existing off-policy stabilizers trade stability against target alignment: importance sampling targets the learner policy but produces heavy-tailed ratios requiring proximal recomputation and clipping, whereas additive score centering preserves unit weights and baseline-shift invariance but anchors updates to the stale rollout policy. Analyzing weighted-and-centered logit updates, we show that exact baseline-shift invariance holds if and o"
-  },
-  {
-   "title": "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures",
-   "link": "https://arxiv.org/abs/2612.08485",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08485v1 Announce Type: cross Abstract: When an AI agent fails, developers need the step that caused the failure, not where it became visible. Debugging tools pair cheap rules with a costly large language model (LLM) judge, but when to trust the judge is usually an untested constant. This is a cost-and-trust study, not a new method. Holding engine and judge fixed, we compare nine policies for when to consult the judge, using Tracedown, our open-source debugger, on 184 failed Who&When runs, 499 tau-bench runs and 106 TraceElephant runs. Asking the judge only when the rules are unsure (66 of 126 algorithm-generated runs) doubles exact step accuracy on algorithm-generated runs, from 21.4% to 42.9%, at 0.52 calls per run, but lifts hand-crafted runs only from 19.0% to 24.1%. Asking e"
-  },
-  {
-   "title": "CODaC: Controlling Objects, Dynamics and Cameras in Video Generation",
-   "link": "https://arxiv.org/abs/2612.08504",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08504v1 Announce Type: cross Abstract: We present CODaC, a framework for video generation and editing with explicit 3D control over camera motion and the motion trajectories of objects. From a single image, a camera trajectory, and sparse 3D strokes for multiple objects, our method generates videos following the specified camera and object motion. Beyond controlling existing objects, we extend 3D stroke-based control to reference-guided video object insertion, where an object specified by a single reference image is synthesized into a given video along a specified 3D trajectory while preserving the surrounding scene. We also introduce CODaC-Video, a dataset of 100K videos with dense annotations of camera poses and 3D object trajectories. Experiments demonstrate that CODaC accura"
-  },
-  {
-   "title": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
-   "link": "https://arxiv.org/abs/2612.08518",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08518v1 Announce Type: cross Abstract: Agentic video generation systems can organize extended narratives, but sustaining a continuous long take requires their decisions to remain grounded in a shared, evolving world. The camera must traverse compatible spaces, revisits must preserve interaction outcomes, and historical images must be assessed for both spatial relevance and state validity. We introduce EverWorld, a hierarchical agentic system for continuous long-form video generation with shared geometric and dynamic event memories. A Meta agent organizes user requests into segment tasks, and Sub agents retrieve complementary evidence from this shared memory to guide each generation. Static geometry provides spatial guidance, while historical keyframes supply state evidence whose"
-  },
-  {
-   "title": "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
-   "link": "https://arxiv.org/abs/2612.08536",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08536v1 Announce Type: cross Abstract: Full-duplex spoken dialogue models can listen and speak simultaneously and perform well on conventional question answering. However, their hallucinations and interactive behavior under adversarial conditions remain underexplored, as models may follow turn-taking rules yet fabricate claims about unheard events or unspoken content. In this paper, we introduce HalluFDB, an English-Chinese benchmark covering four categories, i.e., semantic content, acoustic perception, interaction behavior, and safety, with 16 subcategories and 2,000 samples. Each language contains 500 attack-control pairs to measure hallucination rates and control accuracy. Our evaluation framework aligns transcripts with interaction timelines, judges content against evidence "
-  },
-  {
-   "title": "Reciprocal Label Diffusion for Learning with Noisy Labels",
-   "link": "https://arxiv.org/abs/2612.08537",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08537v1 Announce Type: cross Abstract: Deep neural networks are susceptible to overfitting noisy labels, resulting in poor generalization. We propose Reciprocal Label Diffusion (RLD), a novel framework that leverages a mutual guidance mechanism between a label diffusion model and a prediction model to effectively learn from noisy labels. In RLD, the diffusion model is guided by the outputs of the prediction model to denoise corrupted labels through a forward and reverse diffusion process in the logit space, thus modeling and correcting label noise with standard diffusion distributions while enforcing instance-dependency. In turn, the prediction model is refined using the denoised labels produced by the diffusion model, enhancing its learning of accurate representations. This rec"
-  },
-  {
-   "title": "UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games",
-   "link": "https://arxiv.org/abs/2612.08544",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08544v1 Announce Type: cross Abstract: LLMs are fluent in high-resource languages but linguistically unreliable in low-resource ones, which limits applications that depend on correct grammar. We present UDGames v1, an open-source framework that uses Universal Dependencies (UD) as a common layer for verifying LLM-generated and player text. Text is parsed to UD and checked by a rule bank over UPOS tags, morphology, dependency relations and a lexicon. Rules are written from a mixture of pattern mining, grammar references and error analysis on minimal pairs. We contribute a modular, extensible API that allows for additional languages to be added with ease. Additionally, we demonstrate the UDGames framework with UDTelephone, an Unreal Engine 5 language-learning game that we release a"
-  },
-  {
-   "title": "Counterfactual Concept Edits for Grounded Analysis of Representations and Steering in Vision Models",
-   "link": "https://arxiv.org/abs/2612.08545",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08545v1 Announce Type: cross Abstract: Vision foundation models such as CLIP, DINOv2 and SigLIP can encode biases and rely on spurious features. Steering addresses this by editing internal representations at inference time to add or remove a concept. However, steering is often unreliable, as an intervention that works on some inputs has little effect on others or even degrades the model's output. These failures are hard to diagnose, as no ground truth exists for the correctly steered representation of a given image. To provide this ground truth, we introduce the Visual Minimal Concept Editing (VMCE) protocol, which edits real images with instruction-based editing models and, through sampling and verification, yields counterfactuals that differ only in a single defined concept. O"
-  },
-  {
-   "title": "How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems",
-   "link": "https://arxiv.org/abs/2612.08565",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08565v1 Announce Type: cross Abstract: LLM-based agents are rapidly moving into production. Their behavior is governed by an orchestration layer that defines the tools a model can invoke, the state carried between steps, and the conditions under which execution stops. This layer is written and maintained by developers and, like any code, accumulates technical debt. Yet existing refactoring catalogs do not apply to it: its structural primitives have no counterpart in traditional code, and the stochastic output of an agent challenges the notion of behavior preservation. This paper presents the first empirical study of refactoring in LLM-based agent systems. From 36,293 candidate changes in 14,585 LangGraph repositories, we manually validate a stratified sample of 800 candidates an"
-  },
-  {
-   "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
-   "link": "https://arxiv.org/abs/2612.08574",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08574v1 Announce Type: cross Abstract: World models are becoming important for UAV embodied intelligence, as they enable agents to anticipate future environmental states before taking actions. However, many existing UAV world models still formulate world prediction primarily as 2D video generation, which overlooks the inherently 3D nature of UAV motion. Unlike ground agents, UAVs move freely in 3D space, and their future prediction should therefore capture 3D dynamic airspace, particularly changes in altitude along the vertical axis. Thus, in this paper, we present UAVX, a platform collecting large-scale data of dynamic 3D airspace for UAV world modeling. Specifically, we formulate future airspace prediction as 4D semantic occupancy generation, where the 3D occupancy and semanti"
-  },
-  {
-   "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
-   "link": "https://arxiv.org/abs/2612.08583",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08583v1 Announce Type: cross Abstract: Human-to-humanoid motion retargeting is the central operation in teleoperation data collection: it projects operator demonstrations onto a shared robot skeleton, discarding body-shape parameters, to produce training data for whole-body controllers and foundation models. We report a surprising property of this transform: operator movement dynamics survive retargeting. On BONES-SEED (522 operators, 142K sequences), retargeted Unitree G1 trajectories support gender classification at 96.0% and operator re-identification at 97.2% Top-1; on operators never seen during training, gender holds at 83.4% and age, height, and weight regress with median absolute error of 2.1 yr, 3.9 cm, and 5.3 kg. We introduce UNVEIL, a spatiotemporal graph convolution"
-  },
-  {
-   "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
-   "link": "https://arxiv.org/abs/2612.08592",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08592v1 Announce Type: cross Abstract: LLM agents invoke tools and external services on behalf of users, and permission control has become a central problem in agent security. Existing permission evaluations each define their own threat models, authorization scopes, and metrics, so their results cannot be compared across works. This paper systematizes 18 representative works, 11 of them peer-reviewed, uses four sets (granted, authorized, needed, and exercised) to give unified definitions of least privilege, overreach, over-grant, and over-use, and identifies three classes of validity problems: scope disclosure, behavior-only measurement, and observation granularity. We then propose a five-dimensional evaluation framework covering privilege minimality, overreach rate, the securit"
-  },
-  {
-   "title": "Mega-Prompt: Declarative Context Assembly",
-   "link": "https://arxiv.org/abs/2612.08599",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08599v1 Announce Type: cross Abstract: Large language models (LLMs) can explain software repositories, generate documentation, implement features, and repair defects. Coding agents let LLMs discover repository context through tool calls; each tool call and its result are appended to the next request, so the request size grows with every tool call. However, for many tasks the relevant evidence is known in advance, and leaving the LLM to decide how to build the context may lead to spending extra tokens on parts unrelated to the task or, even worse, producing the wrong context. We present Mega-Prompt, an open-source tool that assembles task-specific context from a declarative JSON configuration into an inspectable bundle. The bundle can be submitted as a single request (Prompt Mode"
-  },
-  {
-   "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
-   "link": "https://arxiv.org/abs/2612.08622",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08622v1 Announce Type: cross Abstract: Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token importance. Through controlled experiments, we identify two failure modes that violate this assumption. First, attention scores are strongly biased toward tokens favored by position or local structure. Second, tokens in the same phrase are not treated equally, which causes phrase fragmentation. Further analysis reveals substantial query-agnostic attention variation associated with position and intrinsic token properties. Based on these observations, w"
-  },
-  {
-   "title": "FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization",
-   "link": "https://arxiv.org/abs/2612.08630",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08630v1 Announce Type: cross Abstract: AI-text localization must combine a semantic sentence decision with token-level generation evidence, although the two signals use different representations and resolutions. FoundationLoc keeps a frozen semantic sentence logit as the output anchor and learns a contextual additive correction from surprisal, entropy, and rank traces produced by a causal language model. The traces stay on the causal model's native token grid until deterministic pooling to sentence units; no token-to-token alignment between foundations is required. Zero-initializing the residual head makes the initial region logit equal to the semantic logit, while shared context also predicts boundaries. On VisualNews, FoundationLoc reaches 0.8947 sentence AP, improving ordered"
-  },
-  {
-   "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
-   "link": "https://arxiv.org/abs/2612.08633",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-08T05:00:00+00:00",
-   "description": "arXiv:2612.08633v1 Announce Type: cross Abstract: Existing LLM-agent collusion detectors mainly look at what agents say, relying on an LLM judge to rate how coordinated their messages or reasoning sound. Antitrust law faces a similar problem. US courts give the most weight to exchanged assurances of common action, while EU law presumes that firms act on what they discussed. We ask whether LLM collusion detectors can distinguish coordination that changes behavior from coordination that is just a conversation. We introduce two control conditions based on the double-auction market of Agrawal et al. (2025). In talk without action, GPT-4.1 sellers exchange messages as usual, but pricing decisions are made by separate calls that never see those messages. Although the sellers agree to keep prices"
   }
  ]
 }

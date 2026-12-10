@@ -1,7 +1,526 @@
 {
- "updated": "2026-12-09T12:53:32.725474+00:00",
+ "updated": "2026-12-10T04:13:27.196835+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s0ecba7bc17",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T02:00:00+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s31333bd81b",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T00:38:14+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Enterprise"
+   ],
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sec8b3cc9d9",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge",
+   "published": "2026-12-09T23:19:04+00:00",
+   "topics": [
+    "Models",
+    "Safety"
+   ],
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account…",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s14fd495f21",
+   "title": "Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Hacker News",
+   "published": "2026-12-09T22:38:06+00:00",
+   "topics": [
+    "Agents",
+    "Developer tools"
+   ],
+   "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=50830140 Points: 76 # Comments: 86",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sce6623aceb",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T22:26:39+00:00",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s386249681c",
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T22:19:32+00:00",
+   "topics": [
+    "Funding"
+   ],
+   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf4d0bb4938",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T21:48:56+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6c9de9b35b",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T21:17:22+00:00",
+   "topics": [
+    "Developer tools",
+    "Products"
+   ],
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se76431827b",
+   "title": "How much water and electricity does AI use?",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "source": "Hacker News",
+   "published": "2026-12-09T21:02:22+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 209 # Comments: 236",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1eb0fd16f6",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T20:53:13+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sbbd0e49b6e",
+   "title": "AI’s Jevons paradox may be losing steam",
+   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T20:04:30+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd702308f2c",
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "source": "Ars Technica",
+   "published": "2026-12-09T19:24:38+00:00",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8851edc9f6",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source": "Hugging Face",
+   "published": "2026-12-09T19:14:53+00:00",
+   "topics": [
+    "Open source",
+    "Models"
+   ],
+   "summary": "",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s0e8074df34",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T19:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation"
+   ],
+   "summary": "Anthropic is also releasing a curated page of public artifacts.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf7dad23ebb",
+   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "source": "The Verge",
+   "published": "2026-12-09T18:20:18+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s550e879ddd",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI",
+   "published": "2026-12-09T18:00:00+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5f4904d937",
+   "title": "Enable safe agentic payments through your agent with AgentCore payments",
+   "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-09T17:59:42+00:00",
+   "topics": [
+    "Agents",
+    "Developer tools",
+    "Products"
+   ],
+   "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd51a8aa4f9",
+   "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-09T17:59:36+00:00",
+   "topics": [
+    "Agents",
+    "Developer tools",
+    "Products"
+   ],
+   "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5c362c3d49",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T17:50:19+00:00",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4b1864f487",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T17:47:47+00:00",
+   "topics": [
+    "Models",
+    "Products"
+   ],
+   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3db4b79d8f",
+   "title": "The transition to post-quantum cryptography is urgent but confusing",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+   "source": "The Verge",
+   "published": "2026-12-09T17:34:17+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sea9365aaf4",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "source": "Hugging Face",
+   "published": "2026-12-09T17:04:49+00:00",
+   "topics": [
+    "Open source",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s756019390a",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "source": "Google AI",
+   "published": "2026-12-09T17:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Products"
+   ],
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3539a2a00d",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T17:00:00+00:00",
+   "topics": [
+    "Funding",
+    "Developer tools",
+    "Products"
+   ],
+   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sfffbdb0647",
+   "title": "AI's water use is colossal – scientists are now revealing just how big",
+   "link": "https://www.nature.com/articles/d41586-026-04017-8",
+   "source": "Hacker News",
+   "published": "2026-12-09T16:43:20+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.nature.com/articles/d41586-026-04017-8 Comments URL: https://news.ycombinator.com/item?id=50824941 Points: 53 # Comments: 54",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s839ab3447b",
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T16:30:00+00:00",
+   "topics": [
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "scb517d005a",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI",
+   "published": "2026-12-09T16:00:00+00:00",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s12ad480e3b",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T15:25:26+00:00",
+   "topics": [
+    "Agents",
+    "Funding"
+   ],
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf176fe470c",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "source": "MIT Tech Review",
+   "published": "2026-12-09T14:54:05+00:00",
+   "topics": [
+    "Models",
+    "Regulation"
+   ],
+   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sdc4017edbf",
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "link": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+   "source": "Hacker News",
+   "published": "2026-12-09T14:33:33+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50823054 Points: 117 # Comments: 169",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8f15e39151",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T14:30:00+00:00",
+   "topics": [
+    "Models",
+    "Products"
+   ],
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s05cea06771",
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "source": "The Verge",
+   "published": "2026-12-09T14:30:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Infrastructure"
+   ],
+   "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s49db83e253",
+   "title": "Why are we taking AI executives seriously?",
+   "link": "https://news.ycombinator.com/item?id=50822944",
+   "source": "Hacker News",
+   "published": "2026-12-09T14:23:33+00:00",
+   "topics": [
+    "Regulation",
+    "Developer tools"
+   ],
+   "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis?",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se027dfec12",
+   "title": "Fraud prevention as a catalyst for growth",
+   "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "source": "MIT Tech Review",
+   "published": "2026-12-09T14:22:13+00:00",
+   "topics": [
+    "Products",
+    "Enterprise"
+   ],
+   "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sa238565ab5",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T14:00:00+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "s97ab3d137e",
    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -16,7 +535,7 @@
    "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s6de4709edc",
@@ -30,7 +549,7 @@
    "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s610b0155c1",
@@ -46,7 +565,7 @@
    "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s397b938822",
@@ -62,7 +581,7 @@
    "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sb82c40f626",
@@ -78,7 +597,7 @@
    "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sb698096323",
@@ -15101,139 +15620,6 @@
    ],
    "summary": "Researchers introduce Approximate Speculative Decoding, a training-free method that reuses a contiguous target-greedy suffix after a draft mismatch.",
    "why": "Reusing discarded draft suffixes could speed up LLM inference without retraining, though it changes the decoding trajectory.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s7e6dd98f87",
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "source": "TechCrunch",
-   "published": "2026-12-06T21:42:49+00:00",
-   "topics": [
-    "Products",
-    "Developer tools",
-    "Funding"
-   ],
-   "summary": "Vibe-coding startup Anything is shutting down its AI app builder, about a year after reaching a $100M valuation, and recommending customers migrate to Replit.",
-   "why": "Shows how quickly AI app-builder startups can fail, and gives teams relying on such platforms a reason to plan for vendor exit.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s57f715b733",
-   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-   "source": "TechCrunch",
-   "published": "2026-12-06T21:03:40+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "Saturday Night Live satirized Nvidia CEO Jensen Huang's Senate hearing and its bipartisan tone.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s92867ef7c2",
-   "title": "StudyBolt – Every AI study tool combined into one platform",
-   "link": "https://studybolt.ai/",
-   "source": "Hacker News",
-   "published": "2026-12-06T20:59:31+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "StudyBolt, a new platform, aims to combine all AI study tools into one place, and was posted on Hacker News.",
-   "why": "A consolidated study product is a minor consumer offering with little direct relevance to engineering or technical leadership.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s2a38e38936",
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-   "source": "TechCrunch",
-   "published": "2026-12-06T20:29:22+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "U.S. Attorney General Todd Blanche appeared on several Sunday news shows to defend Nvidia and said it did not commit any crimes.",
-   "why": "Government scrutiny of a leading AI chipmaker could affect supply, regulation and enterprise planning, though the text gives few details.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "scd4c629de4",
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "source": "Hacker News",
-   "published": "2026-12-06T20:29:13+00:00",
-   "topics": [
-    "Regulation",
-    "Research"
-   ],
-   "summary": "Reuters reports the U.S. NSA is weighing restrictions on AI-powered cryptography work.",
-   "why": "Possible limits on AI-driven cryptography research could affect security engineering teams and their research and tooling plans.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s4b3fac51bd",
-   "title": "Learnings from running an LLM honeypot network",
-   "link": "https://vectoral.com/blog/llm-honeypot-network",
-   "source": "Hacker News",
-   "published": "2026-12-06T20:02:17+00:00",
-   "topics": [
-    "Safety",
-    "Research"
-   ],
-   "summary": "A blog post shares lessons learned from running a network of LLM honeypots, decoys designed to attract and observe attacks.",
-   "why": "Practical operational findings from LLM-based honeypots may help security teams studying threats against AI systems.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sde9e873ad9",
-   "title": "Apple could build an App Store for AI agents",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-   "source": "The Verge",
-   "published": "2026-12-06T19:11:59+00:00",
-   "topics": [
-    "Agents",
-    "Products",
-    "Enterprise"
-   ],
-   "summary": "Bloomberg's Mark Gurman reports Apple may go beyond a separate App Store section for third-party Siri extensions and instead bundle AI agents into an App Store.",
-   "why": "It could create a distribution channel for AI agents on Apple platforms, affecting how developers build and sell agent integrations.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sfb3623615b",
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-   "source": "TechCrunch",
-   "published": "2026-12-06T16:32:36+00:00",
-   "topics": [
-    "Safety",
-    "Products"
-   ],
-   "summary": "Pangram CEO Max Spero says its AI detection tool should not be treated as infallible.",
-   "why": "Engineers relying on AI-text detectors should account for error rates and avoid treating their outputs as definitive proof.",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "see15c5b8f7",
-   "title": "LLM UI Smells and How to Avoid Them",
-   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "source": "Hacker News",
-   "published": "2026-12-06T13:36:11+00:00",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary": "A gist titled LLM UI Smells and How to Avoid Them was shared on Hacker News, drawing 395 points and 175 comments.",
-   "why": "",
    "related": [],
    "top": false
   }

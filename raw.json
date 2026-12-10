@@ -1,7 +1,287 @@
 {
- "updated": "2026-12-09T12:50:52.947476+00:00",
+ "updated": "2026-12-10T04:12:50.289578+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-10T02:00:00+00:00",
+   "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+  },
+  {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-10T00:38:14+00:00",
+   "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+  },
+  {
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-09T23:19:04+00:00",
+   "description": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]"
+  },
+  {
+   "title": "Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-09T22:38:06+00:00",
+   "description": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=50830140 Points: 76 # Comments: 86"
+  },
+  {
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T22:26:39+00:00",
+   "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+  },
+  {
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T22:19:32+00:00",
+   "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+  },
+  {
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T21:48:56+00:00",
+   "description": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+  },
+  {
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T21:17:22+00:00",
+   "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+  },
+  {
+   "title": "How much water and electricity does AI use?",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-09T21:02:22+00:00",
+   "description": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 209 # Comments: 236"
+  },
+  {
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T20:53:13+00:00",
+   "description": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+  },
+  {
+   "title": "AI’s Jevons paradox may be losing steam",
+   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T20:04:30+00:00",
+   "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+  },
+  {
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-12-09T19:24:38+00:00",
+   "description": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too."
+  },
+  {
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-09T19:14:53+00:00",
+   "description": ""
+  },
+  {
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T19:00:00+00:00",
+   "description": "Anthropic is also releasing a curated page of public artifacts."
+  },
+  {
+   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-09T18:20:18+00:00",
+   "description": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]"
+  },
+  {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-09T18:00:00+00:00",
+   "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+  },
+  {
+   "title": "Enable safe agentic payments through your agent with AgentCore payments",
+   "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-09T17:59:42+00:00",
+   "description": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation."
+  },
+  {
+   "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-09T17:59:36+00:00",
+   "description": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge."
+  },
+  {
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T17:50:19+00:00",
+   "description": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
+  },
+  {
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T17:47:47+00:00",
+   "description": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+  },
+  {
+   "title": "The transition to post-quantum cryptography is urgent but confusing",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-09T17:34:17+00:00",
+   "description": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some […]"
+  },
+  {
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-09T17:04:49+00:00",
+   "description": ""
+  },
+  {
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-09T17:00:00+00:00",
+   "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+  },
+  {
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T17:00:00+00:00",
+   "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+  },
+  {
+   "title": "AI's water use is colossal – scientists are now revealing just how big",
+   "link": "https://www.nature.com/articles/d41586-026-04017-8",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-09T16:43:20+00:00",
+   "description": "Article URL: https://www.nature.com/articles/d41586-026-04017-8 Comments URL: https://news.ycombinator.com/item?id=50824941 Points: 53 # Comments: 54"
+  },
+  {
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T16:30:00+00:00",
+   "description": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-09T16:00:00+00:00",
+   "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+  },
+  {
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T15:25:26+00:00",
+   "description": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+  },
+  {
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-09T14:54:05+00:00",
+   "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…"
+  },
+  {
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "link": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-09T14:33:33+00:00",
+   "description": "Article URL: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/ Comments URL: https://news.ycombinator.com/item?id=50823054 Points: 117 # Comments: 169"
+  },
+  {
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T14:30:00+00:00",
+   "description": "Google has launched its own breed of cute little AI helpers."
+  },
+  {
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-09T14:30:00+00:00",
+   "description": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]"
+  },
+  {
+   "title": "Why are we taking AI executives seriously?",
+   "link": "https://news.ycombinator.com/item?id=50822944",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-09T14:23:33+00:00",
+   "description": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually believe they want the government to regulate them? No, you knuckleheads: they want regulat Edit: I just realized this cut off my copy and paste. Oops. This is what I get for posting from bed before coffee. My deepest apologies. Hopefully the conversation is good nonetheless! I promise not to do tha"
+  },
+  {
+   "title": "Fraud prevention as a catalyst for growth",
+   "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-09T14:22:13+00:00",
+   "description": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…"
+  },
+  {
+   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-09T14:00:00+00:00",
+   "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
+  },
   {
    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
@@ -2121,286 +2401,6 @@
    "category": "Research",
    "published": "2026-12-09T05:00:00+00:00",
    "description": "arXiv:2612.12974v1 Announce Type: cross Abstract: E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and ranking with stage-specific objectives, creating objective mismatches and information loss across stages. Generative retrieval offers a more unified alternative through discrete Semantic IDs, but quantizing continuous item embeddings into finite codes can discard fine-grained semantics. Retrieving candidate sets also incurs multi-step autoregressive decoding and beam expansion, while a limited set of decoding paths must cover diverse query facets. These limitations make semantic fidelity, candidate coverage, and efficient retrieval-ranking integration difficult to achieve together. To address these challenges, we propose GRAM-RR"
-  },
-  {
-   "title": "Observation-Guided Test-Time Refinement in Singularity Space",
-   "link": "https://arxiv.org/abs/2612.12979",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.12979v1 Announce Type: cross Abstract: Representation choice plays a crucial role in learning-based systems, from training to prediction. Yet more attention is given to the model's architecture than to the representation of its predictions. Deep learning-based systems often generate predictions that are difficult for humans to interpret and correct without retraining or introducing additional learned modules. In this work, we ask two questions: Can a prediction be refined at test time using only the available observation? And does a degraded observation, known only at test time, hold enough information to reliably support the refinement? We study these questions through the inverse reconstruction problem for viscous Burgers shocks, introduced in Singularity Space (arXiv:2607.109"
-  },
-  {
-   "title": "Learning to Cooperate with Emergent Reputation and Consequence Reasoning",
-   "link": "https://arxiv.org/abs/2612.12999",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.12999v1 Announce Type: cross Abstract: Indirect reciprocity provides a theoretical foundation for cooperation, wherein individuals build reputations that shape future interactions. Recent work combines reinforcement learning with reputation systems to study cooperation dynamics, but assumes predetermined norms for assigning reputations, restricting applicability in realistic settings with private assessment, underspecified norms, and heterogeneous environments. We present Learning with Emergent Reputation and Consequence Reasoning (LERC), a framework in which agents jointly learn reputation assessment rules and behavioural strategies from interaction experience. LERC agents anticipate the influence of their actions on future reputational responses and downstream interactions, ex"
-  },
-  {
-   "title": "PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience",
-   "link": "https://arxiv.org/abs/2612.13002",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13002v1 Announce Type: cross Abstract: Post-training with real-world experience is critical for reliable deployment of robot foundation models, but heterogeneous data from demonstrations, human corrections, and autonomous rollouts are difficult to convert into stable policy updates. We present PIVOT, an iterative real-world post-training system built on Trust-Region Flow Matching Optimization (TRFO). TRFO provides a unified reinforcement-learning objective for heterogeneous deployment experience, using signed advantages to attract high-value transitions and repel low-value ones within a trust region while preserving the flow-matching training form. At each iteration, we first collect on-robot data using the current policy, estimate transition-level values via distributional TD l"
-  },
-  {
-   "title": "Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers",
-   "link": "https://arxiv.org/abs/2612.13017",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13017v1 Announce Type: cross Abstract: Under a fixed budget of higher-precision attention calls, which denoising steps should receive them? We introduce Trajectory-Aware Precision Scheduling (TAPS), a training-free method for FP4 attention in video diffusion transformers. An exact terminal-error decomposition and a state-conditioned propagation bound show that placements with the same immediate attention-error norm can leave different final latents: the relevant quantity is the projection of the schedule-induced displacement onto the anchor-to-reference direction after all later denoising updates. TAPS therefore completes denoising for each candidate, compares the final latent with a matched BF16 trajectory, and builds a two-stage schedule by freezing the first placement and sel"
-  },
-  {
-   "title": "Sense-Based Annotation of Geographical Nouns in Ancient Greek and Latin: A Diachronic Study with LLMs",
-   "link": "https://arxiv.org/abs/2612.13026",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13026v1 Announce Type: cross Abstract: This paper investigates the lexicalisation of geographical nouns in Latin and Ancient Greek using a diachronic, multi-genre corpus (8th cent. BCE - 2nd cent. CE) and Large Language Models for Word Sense Disambiguation. We focus on two main aspects: the onomasiological question of which words encode core geographical concepts, and the semasiological distribution of senses across lemmas. Across both languages, city-related concepts are the most frequently expressed, but Greek shows a stronger focus on maritime terms, whereas Latin favours concepts related to land. Semasiologically, Latin shows clearer evidence of semantic change over time (e.g., civitas 'citizenship' -> 'city', aequor 'flat surface' -> 'sea'), while Greek displays more gradua"
-  },
-  {
-   "title": "Native Sparse Time Attention for High-Dimensional Multivariate Forecasting",
-   "link": "https://arxiv.org/abs/2612.13030",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13030v1 Announce Type: cross Abstract: Scaling attention-based forecasting models to high-dimensional multivariate time series often comes at the cost of cross-channel interactions. Many existing efficient architectures avoid the quadratic cost of dense attention by restricting communication to compressed representations or removing multivariate interactions altogether. We introduce Native Sparse Time Attention, which enables fine-grained interactions while scaling linearly in the number of channels for fixed sparsity budgets. This efficiency exposes a tunable accuracy-compute frontier and enables longer contexts, which can improve forecasting performance under memory constraints."
-  },
-  {
-   "title": "Agentic AI Red Teaming Framework in the Military Domain",
-   "link": "https://arxiv.org/abs/2612.13035",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13035v1 Announce Type: cross Abstract: As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robustness together with the operational trustworthiness of AI systems. It does so by adopting a socio-technical and Systems of Systems (SoS) approach in conditions of uncertainty across four layers: goal and profiling, adversarial scenario generation, execution, and impact assessment which enables a systematic progression from threat identification to mission-level consequence"
-  },
-  {
-   "title": "Agentic Text-Guided Object Counting and Detection",
-   "link": "https://arxiv.org/abs/2612.13047",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13047v1 Announce Type: cross Abstract: Counting and detecting any object in images specified by text is important for applications ranging from cell counting in medicine to wildlife monitoring in ecology. Currently, the leading approach to this task is to use specialist open-world counting models, designed and trained explicitly for counting and detection. However, such Specialist Counters lack reasoning capabilities, work best when they are prompted with visual exemplars in addition to text, and are sensitive to their hyperparameter settings. To address these limitations, we propose Counting Agent, an approach that pairs a Multi-Modal Large Language Model (MLLM) with a Specialist Counter. The MLLM guides image enhancement and selects prompts and thresholds for the counter, veri"
-  },
-  {
-   "title": "Temporal Causal Observability: Separating Persistent Causal State from Perceptual Access",
-   "link": "https://arxiv.org/abs/2612.13053",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13053v1 Announce Type: cross Abstract: Temporal causal representation learning (CRL) can recover latent causal factors and their dynamics, yet still fail when perceptual access changes over time: a change in observation need not imply a change in the underlying causal state. We formalize this distinction as Temporal Causal Observability (TCO), separating causal-state evolution from time-varying factor-wise perceptual access, and study controlled interventions that alter access while preserving the causal trajectory. We establish an identifiability boundary: when inaccessible factors are replaced by samples from their conditional distributions, access cannot be identified from a single frame. Under conditional orthogonality, synchronized reference evidence can evaluate the expect"
-  },
-  {
-   "title": "FlowWarp: Manifold-Motivated Optical Flow Augmentation for Visual Recognition",
-   "link": "https://arxiv.org/abs/2612.13064",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13064v1 Announce Type: cross Abstract: Structure-sensitive visual recognition requires augmentation that increases diversity without corrupting anatomy, object boundaries, or label geometry. Current pipelines mainly perturb intensities, patches, or handcrafted grids, leaving data-driven non-rigid deformation insufficiently controlled in low-data 3D medical settings. We introduce \\textbf{FlowWarp}, a correspondence-guided framework that uses dense optical flow as a deformation prior rather than a source of image or label mixing. FlowWarp filters unreliable correspondences with cycle consistency, smooths and normalizes the field, samples bounded deformation strength from a Beta controller, and constructs a pseudo-3D prior with cross-slice regularization for volumes. Across 575 med"
-  },
-  {
-   "title": "Agentic Search for Deployment-Specific Configuration of Promptable Detectors",
-   "link": "https://arxiv.org/abs/2612.13066",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13066v1 Announce Type: cross Abstract: Promptable detectors accept new target classes without retraining, yet each deployment still requires its own configuration. This configuration spans heterogeneous choices such as prompt phrasing, visual exemplars, text and visual negatives, score calibration, box re-classification, low-rank detector updates, and tiled inference. Deployment guidance, however, typically prescribes a fixed recipe, implicitly assuming that deployments fail in similar ways, whereas in our experiments the failure modes vary across deployments. We therefore formulate configuration as a search problem and delegate it to an agent. Given a labeled deployment sample and a target metric, the agent diagnoses the errors of the current configuration, proposes targeted ch"
-  },
-  {
-   "title": "Ideation Before Articulation: Generative AI, Gatekeeping, and Freedom of Expression",
-   "link": "https://arxiv.org/abs/2612.13094",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13094v1 Announce Type: cross Abstract: Philosophy Now will not publish articles \"improved by AI,\" even when the idea is the author's own. The rule confuses articulation with ideation: writing an idea up with having it. I argue that generative AI can change what gatekeepers may demand without any change in values, because a requirement's legitimacy depends on what its alternatives cost. A forum with power over a consequential assessment may refuse a contribution because of its form only when that form serves the forum's purpose. Form that serves only as a proxy must be dropped once an equally effective alternative that removes most of its burden is affordable. Polish, conventional form beyond what checking and coordination need, survived as such a proxy because reading unpolished"
-  },
-  {
-   "title": "Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction",
-   "link": "https://arxiv.org/abs/2612.13115",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13115v1 Announce Type: cross Abstract: Joint Information Extraction (IE) serves as a pivotal step in automated Knowledge Graph construction. Current joint IE methods focus on constructing dependency graphs with identified entities and triggers to capture cross-instance or cross-task dependencies, thereby facilitating accurate extraction of information. However, existing graph-based prediction models employ fully connected graphs to model interactions, neglecting positional awareness and global semantics, which leads to the loss of fine-grained information and inaccurate dependency modeling. To address these limitations, we propose a novel Dual-Scale Graph Learning framework that enhances instance representations at both fine-grained and coarse-grained levels. At the fine-grained"
-  },
-  {
-   "title": "HAT-GPT-S: A Structurally-Aware Foundation Model for Hierarchical Transaction Sequences",
-   "link": "https://arxiv.org/abs/2612.13142",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13142v1 Announce Type: cross Abstract: We introduce HAT-GPT-S, a foundation model for hierarchically structured sequences, demonstrated on payment transaction data: histories with inherent structure across multiple levels, yet typically modeled as flat sequences. HAT-GPT-S composes Transformers hierarchically along the levels of data organization: a causal encoder learns temporal patterns locally within transactions grouped by categorical attributes, and a bidirectional encoder aggregates them into higher-level, entity-wide representations. Amounts are modeled numerically rather than discretized, preserving additivity across hierarchy levels, and a quantile objective at the group and aggregate levels trains the group forecasts toward one consistent scenario per quantile level, r"
-  },
-  {
-   "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
-   "link": "https://arxiv.org/abs/2612.13150",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13150v1 Announce Type: cross Abstract: Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build an index for each repository and update it as code changes, which incurs substantial overhead. Instead, agentic code retrieval commonly runs grep directly on the current working tree, so searches reflect edits without index maintenance. However, grep returns unranked results that can introduce substantial irrelevant context and increase token consumption. We propose Agentic-Grep, a grep-centric retrieval framework with trajectory-aware context management and feedback-trained reranking. It generates candidat"
-  },
-  {
-   "title": "Auditing the Value of Replay Preferences for Tool Routing in Language Agents",
-   "link": "https://arxiv.org/abs/2612.13153",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13153v1 Announce Type: cross Abstract: Replay can compare the tool calls that two routers propose, whereas a language agent observes a live outcome only for the call it executes. Following replay can reduce task success even when it ranks the routers correctly overall. We estimate the gain over uniform choice or either fixed router from one randomized call and one terminal outcome per request. For our estimator, a summary preserves full-history precision exactly when it identifies the unordered pair wherever replay and the baseline assign different probabilities to the calls. The agent can then sample uniformly from the pair and the auditor can recover the preference later. We derive the optimal sampling probabilities for other summaries. With a deterministic summary and known f"
-  },
-  {
-   "title": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
-   "link": "https://arxiv.org/abs/2612.13170",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13170v1 Announce Type: cross Abstract: World models learn real-world causal dynamics from action-conditioned videos. Applications in robotic data generation, motion planning, and policy evaluation require faithful action-conditioned visual predictions. However, existing methods largely prioritize visual quality over modeling the causal consequences of input actions. As a result, these models may generate visually plausible futures that do not faithfully follow the given actions. To address this limitation, we propose ActRefiner, an efficient plug-and-play module that enables predicted futures to follow the given actions more faithfully. ActRefiner spatially reweights the model's existing action-conditioning signals, concentrating them in action-relevant regions. Implemented as a"
-  },
-  {
-   "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
-   "link": "https://arxiv.org/abs/2612.13175",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13175v1 Announce Type: cross Abstract: Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation. Trained with local learning rules, SNNs are well suited for online and on-chip learning, as they avoid the global error backpropagation and extensive memory access required by conventional artificial neural networks (ANNs) training. A recently proposed feedback-control optimizer (FCO) showed that SNNs trained with local feedback signals can reach competitive performance on classification tasks. However, its demonstrations were restricted to single-layer networks, and extending the local feedback signal to deeper SNNs with complex neuronal dynamics remains an open problem. In this work,"
-  },
-  {
-   "title": "Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection",
-   "link": "https://arxiv.org/abs/2612.13188",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13188v1 Announce Type: cross Abstract: Scholarly peer-reviewing is a critical but time-consuming task. Existing work has studied how language models can assist in the review process, with scientific errors and weaknesses detection emerging as a key application. Motivated by the existing work on scientific claim verification, we introduce the task of table-text weakness detection in scientific manuscripts. Through an inductive qualitative analysis of peer-review data, we identify five main categories of table-text weaknesses. We then introduce a guided perturbation pipeline for introducing such weaknesses into scientific manuscripts, and evaluate models on their ability to detect them. Extensive human validation demonstrates that our pipeline reliably generates realistic weakness"
-  },
-  {
-   "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
-   "link": "https://arxiv.org/abs/2612.13192",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13192v1 Announce Type: cross Abstract: Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task re"
-  },
-  {
-   "title": "Learning to Act from Unified Visual Experience",
-   "link": "https://arxiv.org/abs/2612.13253",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13253v1 Announce Type: cross Abstract: While natural language provides a compact interface for task specification, it depends on aligned text annotations and leaves scene-specific geometry and interaction dynamics implicit. Visual inputs, by contrast, naturally capture these cues across execution histories, demonstrations, and future frames; yet existing methods often restrict visual context to a fixed semantic role (e.g., demonstration, execution history, or goal images) or require action-labeled trajectories, fragmenting how heterogeneous experience is accumulated for visuomotor control. Rather than engineering separate modules per visual role or source, we reframe task and state conditioning around a unified, purely image-based interface and hypothesize that supervising targe"
-  },
-  {
-   "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
-   "link": "https://arxiv.org/abs/2612.13258",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13258v1 Announce Type: cross Abstract: World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceabili"
-  },
-  {
-   "title": "A machine-checked research foundation for cumulative fracture mechanics",
-   "link": "https://arxiv.org/abs/2612.13267",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13267v1 Announce Type: cross Abstract: For over a century, fracture mechanics has guided quantitative predictions of material and structural failure. Yet its analytical theory remains scattered across decades of literature, making it difficult to compose for complex, coupled problems where hidden domain and material assumptions, differing conventions, and numerical handoffs can fail silently. Here we introduce fracture_lean, a machine-checked research foundation separating a pre-constitutive mathematical core, an open theory and method pool, and independent problem modules. Lean verifies that source conversions reconstruct invariant physical observables while keeping modeling choices explicit, and a bidirectional human-AI workflow links proof search with independent numerical ch"
-  },
-  {
-   "title": "MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets",
-   "link": "https://arxiv.org/abs/2612.13268",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13268v1 Announce Type: cross Abstract: Facial Emotion Recognition (FER) is fundamental in computer vision, with applications in human-computer interaction, healthcare, and assistive technologies. Despite significant progress, FER remains challenging due to pose, illumination, occlusions, and subtle expression dynamics. In this paper, we propose MSAF-NeXt, a unified framework that integrates spatial alignment, hierarchical feature fusion, and lightweight attention within a ConvNeXt backbone to improve robustness in facial emotion recognition. Specifically, it combines a Spatial Transformer Network (STN) for facial alignment, an Efficient Channel Attention (ECA) module for feature refinement, and a Multi-Scale Attention Fusion (MSAF) strategy to fuse complementary semantic represe"
-  },
-  {
-   "title": "Quantum number based machine learning of observables",
-   "link": "https://arxiv.org/abs/2612.13271",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13271v1 Announce Type: cross Abstract: Quantum numbers specify the various solutions to Schr\\\"odinger's equation. Yet their use in common machine learning (ML) electronic ground-state models has remained elusive despite molecular and materials properties exhibiting kinks or discontinuities whenever diabatic quantum states cross spontaneously. We introduce symmetry-based quantum numbers (SQN) in order to identify diabatic states which render the prediction of quantum properties learnable by virtue of guaranteed smoothness. Molecular energies and forces along relevant distortion vectors can be tracked more effectively with SQNs than with more conventional complex, costly, and sometimes ill-defined wavefunction overlap tracking. Inclusion of SQN in expert mixture ML models reduces "
-  },
-  {
-   "title": "Why Edits Erase Untouched Facts: Capacity Separation in Delta-Rule Memory",
-   "link": "https://arxiv.org/abs/2612.13272",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13272v1 Announce Type: cross Abstract: Modern linear sequence models store and overwrite key-value associations in a fixed-size matrix memory via delta-rule writes. Tying erasure to writing through one coupled gate creates a retention barrier: repeatedly editing one set of facts erases untouched facts, even when every edit is reverted so the final dictionary matches the initial one. Although a matrix memory has area equal to its key times value dimension, we prove that coupled delta updates with arbitrary unit keys cap reliably retrievable writes at linear in the key dimension alone. This deterministic barrier holds across insertion and revision passes, even with per-channel forgetting or separate erasure. As an idealized reference, Exact-Diff cancels revision history at stable "
-  },
-  {
-   "title": "Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable",
-   "link": "https://arxiv.org/abs/2612.13280",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13280v1 Announce Type: cross Abstract: US states publish early learning standards for preschool children largely as PDFs, each formatted differently, so they are unavailable as structured data. We describe a deployed LLM pipeline that converts these documents into one schema. The hardest part is the hierarchy: a standard only makes sense under its domain, strand, and sub-strand, and the clues to that structure (label words, code formats, number of levels) vary by state. One inexpensive model call infers each document's depth map (its nesting levels and how each looks on the page), then every element is classified by its position in that map, without state-specific code. On annotated excerpts from six states, recall is 1.000 at every level in the recorded run (at least 0.978 in r"
-  },
-  {
-   "title": "Rotate to Merge: Uncovering and Resolving Subspace Conflicts in Model Merging",
-   "link": "https://arxiv.org/abs/2612.13282",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13282v1 Announce Type: cross Abstract: Model merging integrates task-specific models by combining their parameter updates, but cross-task interference can degrade the merged model. Alignment between complete task vectors provides only an aggregate measure of compatibility: positive and negative interactions between individual singular components can offset one another, concealing local conflicts even when overall alignment is favorable. In this work, we propose Rotate to Merge (R2M) which mitigates these conflicts by coordinating interactions between singular components before merging. Specifically, R2M jointly learns orthogonal rotations of the left and right singular vectors under a singular value weighted alignment objective. This objective explicitly encourages pairwise dire"
-  },
-  {
-   "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
-   "link": "https://arxiv.org/abs/2612.13330",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13330v1 Announce Type: cross Abstract: Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not always run, and code that runs can still draw the wrong chart. We present a multiagent NL2Vis framework that treats execution as a delivery contract: we return code only after it runs and produces a chart. The framework routes each request, infers its intent, grounds it in the data, plans and styles the chart, and generates code with an orchestrator and workers. Each worker's code passes a four-gate harness with typed repair, wrapped in a reliability loop that ends in a minimal verified scaffold. To evaluate the framework, we compare it with a stock minimal coding agent on the same model, inputs, sandbox, image"
-  },
-  {
-   "title": "Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation",
-   "link": "https://arxiv.org/abs/2612.13337",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13337v1 Announce Type: cross Abstract: In medical imaging, foundation models (FMs) have emerged as powerful backbones for a wide range of downstream tasks.However, existing FMs are constrained by fixed input resolutions, fragmented task-specific knowledge, and the need for large-scale training corpora and substantial computational resources. To address these limitations, we propose multiteacher consolidation through self-supervised agglomerative distillation for computed tomography (MOSAIC), a resolution-flexible multi-teacher self-supervised distillation framework for CT representation learning that consolidates complementary knowledge from diverse medical imaging FMs. Specifically, MOSAIC integrates feature-level distillation from multiple expert teachers with an image-based j"
-  },
-  {
-   "title": "FPGAI: Executable Tensor Contracts for Architecture-Aware FPGA Compilation, Separating Source Conformance from Hardware Realization",
-   "link": "https://arxiv.org/abs/2612.13340",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13340v1 Announce Type: cross Abstract: Mapping neural networks to field-programmable gate arrays (FPGAs) changes not only where computations execute, but also when intermediate values become available and how long they must be stored. This matters most when a tensor is shared by operators with different hardware mappings. We present FPGAI, an architecture-aware compiler that attaches executable contracts for tensor production, consumer access, and source memory lifetime to each operator's spatial and temporal mapping. Architectural choices are refined into generated C++ with observable memory operations, while the functional operator graph is preserved. We evaluate the contracts with an independent finite event interpreter, exact storage allocation references, and faults injecte"
-  },
-  {
-   "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-   "link": "https://arxiv.org/abs/2612.13358",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13358v1 Announce Type: cross Abstract: Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional attention poses two challenges: target video frames depend on future video frames, preventing streaming, and attention cost grows quadratically with video length, slowing down editing. To address these challenges, we propose F$^2$Edit, a framework toward real-time streaming video editing. Unlike prior methods that typically add source features to target features at corresponding spatial positions, F$^2$Edit at its core leverages a sparse attention mechanism, where each targ"
-  },
-  {
-   "title": "Ambient Scribing as a Contrast Agent for Clinical Documentation",
-   "link": "https://arxiv.org/abs/2612.13360",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13360v1 Announce Type: cross Abstract: AI ambient scribes transcribe the conversation between physician and patient and generate a clinical note from it. Most studies of these systems come from the United States and Europe and focus on the generated note. We investigate how an ambient scribe becomes part of the clinical documentation process in a setting with high patient volumes, multilingual and code-mixed consultations, and partly handwritten records, conditions found in many hospitals in the Global South. We developed an ambient scribe supporting eleven Indian languages and deployed it for eighteen weeks in outpatient departments of two tertiary hospitals in India, where 134 physicians recorded 8,818 consultations. We analysed usage logs and interviewed fifteen physicians, e"
-  },
-  {
-   "title": "MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation",
-   "link": "https://arxiv.org/abs/2612.13366",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13366v1 Announce Type: cross Abstract: We present MultiCover, a framework for generating music covers across both cultural domains and instruments. Our framework provides a foundation for music arrangement systems that can bridge diverse musical traditions and instrumentation styles. Building on the recent Pop2Piano model for piano cover generation, we extend its capabilities in three key directions: (1) developing Greek2Piano through fine-tuning on our new Greek music dataset to adapt to Greek repertoire; (2) creating Pop2Guitar by adapting the model using a guitar covers dataset; and (3) introducing an evaluation methodology that leverages pre-trained cover identification and acoustic music understanding models for objective quality assessment. Our experiments demonstrate that"
-  },
-  {
-   "title": "MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation",
-   "link": "https://arxiv.org/abs/2612.13372",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-09T05:00:00+00:00",
-   "description": "arXiv:2612.13372v1 Announce Type: cross Abstract: Cinematic 3D performances require tightly coupling human motion with camera movement, part-level close-ups, and mid-action shot cuts. However, existing text-driven methods mostly generate human motion or camera trajectories separately and are restricted to single-shot, full-body framing. To bridge this gap, we construct MotionMontage, a large-scale dataset of 269K human-camera sequences spanning 540 hours, featuring continuous camera movements, part-level close-ups, and multi-shot transitions. Combining procedural synthesis with 3D movie reconstructions, it pairs each sequence with geometry-grounded descriptions of both the action and cinematographic intent. Building on this dataset, we propose MontageDiT, a flow-matching diffusion transfor"
   }
  ]
 }

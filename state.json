@@ -1,662 +1,5 @@
 {
  "stories": {
-  "s0d0d957bf3": {
-   "id": "s0d0d957bf3",
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T11:00:00+00:00",
-   "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-   "related": [],
-   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting…",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Funding",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf5057674b7": {
-   "id": "sf5057674b7",
-   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-08T11:35:34+00:00",
-   "description": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
-   "related": [],
-   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
-   "why": "",
-   "topics": [
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s1df6603832": {
-   "id": "s1df6603832",
-   "title": "Local LLM Development is here?",
-   "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-08T11:43:29+00:00",
-   "description": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 58 # Comments: 68",
-   "related": [],
-   "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 58 # Comments: 68",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s1d57f0c6bd": {
-   "id": "s1d57f0c6bd",
-   "title": "The Verge’s 2026 in review",
-   "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-08T13:35:49+00:00",
-   "description": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
-   "related": [],
-   "summary": "2026 was a year worth remembering, for better or worse.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s6ef683c0e4": {
-   "id": "s6ef683c0e4",
-   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T14:00:00+00:00",
-   "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-   "related": [],
-   "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party…",
-   "why": "",
-   "topics": [
-    "Models",
-    "Funding",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sdae8af6d85": {
-   "id": "sdae8af6d85",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "source": "Google DeepMind",
-   "category": "AI Labs",
-   "published": "2026-12-08T14:20:38+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc2bbf368ec": {
-   "id": "sc2bbf368ec",
-   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T15:01:22+00:00",
-   "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-   "related": [],
-   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-   "why": "",
-   "topics": [
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc315317a87": {
-   "id": "sc315317a87",
-   "title": "Roblox brings its AI game creation tool Build to the US",
-   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T15:41:08+00:00",
-   "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-   "related": [],
-   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sa1a3b4d4bd": {
-   "id": "sa1a3b4d4bd",
-   "title": "Nvidia keeps finding out about chip diversion from journalists",
-   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T15:47:40+00:00",
-   "description": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-   "related": [],
-   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-   "why": "",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s68ab7cd517": {
-   "id": "s68ab7cd517",
-   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T16:00:00+00:00",
-   "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-   "related": [],
-   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-   "why": "",
-   "topics": [
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sce505b0728": {
-   "id": "sce505b0728",
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T16:00:00+00:00",
-   "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-   "related": [],
-   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s168f06d525": {
-   "id": "s168f06d525",
-   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-08T16:00:00+00:00",
-   "description": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
-   "related": [],
-   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc04126a697": {
-   "id": "sc04126a697",
-   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-   "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-08T16:12:03+00:00",
-   "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
-   "related": [],
-   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s5356b7cf09": {
-   "id": "s5356b7cf09",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "source": "Google AI",
-   "category": "AI Labs",
-   "published": "2026-12-08T17:00:00+00:00",
-   "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "related": [],
-   "summary": "Create and edit images in Google Search with Nano Banana 3.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s04cd69e363": {
-   "id": "s04cd69e363",
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "source": "Google AI",
-   "category": "AI Labs",
-   "published": "2026-12-08T17:00:00+00:00",
-   "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "related": [],
-   "summary": "Review your 2026 results with Ask Advisor in Google Analytics.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s681e416e3d": {
-   "id": "s681e416e3d",
-   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T17:00:00+00:00",
-   "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-   "related": [],
-   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s6ba31eae9e": {
-   "id": "s6ba31eae9e",
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-08T17:00:00+00:00",
-   "description": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
-   "related": [],
-   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Developer tools",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s696c49d846": {
-   "id": "s696c49d846",
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-08T17:00:00+00:00",
-   "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
-   "related": [],
-   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sbb3d53942d": {
-   "id": "sbb3d53942d",
-   "title": "State of AI, 2026",
-   "link": "https://openrouter.ai/state-of-ai/2026",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-08T17:00:16+00:00",
-   "description": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 285 # Comments: 108",
-   "related": [],
-   "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 285 # Comments: 108",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s749c5dc272": {
-   "id": "s749c5dc272",
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T17:00:38+00:00",
-   "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-   "related": [],
-   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s32a73805d6": {
-   "id": "s32a73805d6",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "link": "https://openai.com/index/vulnerability-response-with-ai",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-08T18:00:00+00:00",
-   "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "related": [],
-   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "why": "",
-   "topics": [
-    "Safety",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s58019c7e2b": {
-   "id": "s58019c7e2b",
-   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T18:00:00+00:00",
-   "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-   "related": [],
-   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "se76e2cccc9": {
-   "id": "se76e2cccc9",
-   "title": "Canva’s new AI agent can design across its entire platform",
-   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-08T18:00:00+00:00",
-   "description": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
-   "related": [],
-   "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sa12d468119": {
-   "id": "sa12d468119",
-   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T18:04:02+00:00",
-   "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-   "related": [],
-   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-   "why": "",
-   "topics": [
-    "Developer tools",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s4904b6c2b0": {
-   "id": "s4904b6c2b0",
-   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-08T18:21:20+00:00",
-   "description": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
-   "related": [],
-   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift…",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s9bf174e044": {
-   "id": "s9bf174e044",
-   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-   "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-08T19:17:05+00:00",
-   "description": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
-   "related": [],
-   "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Regulation",
-    "Open source"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sa2c35f269a": {
-   "id": "sa2c35f269a",
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-08T19:40:46+00:00",
-   "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
-   "related": [],
-   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times.",
-   "why": "",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s75868dfac9": {
-   "id": "s75868dfac9",
-   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "source": "Ars Technica",
-   "category": "Industry",
-   "published": "2026-12-08T19:44:47+00:00",
-   "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-   "related": [],
-   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-   "why": "",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sa05fdcb076": {
-   "id": "sa05fdcb076",
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T19:45:07+00:00",
-   "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-   "related": [],
-   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s554819691c": {
-   "id": "s554819691c",
-   "title": "How CentralSquare builds and tests software with AI-driven development",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-08T19:52:51+00:00",
-   "description": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
-   "related": [],
-   "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc4d12c020c": {
-   "id": "sc4d12c020c",
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-08T19:57:30+00:00",
-   "description": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 169 # Comments: 54",
-   "related": [],
-   "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 169 # Comments: 54",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s7f54199f24": {
-   "id": "s7f54199f24",
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "link": "https://huggingface.co/blog/allenai/specter3",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-08T20:06:21+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Open source"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s8c07e2c3ac": {
-   "id": "s8c07e2c3ac",
-   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-   "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T20:08:46+00:00",
-   "description": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-   "related": [],
-   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-   "why": "",
-   "topics": [
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s55e667c252": {
-   "id": "s55e667c252",
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T20:32:13+00:00",
-   "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-   "related": [],
-   "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Funding",
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "se94cbfe696": {
-   "id": "se94cbfe696",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-08T21:31:00+00:00",
-   "description": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
-   "related": [],
-   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s085e8ace2e": {
-   "id": "s085e8ace2e",
-   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-   "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-08T21:31:51+00:00",
-   "description": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
-   "related": [],
-   "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio.",
-   "why": "",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "se4507a5db6": {
-   "id": "se4507a5db6",
-   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-   "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-08T21:36:23+00:00",
-   "description": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
-   "related": [
-    {
-     "source": "arXiv cs.AI",
-     "link": "https://arxiv.org/abs/2612.17132",
-     "title": "Real-Time VLAs with World Model Foresight"
-    }
-   ],
-   "summary": "World models demand real-time inference, making latency a product constraint.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sa60ac911e7": {
-   "id": "sa60ac911e7",
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T23:06:51+00:00",
-   "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-   "related": [],
-   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s3f850ce7c1": {
-   "id": "s3f850ce7c1",
-   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-08T23:54:44+00:00",
-   "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-   "related": [],
-   "summary": "A whole list of reasons killed the merger.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s610b0155c1": {
    "id": "s610b0155c1",
    "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
@@ -17241,48 +16584,323 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "sb2d8c67c9c": {
+   "id": "sb2d8c67c9c",
+   "title": "Real-Time VLAs with World Model Foresight",
+   "link": "https://arxiv.org/abs/2612.17132",
+   "source": "arXiv cs.AI",
+   "category": "Research",
+   "published": "2026-12-11T05:00:00+00:00",
+   "description": "arXiv:2612.17132v1 Announce Type: cross Abstract: The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast.",
+   "related": [],
+   "summary": "arXiv:2612.17132v1 Announce Type: cross Abstract: The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s66d8794ac0": {
+   "id": "s66d8794ac0",
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "link": "https://openface.co/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-11T08:57:01+00:00",
+   "description": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 928 # Comments: 180",
+   "related": [],
+   "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 928 # Comments: 180",
+   "why": "",
+   "topics": [
+    "Models",
+    "Open source"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s27d1cb96a5": {
+   "id": "s27d1cb96a5",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "link": "https://www.anthropic.com/news/risk-report-updates",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-11T09:13:04+00:00",
+   "description": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 121 # Comments: 107",
+   "related": [],
+   "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 121 # Comments: 107",
+   "why": "",
+   "topics": [
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s2e75e39e5d": {
+   "id": "s2e75e39e5d",
+   "title": "Meta’s Muse Charm is a little too cute",
+   "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-11T13:00:00+00:00",
+   "description": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+   "related": [],
+   "summary": "The Muse Charm lives up to its name: It is charming.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s5420415420": {
+   "id": "s5420415420",
+   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-11T13:00:00+00:00",
+   "description": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+   "related": [],
+   "summary": "Sen.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sdd771960aa": {
+   "id": "sdd771960aa",
+   "title": "Easing power grid congestion",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "Google DeepMind",
+   "category": "AI Labs",
+   "published": "2026-12-11T14:59:34+00:00",
+   "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "related": [],
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s34b91454b0": {
+   "id": "s34b91454b0",
+   "title": "The minimalist phones are starting to figure it out",
+   "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-11T15:00:00+00:00",
+   "description": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+   "related": [],
+   "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s06709e64f5": {
+   "id": "s06709e64f5",
+   "title": "Jensen Huang had another bad day in Congress",
+   "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-11T15:59:27+00:00",
+   "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "related": [],
+   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep.",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sfd1350157a": {
+   "id": "sfd1350157a",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-11T16:05:06+00:00",
+   "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "related": [],
+   "summary": "U.S.",
+   "why": "",
+   "topics": [
+    "Research"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s5263ad0c38": {
+   "id": "s5263ad0c38",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-11T16:10:27+00:00",
+   "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "related": [],
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "why": "",
+   "topics": [
+    "Funding",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s4763bfe7d1": {
+   "id": "s4763bfe7d1",
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-11T16:12:47+00:00",
+   "description": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+   "related": [],
+   "summary": "Claude Managed Agents for Amazon Bedrock is now in preview.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s33cb3a08de": {
+   "id": "s33cb3a08de",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "link": "https://arxiv.org/abs/2509.24372",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-11T17:12:56+00:00",
+   "description": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 185 # Comments: 39",
+   "related": [],
+   "summary": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 185 # Comments: 39",
+   "why": "",
+   "topics": [
+    "Research"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd3b3949e6f": {
+   "id": "sd3b3949e6f",
+   "title": "Why dim software factories are the way forward",
+   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-11T18:23:07+00:00",
+   "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+   "related": [],
+   "summary": "In the 1980s, most automobiles were not built as well as they are today.",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sa0beaac744": {
+   "id": "sa0beaac744",
+   "title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-11T19:00:00+00:00",
+   "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "related": [],
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sb981da76d3": {
+   "id": "sb981da76d3",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-11T19:00:00+00:00",
+   "description": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+   "related": [],
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s3e6302f57c": {
+   "id": "s3e6302f57c",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-11T20:57:05+00:00",
+   "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "related": [],
+   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances.",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s1406ef9869": {
+   "id": "s1406ef9869",
+   "title": "VMware now requires “entitlement-verified logins” to access support articles",
+   "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-12-11T21:21:37+00:00",
+   "description": "This will boost \"platform security,\" Broadcom tells Ars.",
+   "related": [],
+   "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s1c8aad50ff": {
+   "id": "s1c8aad50ff",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-11T23:13:05+00:00",
+   "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+   "related": [],
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sf94172acd1": {
+   "id": "sf94172acd1",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-12T00:11:21+00:00",
+   "description": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "related": [],
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": "s0d0d957bf3",
-  "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": "sf5057674b7",
-  "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here": "s1df6603832",
-  "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables": "s1d57f0c6bd",
-  "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million": "s6ef683c0e4",
-  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "sdae8af6d85",
-  "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": "sc2bbf368ec",
-  "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": "sc315317a87",
-  "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists": "sa1a3b4d4bd",
-  "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity": "s68ab7cd517",
-  "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": "sce505b0728",
-  "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones": "s168f06d525",
-  "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "sc04126a697",
-  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search": "s5356b7cf09",
-  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics": "s04cd69e363",
-  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers": "s681e416e3d",
-  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": "s6ba31eae9e",
-  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": "s696c49d846",
-  "https://openrouter.ai/state-of-ai/2026": "sbb3d53942d",
-  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed": "s749c5dc272",
-  "https://openai.com/index/vulnerability-response-with-ai": "s32a73805d6",
-  "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth": "s58019c7e2b",
-  "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": "se76e2cccc9",
-  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic": "sa12d468119",
-  "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": "s4904b6c2b0",
-  "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": "s9bf174e044",
-  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": "sa2c35f269a",
-  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand": "s75868dfac9",
-  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": "sa05fdcb076",
-  "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development": "s554819691c",
-  "https://web.eecs.umich.edu/~paulgrub/essay.html": "sc4d12c020c",
-  "https://huggingface.co/blog/allenai/specter3": "s7f54199f24",
-  "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500": "s8c07e2c3ac",
-  "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers": "s55e667c252",
-  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": "se94cbfe696",
-  "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": "s085e8ace2e",
-  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "se4507a5db6",
-  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": "sa60ac911e7",
-  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": "s3f850ce7c1",
   "https://arxiv.org/abs/2612.11759": "s610b0155c1",
   "https://arxiv.org/abs/2612.11765": "s397b938822",
   "https://arxiv.org/abs/2612.11766": "sb82c40f626",
@@ -18156,7 +17774,6 @@
   "https://arxiv.org/abs/2612.17122": "s0df57a2e13",
   "https://arxiv.org/abs/2612.17126": "s2a77aa4708",
   "https://arxiv.org/abs/2612.17128": "sf40c2f28c0",
-  "https://arxiv.org/abs/2612.17132": "se4507a5db6",
   "https://arxiv.org/abs/2612.17171": "se075835c92",
   "https://arxiv.org/abs/2612.17175": "s4122a582bc",
   "https://arxiv.org/abs/2612.17179": "s5c28193c3b",
@@ -18213,6 +17830,25 @@
   "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": "sf41254cd83",
   "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai": "sabb26cd631",
   "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal": "sf5ce7f711b",
-  "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": "sc5732a93a8"
+  "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": "sc5732a93a8",
+  "https://arxiv.org/abs/2612.17132": "sb2d8c67c9c",
+  "https://openface.co": "s66d8794ac0",
+  "https://www.anthropic.com/news/risk-report-updates": "s27d1cb96a5",
+  "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": "s2e75e39e5d",
+  "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": "s5420415420",
+  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": "sdd771960aa",
+  "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": "s34b91454b0",
+  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": "s06709e64f5",
+  "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai": "sfd1350157a",
+  "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": "s5263ad0c38",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": "s4763bfe7d1",
+  "https://arxiv.org/abs/2509.24372": "s33cb3a08de",
+  "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward": "sd3b3949e6f",
+  "https://openai.com/index/introducing-gpt-6-3-astra": "sa0beaac744",
+  "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": "sb981da76d3",
+  "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints": "s3e6302f57c",
+  "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles": "s1406ef9869",
+  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": "s1c8aad50ff",
+  "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot": "sf94172acd1"
  }
 }

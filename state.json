@@ -1,21 +1,5 @@
 {
  "stories": {
-  "s20e7485230": {
-   "id": "s20e7485230",
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
-   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-13T16:00:00+00:00",
-   "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-   "related": [],
-   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-   "why": "",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
   "s9509cdd83f": {
    "id": "s9509cdd83f",
    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
@@ -16135,10 +16119,318 @@
     "Research"
    ],
    "summary_by": "heuristic"
+  },
+  "sec96568345": {
+   "id": "sec96568345",
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-16T11:02:32+00:00",
+   "description": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 546 # Comments: 329",
+   "related": [],
+   "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 546 # Comments: 329",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s91d0dd82b0": {
+   "id": "s91d0dd82b0",
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-16T12:00:00+00:00",
+   "description": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
+   "related": [],
+   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee.",
+   "why": "",
+   "topics": [
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s19e31c1d63": {
+   "id": "s19e31c1d63",
+   "title": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-16T12:20:44+00:00",
+   "description": "",
+   "related": [],
+   "summary": "",
+   "why": "",
+   "topics": [
+    "Funding",
+    "Open source"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s3e457bc640": {
+   "id": "s3e457bc640",
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-16T13:00:00+00:00",
+   "description": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+   "related": [],
+   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Infrastructure",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s50a4dae2f9": {
+   "id": "s50a4dae2f9",
+   "title": "Making data security an advantage in the AI era",
+   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-16T13:00:00+00:00",
+   "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+   "related": [],
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc08d0e268c": {
+   "id": "sc08d0e268c",
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-16T13:13:06+00:00",
+   "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+   "related": [],
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a…",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s8a02740011": {
+   "id": "s8a02740011",
+   "title": "Modernizing enterprise infrastructure for AI",
+   "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-16T13:30:00+00:00",
+   "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+   "related": [],
+   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT.",
+   "why": "",
+   "topics": [
+    "Infrastructure",
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc871c7e258": {
+   "id": "sc871c7e258",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T14:00:00+00:00",
+   "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "related": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+     "title": "Photoshop and Lightroom will let you disable generative AI"
+    }
+   ],
+   "summary": "Adobe's new setting will turn off features like Generative Fill.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s754c963748": {
+   "id": "s754c963748",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-16T14:00:00+00:00",
+   "description": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+   "related": [],
+   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there.",
+   "why": "",
+   "topics": [
+    "Infrastructure",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s3cec60e80b": {
+   "id": "s3cec60e80b",
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T15:34:04+00:00",
+   "description": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "related": [],
+   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "why": "",
+   "topics": [
+    "Safety",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s07a97e6e0c": {
+   "id": "s07a97e6e0c",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T15:54:58+00:00",
+   "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "related": [],
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "why": "",
+   "topics": [
+    "Funding"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s15a807b926": {
+   "id": "s15a807b926",
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-16T15:54:59+00:00",
+   "description": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 252 # Comments: 67",
+   "related": [],
+   "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 252 # Comments: 67",
+   "why": "",
+   "topics": [
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s23695ecd0b": {
+   "id": "s23695ecd0b",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "Google DeepMind",
+   "category": "AI Labs",
+   "published": "2026-12-16T16:00:35+00:00",
+   "description": "",
+   "related": [],
+   "summary": "",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sbc9e82c2ed": {
+   "id": "sbc9e82c2ed",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "link": "https://www.allstate.com/serviceupdate",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-16T16:22:03+00:00",
+   "description": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 143 # Comments: 76",
+   "related": [],
+   "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 143 # Comments: 76",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s85e46afb51": {
+   "id": "s85e46afb51",
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-16T16:24:50+00:00",
+   "description": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 70 # Comments: 71",
+   "related": [],
+   "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 70 # Comments: 71",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sb58f395e0b": {
+   "id": "sb58f395e0b",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-16T16:33:19+00:00",
+   "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+   "related": [],
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and -…",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sdab79a89e4": {
+   "id": "sdab79a89e4",
+   "title": "Trust in Depth at work: Let agents do more, on your terms",
+   "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-16T16:43:51+00:00",
+   "description": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
+   "related": [],
+   "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Regulation",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s7df2261b84": {
+   "id": "s7df2261b84",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T17:39:53+00:00",
+   "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "related": [],
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet": "s20e7485230",
   "https://www.air.security/blog-posts/ai-hulud": "s9509cdd83f",
   "https://www.sid.ai/research/llm-output-vs-human-text": "sd80592ee5e",
   "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety": "s009ee34a54",
@@ -17041,6 +17333,25 @@
   "https://arxiv.org/abs/2612.25144": "see14e0a8ca",
   "https://arxiv.org/abs/2612.25148": "s982a80a3a6",
   "https://arxiv.org/abs/2507.11737": "s261e66471b",
-  "https://arxiv.org/abs/2510.06878": "s18d1ee007c"
+  "https://arxiv.org/abs/2510.06878": "s18d1ee007c",
+  "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": "sec96568345",
+  "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism": "s91d0dd82b0",
+  "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": "s19e31c1d63",
+  "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on": "s3e457bc640",
+  "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era": "s50a4dae2f9",
+  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": "sc08d0e268c",
+  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai": "s8a02740011",
+  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": "sc871c7e258",
+  "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": "s754c963748",
+  "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement": "s3cec60e80b",
+  "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": "sc871c7e258",
+  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise": "s07a97e6e0c",
+  "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16": "s15a807b926",
+  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": "s23695ecd0b",
+  "https://www.allstate.com/serviceupdate": "sbc9e82c2ed",
+  "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html": "s85e46afb51",
+  "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": "sb58f395e0b",
+  "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms": "sdab79a89e4",
+  "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement": "s7df2261b84"
  }
 }

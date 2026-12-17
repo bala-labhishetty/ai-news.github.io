@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T05:57:49.804670+00:00",
+ "updated": "2026-12-17T13:13:52.419587+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "These 10 charts show what changed in AI in 2026",
+   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-17T09:40:09+00:00",
+   "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…"
+  },
   {
    "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
    "link": "https://arxiv.org/abs/2612.25152",
@@ -2393,14 +2401,6 @@
    "category": "Research",
    "published": "2026-12-17T05:00:00+00:00",
    "description": "arXiv:2605.02123v2 Announce Type: replace-cross Abstract: While token-based, language-driven applications become increasingly prevalent, conventional communication systems ignore contextual token dependencies and allocate resources uniformly, leading to inefficient wireless resource use under channel impairments. In this paper, we propose a context-aware token communication framework that leverages a masked language model (MLM) as a shared contextual model between the transmitter (Tx) and receiver (Rx). At the Rx, we develop a context-aware token detection method that integrates channel likelihoods with MLM-based contextual priors under a Bayesian formulation, enabling robust token inference over noisy channels. At the Tx, we propose a context-aware token masking strategy that selectively "
-  },
-  {
-   "title": "How Do Novice Describers Edit AI Drafts in Audio Description Authoring? Editing Patterns, Effort, and Challenges",
-   "link": "https://arxiv.org/abs/2605.05348",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2605.05348v3 Announce Type: replace-cross Abstract: Audio description (AD) narrates visual elements in video for blind and low-vision audiences. Recent work has shown that giving novice describers an AI-generated draft to start from helps produce higher-quality AD and lowers the barrier to entry. What remains an open question is how draft quality shapes the editing process. We investigate this through GenAD, an AD generation pipeline that incorporates accessibility guidelines and contextual video information, and RefineAD, an editing interface for human revisions. Human-AI contributions are measured across text, timing, and delivery. In a within-subjects study, we compared authoring from scratch against editing AI drafts of varying quality. GenAD drafts cut completion time by more th"
   }
  ]
 }

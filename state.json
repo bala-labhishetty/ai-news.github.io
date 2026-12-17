@@ -1,21 +1,5 @@
 {
  "stories": {
-  "s80eb9607f7": {
-   "id": "s80eb9607f7",
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-14T10:00:00+00:00",
-   "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
-   "related": [],
-   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster…",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s764fda784a": {
    "id": "s764fda784a",
    "title": "Stack Overflow’s boss insists it isn’t dying",
@@ -16470,10 +16454,25 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "s7cd4eaa9f5": {
+   "id": "s7cd4eaa9f5",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-17T09:40:09+00:00",
+   "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+   "related": [],
+   "summary": "It’s been a crazy year for AI.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves": "s80eb9607f7",
   "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex": "s764fda784a",
   "https://arxiv.org/abs/2612.19048": "sb7e79d8a7c",
   "https://arxiv.org/abs/2612.19057": "s299b6b98a1",
@@ -17394,6 +17393,7 @@
   "https://arxiv.org/abs/2604.04261": "s640195349c",
   "https://arxiv.org/abs/2604.08920": "sd566c10803",
   "https://arxiv.org/abs/2605.02123": "s5fbff140da",
-  "https://arxiv.org/abs/2605.05348": "sa2848ad1b6"
+  "https://arxiv.org/abs/2605.05348": "sa2848ad1b6",
+  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026": "s7cd4eaa9f5"
  }
 }

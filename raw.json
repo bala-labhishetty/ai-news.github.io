@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-17T18:29:26.007126+00:00",
+ "updated": "2026-12-17T22:50:20.230900+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-17T22:16:36+00:00",
+   "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+  },
+  {
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-17T21:56:23+00:00",
+   "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]"
+  },
+  {
+   "title": "AI companies said the quiet part out loud",
+   "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-17T21:33:07+00:00",
+   "description": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 92 # Comments: 77"
+  },
+  {
+   "title": "Build and refine dashboards through conversation in AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-17T21:02:54+00:00",
+   "description": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author."
+  },
+  {
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-17T20:58:38+00:00",
+   "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+  },
+  {
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-17T20:52:29+00:00",
+   "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+  },
+  {
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-17T19:55:41+00:00",
+   "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+  },
+  {
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-17T19:30:32+00:00",
+   "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-17T19:24:18+00:00",
+   "description": ""
+  },
+  {
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-17T18:53:08+00:00",
+   "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]"
+  },
+  {
+   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-17T18:31:34+00:00",
+   "description": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours."
+  },
+  {
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-17T18:29:37+00:00",
+   "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+  },
   {
    "title": "How operations teams use AWS Quick to achieve operational excellence",
    "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
@@ -153,6 +249,14 @@
    "category": "AI Labs",
    "published": "2026-12-17T14:00:00+00:00",
    "description": "Scrolling collage of various artistic works"
+  },
+  {
+   "title": "If AI takes all the jobs, what will people do all day?",
+   "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-17T13:40:46+00:00",
+   "description": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 93 # Comments: 243"
   },
   {
    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
@@ -2297,110 +2401,6 @@
    "category": "Research",
    "published": "2026-12-17T05:00:00+00:00",
    "description": "arXiv:2612.20946v2 Announce Type: replace Abstract: Large language model (LLM)-based agents typically solve tasks through sequential decision processes, repeatedly observing context and reasoning about the next action. Speculative planning (SP) accelerates this process by drafting and executing multiple actions in parallel, but the SP and dynamic SP baselines remain round-based, starting the next iteration only after the current action batch has been verified. Although dynamic-horizon SP methods trade off short-horizon action starvation against long-horizon mismatch-induced waste, they still decide how many actions to draft per round rather than when to generate new candidates, leaving cross-round parallelism underexploited. In this paper, we introduce RH-Spec, a Rolling-Horizon action Spe"
-  },
-  {
-   "title": "Sequential Reasoning in Ophthalmology using Large Language Models",
-   "link": "https://arxiv.org/abs/2612.21321",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.21321v2 Announce Type: replace Abstract: Large language models (LLMs) achieve high diagnostic accuracy on static vignettes, but their performance when independently acquiring clinical information remains uncertain. We evaluated 9 LLMs in 3 capability tiers on 100 published ophthalmology vignettes adapted for sequential encounters, comparing single-agent reasoning with a domain-adapted, role-structured Microsoft AI Diagnostic Orchestrator (MAI-DxO) across 6 information-access and budget conditions, and benchmarked unbudgeted performance against 10 closed-book ophthalmology trainees using the same frozen gatekeeper and judge. Pooled accuracy increased from 90.3% with single-agent reasoning to 93.2% with unbudgeted MAI-DxO (risk difference [RD], +2.9 percentage points [95% CI, +0.8"
-  },
-  {
-   "title": "AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming",
-   "link": "https://arxiv.org/abs/2612.21586",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.21586v2 Announce Type: replace Abstract: Weight-space programming enables large language models (LLMs) to write the weights of neural control policies directly from task specifications. However, one-shot synthesis leaves open how to refine a shared policy from experience, as weight edits that improve one task can impair performance on others. To address this challenge, we propose AstraForge, a gradient-free framework that combines Specification-Driven Weight Construction with Behavior-Guided Iterative Weight Repair. Specifically, the LLM first constructs a compact shared policy from task descriptions and environment code without observing any rollouts. Then in each repair round, it examines one episode per task and tests how candidate weight edits change the policy's outputs on "
-  },
-  {
-   "title": "CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle",
-   "link": "https://arxiv.org/abs/2612.22656",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.22656v3 Announce Type: replace Abstract: Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential workflows such as digital marketing. We argue that this disconnect reflects a core evaluation gap: existing benchmarks reward closed-form answers or surface file completion rather than professional judgment under coupled budget, channel and compliance constraints. This paper introduces CMO-Bench, a benchmark designed to evaluate AI agents on decision-time marketing judgment across the full digital campaign lifecycle. Developed with senior marketing practitioners and grounded in the IAB Digital Media Buying and Planning Certification, CMO-Bench organizes 160 tasks across six wor"
-  },
-  {
-   "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-   "link": "https://arxiv.org/abs/2612.22981",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.22981v2 Announce Type: replace Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. Every task has a matched text interface providing natural-language states and bounded symbolic actions while retaining the initial scenario, native rules, and goal. We evaluate five models and one human participant through both interfaces. The participant leads all models in GUI execution at 7"
-  },
-  {
-   "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-   "link": "https://arxiv.org/abs/2612.22997",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.22997v2 Announce Type: replace Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. In other words, simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We find that this optimistic view often does not play out in practice. This paper presents the first systematic, empirical study of how monitorability varies with task difficulty and CoT reliance. In hint-based monitorability evaluations, which monitor for a model's usage of a biasing input feature, increasing CoT reliance does not "
-  },
-  {
-   "title": "Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries",
-   "link": "https://arxiv.org/abs/2612.23859",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.23859v2 Announce Type: replace Abstract: Long-horizon software engineering agents rely on context compaction to continue beyond a bounded context. However, sparse terminal rewards conflate pre-compaction history with subsequent decisions, making outcome and efficiency credit difficult to localize. Existing critic-based and trajectory-level approaches either estimate long-range credit indirectly or assign the same coarse signal across decisions with different effects. We introduce Hinge, which treats compaction boundaries as natural comparison points. By sampling alternative continuations from a shared pre-compaction history, Hinge distinguishes credit for the accumulated history from credit for subsequent decisions and localizes efficiency feedback to the behavior being compared"
-  },
-  {
-   "title": "A mathematical framework to evaluate Artificial Intelligence in science",
-   "link": "https://arxiv.org/abs/2612.23914",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.23914v2 Announce Type: replace Abstract: Predictive accuracy is a standard criterion for evaluating artificial intelligence models in scientific applications. However, accurate predictions on observed data do not necessarily imply consistency with the scientific properties of the underlying phenomenon. We develop a mathematical framework for assessing the response of predictive probability laws to scientifically informed input transformations. The framework combines discrepancies between probability measures with prior information on transformations expected to preserve or alter the underlying phenomenon. We investigate the properties of these discrepancies and establish conditions under which observable changes in predictive distributions yield bounds on their deviation from th"
-  },
-  {
-   "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-   "link": "https://arxiv.org/abs/2612.24873",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.24873v2 Announce Type: replace Abstract: Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce Distilled Memory Evolution (DiME), an external memory with which fixed "
-  },
-  {
-   "title": "CORTEX: Role and Context Aware Explanations for AI-Driven Security Operations Centers",
-   "link": "https://arxiv.org/abs/2503.02065",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2503.02065v3 Announce Type: replace-cross Abstract: Explainable AI (XAI) holds significant promise for enhancing transparency in AI-assisted threat detection, yet its utility in high-stakes environments like Security Operations Centers (SOCs) remains underexplored. In these fast-paced settings, analysts must rapidly assess alerts with limited cognitive bandwidth and high decision pressure. To better understand how explanations can support real-world SOC workflows, we conducted a three-month mixed-methods study including (1) a global survey (N=248) and (2) 24 semi-structured interviews with Tier-1 to Tier-3 analysts across four continents. Our findings reveal that analysts prioritize contextually grounded, role-aligned explanations, favoring operational relevance and investigative cla"
-  },
-  {
-   "title": "Pogobot: An Open-Source Robot Bridging Swarm Robotics and Programmable Active Matter",
-   "link": "https://arxiv.org/abs/2504.08686",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2504.08686v3 Announce Type: replace-cross Abstract: This paper describes the Pogobot, an open-source platform specifically designed for research at the interface of swarm robotics and active matter. Pogobot features vibration-based or wheel-based locomotion, fast infrared communication, and an array of sensors in a compact, self-contained package (approx. 250 euros/unit). The platform's modular design, comprehensive API, and extensible architecture facilitate experiments in both swarm intelligence and active matter. Pogobots offer an accessible alternative to existing platforms while providing advanced capabilities including directional communication between units and fast locomotion, all with a compact form factor. 250 Pogobots are already being used on a daily basis in several Univ"
-  },
-  {
-   "title": "Equivariant Eikonal Neural Networks: Grid-Free, Scalable Travel-Time Prediction on Homogeneous Spaces",
-   "link": "https://arxiv.org/abs/2505.16035",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2505.16035v4 Announce Type: replace-cross Abstract: We introduce Equivariant Neural Eikonal Solvers, a novel framework that integrates Equivariant Neural Fields (ENFs) with Neural Eikonal Solvers. Our approach employs a single neural field where a unified shared backbone is conditioned on signal-specific latent variables - represented as point clouds in a Lie group - to model diverse Eikonal solutions. The ENF integration ensures equivariant mapping from these latent representations to the solution field, delivering three key benefits: enhanced representation efficiency through weight-sharing, robust geometric grounding, and solution steerability. This steerability allows transformations applied to the latent point cloud to induce predictable, geometrically meaningful modifications i"
-  },
-  {
-   "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
-   "link": "https://arxiv.org/abs/2506.21931",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2506.21931v3 Announce Type: replace-cross Abstract: Retrieval-Augmented Generation (RAG) can improve recommendation by adding external context to large language model (LLM) prompts, but existing approaches rely on static retrieval heuristics that miss nuanced, evolving user preferences. We introduce ARAG, an Agentic Retrieval-Augmented Generation framework for personalized recommendation. Within the RAG pipeline, four LLM agents collaborate: a User Understanding Agent summarizes long-term and session preferences, a Natural Language Inference (NLI) Agent checks retrieved item documents against the inferred intent, a Context Summary Agent condenses the accepted evidence, and an Item Ranker Agent ranks candidates by contextual fit. On three Amazon datasets with GPT-3.5 and Llama-3.1-8B,"
-  },
-  {
-   "title": "When Replay Misranks Vulnerability Patching Rules: A Game-Theoretic Analysis of Attacker Response",
-   "link": "https://arxiv.org/abs/2508.00478",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2508.00478v3 Announce Type: replace-cross Abstract: Fixed-response replay scores vulnerability patching rules against exploitation recorded under the status quo, holding attacker behavior fixed. Yet reallocating a limited patching budget changes how long vulnerabilities stay exposed, and hence which exploits are worth developing. We study when this response reverses replay's ranking in a synthetic leader-follower game: defenders commit to a budgeted rule, an attacker observes it and develops exploits at a cost, and observed exploitation triggers delayed catalog listing. Policy-specific evaluation instead lets the attacker respond to each candidate rule. Under full adoption, replay and policy-specific evaluation correspond to believed adoption shares of zero and one. Prespecified test"
   }
  ]
 }

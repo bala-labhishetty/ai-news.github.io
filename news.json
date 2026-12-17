@@ -1,7 +1,162 @@
 {
- "updated": "2026-12-16T18:01:06.012537+00:00",
+ "updated": "2026-12-17T00:10:34.237996+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s0e555d8606",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch",
+   "published": "2026-12-16T22:01:11+00:00",
+   "topics": [
+    "Models",
+    "Research",
+    "Products"
+   ],
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s57e55e4fa5",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "source": "TechCrunch",
+   "published": "2026-12-16T20:48:54+00:00",
+   "topics": [
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s85874d110f",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch",
+   "published": "2026-12-16T20:40:00+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s57752613ef",
+   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-16T20:36:31+00:00",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s057414f2b5",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "published": "2026-12-16T20:03:38+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s691e64a24b",
+   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-16T19:53:32+00:00",
+   "topics": [
+    "Agents",
+    "Developer tools"
+   ],
+   "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s21428610be",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch",
+   "published": "2026-12-16T19:13:34+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Safety"
+   ],
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sea7daf6e72",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge",
+   "published": "2026-12-16T18:30:00+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+   "why": "",
+   "related": [
+    {
+     "source": "TechCrunch",
+     "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    }
+   ],
+   "top": true
+  },
+  {
+   "id": "s2d5e129190",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge",
+   "published": "2026-12-16T18:20:59+00:00",
+   "topics": [
+    "Regulation",
+    "Products"
+   ],
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sc8e5bc1811",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "source": "TechCrunch",
+   "published": "2026-12-16T18:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Developer tools"
+   ],
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "s7df2261b84",
    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
@@ -14,7 +169,21 @@
    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
+  },
+  {
+   "id": "s49db83e253",
+   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+   "link": "https://news.ycombinator.com/item?id=50922488",
+   "source": "Hacker News",
+   "published": "2026-12-16T17:10:35+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "I ask this here, because I see it here so often.",
+   "why": "",
+   "related": [],
+   "top": false
   },
   {
    "id": "sdab79a89e4",
@@ -30,7 +199,7 @@
    "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sb58f395e0b",
@@ -46,7 +215,7 @@
    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and -…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s85e46afb51",
@@ -60,7 +229,21 @@
    "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 70 # Comments: 71",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
+  },
+  {
+   "id": "sd46bf1f101",
+   "title": "AI undermines decades of research on effective problem solving",
+   "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source": "Hacker News",
+   "published": "2026-12-16T16:23:17+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 340 # Comments: 155",
+   "why": "",
+   "related": [],
+   "top": false
   },
   {
    "id": "sbc9e82c2ed",
@@ -14537,63 +14720,6 @@
     "Regulation"
    ],
    "summary": "arXiv:2611.36894v2 Announce Type: replace Abstract: B2B e-commerce platforms sell services such as paid memberships and advertising to large merchant populations, making the allocation of limited sales resources a…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "se92df6d024",
-   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-   "source": "TechCrunch",
-   "published": "2026-12-13T21:51:05+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s009ee34a54",
-   "title": "Claude users’ biggest request is AI safety",
-   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "source": "TechCrunch",
-   "published": "2026-12-13T19:33:17+00:00",
-   "topics": [
-    "Models",
-    "Safety"
-   ],
-   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd80592ee5e",
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "source": "Hacker News",
-   "published": "2026-12-13T19:06:06+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 324 # Comments: 227",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s9509cdd83f",
-   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-   "link": "https://www.air.security/blog-posts/ai-hulud",
-   "source": "Hacker News",
-   "published": "2026-12-13T18:47:49+00:00",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 90 # Comments: 53",
    "why": "",
    "related": [],
    "top": false

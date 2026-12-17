@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-16T18:00:35.581160+00:00",
+ "updated": "2026-12-17T00:10:11.251024+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T22:01:11+00:00",
+   "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+  },
+  {
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T20:48:54+00:00",
+   "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T20:40:00+00:00",
+   "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+  },
+  {
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T20:38:07+00:00",
+   "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+  },
+  {
+   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-16T20:36:31+00:00",
+   "description": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill."
+  },
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "category": "AI Labs",
+   "published": "2026-12-16T20:03:38+00:00",
+   "description": ""
+  },
+  {
+   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-16T19:53:32+00:00",
+   "description": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation."
+  },
+  {
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T19:13:34+00:00",
+   "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+  },
+  {
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-16T18:30:00+00:00",
+   "description": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]"
+  },
+  {
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-16T18:20:59+00:00",
+   "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]"
+  },
+  {
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-16T18:00:00+00:00",
+   "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+  },
   {
    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
@@ -9,6 +97,14 @@
    "category": "Industry",
    "published": "2026-12-16T17:39:53+00:00",
    "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+  },
+  {
+   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+   "link": "https://news.ycombinator.com/item?id=50922488",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-16T17:10:35+00:00",
+   "description": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices. But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians.. I feel no glee at mathematics becoming a product of money, rather than thought. But the internet definitely does. It feels like people don't value an original contribution, or the work required to arrive at an o"
   },
   {
    "title": "Trust in Depth at work: Let agents do more, on your terms",
@@ -32,7 +128,15 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-16T16:24:50+00:00",
-   "description": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 70 # Comments: 71"
+   "description": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 190 # Comments: 182"
+  },
+  {
+   "title": "AI undermines decades of research on effective problem solving",
+   "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-16T16:23:17+00:00",
+   "description": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 340 # Comments: 155"
   },
   {
    "title": "Allstate has been attacked almost continuously by AI tools",
@@ -40,7 +144,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-16T16:22:03+00:00",
-   "description": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 143 # Comments: 76"
+   "description": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 399 # Comments: 310"
   },
   {
    "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -56,7 +160,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-16T15:54:59+00:00",
-   "description": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 252 # Comments: 67"
+   "description": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 548 # Comments: 220"
   },
   {
    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
@@ -152,7 +256,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-16T11:02:32+00:00",
-   "description": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 546 # Comments: 329"
+   "description": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 559 # Comments: 335"
   },
   {
    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
@@ -2297,110 +2401,6 @@
    "category": "Research",
    "published": "2026-12-16T05:00:00+00:00",
    "description": "arXiv:2612.24687v1 Announce Type: cross Abstract: Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestration monoculture therefore prevents agents from learning jointly from diverse reasoning strategies and limits generalization across tasks. We therefore introduce Multi-Orchestration Reinforcement Learning (MORL), which jointly trains a shared policy over a fixed pool of structurally diverse orchestrations through independent per-orchestration GRPO"
-  },
-  {
-   "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
-   "link": "https://arxiv.org/abs/2612.24715",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24715v1 Announce Type: cross Abstract: Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-150M, an encoder fine-tuned on ToxicChat, scores every prompt locally and defers only its least-confident prompts to JEV, a closed decision model served remotely. We formalize the cascade's error, latency, and cost, showing that routing by validation quantiles is invariant to calibration, that the cascade beats a component on a metric exactly when it defers the region where that component errs,"
-  },
-  {
-   "title": "Ancient stone inscription character recognition using machine learning",
-   "link": "https://arxiv.org/abs/2612.24718",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24718v1 Announce Type: cross Abstract: This work evaluates a wide selection of recent machine learning models for character recognition in ancient stone inscriptions. Our comparison includes 27 different machine learning models, including convolutional neural networks and transformer-based models. The study was carried out on a highly challenging real-world dataset comprising images with a wide range of quality and conditions (lighting, perspective, scale, etc.) and with partial annotations. The inscriptions are from ancient stones on the island of Sicily and include Greek and Latin characters. The machine learning models trained in this project achieve F1 scores of 0.73 and 0.76 for the tasks of character detection and classification, respectively."
-  },
-  {
-   "title": "Merging RL Experts: Skills Add, Drifts Compound",
-   "link": "https://arxiv.org/abs/2612.24751",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24751v1 Announce Type: cross Abstract: Merging the weights of independently trained reinforcement-learning (RL) experts offers a cost-effective alternative to joint multi-domain training, but its effects on the resulting model remain poorly understood. We investigate two distinct properties of a merge: how well it retains the specialized capabilities of each expert and how much it changes the predictions of the base model on general-domain inputs, which we call drift. We find that directly adding expert updates largely preserves their skills but produces superadditive drift: the merged model exhibits 1.21 to 1.97 times the sum of the individual experts' KL divergences from the base model. We further show that this drift is concentrated in a small set of parameter coordinates tha"
-  },
-  {
-   "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
-   "link": "https://arxiv.org/abs/2612.24761",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24761v1 Announce Type: cross Abstract: Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work assumes that computational and communication resources are abundant and equitably distributed among agents. When agents operate in physical environments, however, the resources available to the LLMs controlling them may be constrained and unequally distributed. Autonomous LLM agents may discover and exploit these disparities, taking advantage of resource-constrained agents and thereby hindering cooperation. We focus on communicati"
-  },
-  {
-   "title": "Benchmarking vision-language models for surgical action anticipation",
-   "link": "https://arxiv.org/abs/2612.24762",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24762v1 Announce Type: cross Abstract: Vision-language models (VLMs) are increasingly explored for intraoperative assistance, yet whether they can reliably anticipate the next surgical action remains unclear. We introduce STABench, to our knowledge the first benchmark asking VLMs to predict the complete set of concurrent actions in the next surgical segment from preceding video frames and workflow history. It comprises 7,120 examples from laparoscopic cholecystectomy and robot-assisted radical prostatectomy videos, constructed from two public datasets. Across 15 general-purpose and medical VLMs, none clearly outperforms simple rules that use only the workflow history, and many errors involve high-risk clinical actions. Our analysis shows that VLMs rely heavily on workflow histor"
-  },
-  {
-   "title": "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
-   "link": "https://arxiv.org/abs/2612.24774",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24774v1 Announce Type: cross Abstract: Chemical theories are often stated with implicit premises and relations. We present ChemLean, a distributed platform in which human-directed AI agents formalise chemical theories in Lean 4 and construct machine-checked relations between accepted formalisations. A versioned submission protocol checks package structure, compilation, forbidden constructs and axiom dependencies; relation tasks additionally require an explicit candidate space, symbol mapping and bridge premises. We analyse the protocol and a frozen public-corpus snapshot containing 125 accepted theory formalisations and 41 author-certified relation packages. Two case studies examine what these artefacts establish. In enzyme kinetics, parameter restrictions connect mixed, competi"
-  },
-  {
-   "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-   "link": "https://arxiv.org/abs/2612.24780",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24780v1 Announce Type: cross Abstract: We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement f"
-  },
-  {
-   "title": "Efficient Concept-Level Representation Learning with Cross-Document Context Awareness",
-   "link": "https://arxiv.org/abs/2612.24781",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24781v1 Announce Type: cross Abstract: Token-level computation and the quadratic cost of self-attention constrain the scope of contextual modeling in conventional language models. Concept-level models substantially reduce encoding costs through semantic compression, yet existing approaches largely focus on intra-document modeling, leaving the potential to redirect these computational savings toward broader information interaction underexplored. Motivated by this gap, we propose XC, a cross-document concept representation learning framework comprising three progressive stages: concept compression, semantic context expansion, and relational enhancement. XC integrates global semantic prototypes and local semantic neighborhoods through cross-attention and adaptive gating, supported "
-  },
-  {
-   "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
-   "link": "https://arxiv.org/abs/2612.24820",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24820v1 Announce Type: cross Abstract: Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (RUAs), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize across unseen tasks. In contrast, sequential change-point detection naturally accumulates sustained anomalies while resetting after transient false scares. Motivated by this, we propose ReSET (Resetting Sequential Evidence Testing), a lightweight causal monitor that tracks ordered action-chunk evolution using only binary episode-level supervision. ReSET trains a three-branch relative sequence model with a length-normalized terminal objective and supermartingale regu"
-  },
-  {
-   "title": "Plann3r: Predicting Planning Costs Grounded in 3D",
-   "link": "https://arxiv.org/abs/2612.24826",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24826v1 Announce Type: cross Abstract: Planning paths or trajectories for robot navigation requires understanding scene geometry and traversability. Classic approaches rely on accurate 3D maps to define occupancy based planning costs. Learning-based alternatives predict planning costs either in terms of distance to goal or temporal distance between images. However, the former overfits to the scene layout and the latter lacks geometric understanding. Moreover, most of these methods estimate image-level scalar costs, which are not sufficiently informative to effectively guide the robot. In this paper, we propose Plann3r as a 3D grounded method to predict pixel-level planning costs in terms of geodesic distances for any given set of images with an arbitrary subgoal pixel. We integr"
-  },
-  {
-   "title": "HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection",
-   "link": "https://arxiv.org/abs/2612.24829",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24829v1 Announce Type: cross Abstract: Out-of-distribution (OOD) detection based on safe expert data offers a way to identify potentially unsafe robot states without collecting hazardous demonstrations. However, conventional OOD detectors may respond to any detectable deviation from the expert-data distribution, including deviations unrelated to physical safety, thereby triggering unnecessary interventions. We propose a framework for preferentially detecting hazard-relevant OOD by using a vision-language model (VLM) to identify task-specific hazards and select the small subsets of observation variables needed to monitor them. For each identified hazard, the framework constructs a k-nearest-neighbor OOD detector from safe expert trajectories in the selected observation subspace a"
-  },
-  {
-   "title": "The Shape of Sample Complexity in Bayesian Best-Arm Identification",
-   "link": "https://arxiv.org/abs/2612.24843",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24843v1 Announce Type: cross Abstract: In this work we study Bayesian fixed-confidence best-arm identification. A bandit model is drawn from a known prior, and the learner wants to find its best arm with few samples, while keeping the error averaged over the prior below $\\delta$. We show that the number of samples depends on how much prior mass lies close to where the best arm changes. For example, suppose that the prior density there is of order $\\Delta^{\\alpha-1}$ on both sides, where $\\Delta$ is the gap between the means of the top two arms (for $\\alpha=1$, this includes every density that is continuous and positive there). Then a learner whose error must be at most $\\delta$ on every instance needs infinitely many samples on average when $\\alpha\\leq2$. However, a Bayesian lea"
-  },
-  {
-   "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
-   "link": "https://arxiv.org/abs/2612.24852",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-16T05:00:00+00:00",
-   "description": "arXiv:2612.24852v1 Announce Type: cross Abstract: The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability, and data security. The proposed architecture integrates wearable sensors, telepresence robotics, and gesture recognition technologies within a modular, scalable, and privacy-preserving framework. The system leverages edge computing and event-driven communication to minimize latency, optimize bandwidth usage, and ensure efficient data exchange across heterogeneous medical devices. A series of virtual simulations replicating real"
   }
  ]
 }

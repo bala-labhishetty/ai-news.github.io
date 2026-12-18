@@ -1,7 +1,113 @@
 {
- "updated": "2026-12-18T16:17:46.074193+00:00",
+ "updated": "2026-12-18T21:10:31.617474+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s3b71120326",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch",
+   "published": "2026-12-18T20:48:26+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s1a517cb7c1",
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "source": "Hacker News",
+   "published": "2026-12-18T20:30:37+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 55 # Comments: 29",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "se8a3a402c6",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-18T19:10:24+00:00",
+   "topics": [
+    "Models",
+    "Developer tools",
+    "Products"
+   ],
+   "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sf297deb1ca",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-18T18:44:55+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Products"
+   ],
+   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s892b550766",
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-18T18:17:12+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Infrastructure"
+   ],
+   "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s056f282c45",
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "source": "Hacker News",
+   "published": "2026-12-18T18:16:57+00:00",
+   "topics": [
+    "Enterprise"
+   ],
+   "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 72 # Comments: 38",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s0d7711ded4",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "source": "Ars Technica",
+   "published": "2026-12-18T17:23:52+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "sd714817ae2",
    "title": "OpenAI adds live video chat to ChatGPT",
@@ -16,7 +122,22 @@
    "summary": "The feature is powered by a new model called GPT-Live-1.2",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
+  },
+  {
+   "id": "s6bce76f242",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI",
+   "published": "2026-12-18T16:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents"
+   ],
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "why": "",
+   "related": [],
+   "top": false
   },
   {
    "id": "s2d01740fb7",
@@ -31,7 +152,37 @@
    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
+  },
+  {
+   "id": "s7937d54a3b",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "published": "2026-12-18T11:30:00+00:00",
+   "topics": [
+    "Agents",
+    "Research",
+    "Developer tools"
+   ],
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "se9aa80ce53",
+   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+   "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+   "source": "Hacker News",
+   "published": "2026-12-18T09:50:47+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 65 # Comments: 35",
+   "why": "",
+   "related": [],
+   "top": false
   },
   {
    "id": "s1ac17e5a29",
@@ -45,7 +196,7 @@
    "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 291 # Comments: 121",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s3aeade938f",
@@ -60,7 +211,22 @@
    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
+  },
+  {
+   "id": "sd7e1ba763c",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI",
+   "published": "2026-12-18T08:00:00+00:00",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "why": "",
+   "related": [],
+   "top": false
   },
   {
    "id": "se86c773126",
@@ -74,7 +240,7 @@
    "summary": "",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sac3f270541",

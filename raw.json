@@ -1,14 +1,86 @@
 {
- "updated": "2026-12-18T16:17:23.018737+00:00",
+ "updated": "2026-12-18T21:10:01.036714+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T20:48:26+00:00",
+   "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+  },
+  {
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-18T20:30:37+00:00",
+   "description": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 55 # Comments: 29"
+  },
+  {
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-18T19:10:24+00:00",
+   "description": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
+  },
+  {
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-18T18:44:55+00:00",
+   "description": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it."
+  },
+  {
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-18T18:17:12+00:00",
+   "description": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success."
+  },
+  {
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-18T18:16:57+00:00",
+   "description": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 72 # Comments: 38"
+  },
+  {
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-12-18T17:23:52+00:00",
+   "description": "A raft of reports document that more than 100 sites have been infected in recent weeks."
+  },
+  {
+   "title": "Ask HN: What is the point of LICENCE in AI age?",
+   "link": "https://news.ycombinator.com/item?id=50954030",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-18T16:59:32+00:00",
+   "description": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 83 # Comments: 128"
+  },
+  {
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-18T16:00:00+00:00",
+   "description": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+  },
   {
    "title": "OpenAI adds live video chat to ChatGPT",
    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
    "source": "TechCrunch",
    "category": "Industry",
    "published": "2026-12-18T16:00:00+00:00",
-   "description": "The feature is powered by a new model called GPT-Live-1.2"
+   "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
   },
   {
    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -19,12 +91,36 @@
    "description": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
   },
   {
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-18T11:30:00+00:00",
+   "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+  },
+  {
+   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+   "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-18T09:50:47+00:00",
+   "description": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 65 # Comments: 35"
+  },
+  {
    "title": "Lies, Damned Lies, and AI Benchmarks",
    "link": "https://hamel.dev/blog/posts/benchmarks/",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-18T08:44:07+00:00",
-   "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 291 # Comments: 121"
+   "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 415 # Comments: 162"
+  },
+  {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-18T08:00:00+00:00",
+   "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
   },
   {
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -2305,102 +2401,6 @@
    "category": "Research",
    "published": "2026-12-18T05:00:00+00:00",
    "description": "arXiv:2612.28947v1 Announce Type: cross Abstract: Bilge-9B-Base is an open-weight Turkish base model that T\"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol behind the benchmark scores on its model card. We evaluate the model on one laptop with 64 GB of unified memory and compare it with two base models of the same size, Gemma-2-9b and Qwen3-8B-Base, under one fixed protocol. The evaluation covers ten multiple-choice tasks with 9,071 items, 2,400 minimal pairs from TurBLiMP, and 511,026 characters of Turkish text. Bilge-9B obtains the best result of the three models in Turkish grammar (95.4% on TurBLiMP), in the prediction of recent Turkish text (0.671 bits per character), and in tokenizer efficiency (1.55 tokens per word). It also has the highe"
-  },
-  {
-   "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
-   "link": "https://arxiv.org/abs/2612.28958",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.28958v1 Announce Type: cross Abstract: Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, developers choose model size and training data under compute limits and then compete in application programming interface (API) prices, while independent hosts serve open-weight models at cost. A subsidy leaves a constrained developer's models unchanged until it covers the gap between the price of additional compute and its value to the developer. Market data do not reveal this gap, because developers that differ only in it choose the same models and prices and respond identically to a lower cap on total compute. Training efficiency acts as additional compute and improves models a"
-  },
-  {
-   "title": "Face inversion effects in a vision--language model",
-   "link": "https://arxiv.org/abs/2612.28966",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.28966v1 Announce Type: cross Abstract: In humans, turning a face upside down makes it disproportionately difficult to recognise whose face it is. With two-tone Mooney faces, inversion can make it difficult even to see that the image depicts a face at all. Can this sensitivity to the upright arrangement of facial features arise in a system with no inbuilt preference for faces? We asked PaliGemma-3B, a general-purpose vision--language model, to categorise images as faces or objects. The model showed a face inversion effect most clearly for Mooney images, in which individual features are difficult to recognise in isolation. The effect persisted when we varied the size and position of the images, but was largely lost when we scrambled them. For greyscale photographs the effect was s"
-  },
-  {
-   "title": "Your Large Vision-Language Model Already Knows How to Localize Changes",
-   "link": "https://arxiv.org/abs/2612.28977",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.28977v1 Announce Type: cross Abstract: Visual change understanding necessitates both seeing and saying. However, existing approaches typically realize only one of these capabilities: LVLMs excel at saying changes but struggle to precisely see them, whereas localization-only methods can accurately see changes but lack the semantic capacity to say what those changes represent. To fill this gap, we endow LVLMs with the ability to reliably see changes. By investigating the attention head representations in frozen LVLMs, we find that a small subset of attention heads ($\\leq$$0.7\\%$ of all attention heads) already encodes change-informative spatial evidence. We excavate these heads by measuring their attention sum deviation from an unchanged self-reference baseline and their spatial c"
-  },
-  {
-   "title": "MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference",
-   "link": "https://arxiv.org/abs/2612.29011",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29011v1 Announce Type: cross Abstract: Embedded systems often need to learn from unlabeled data under tight resource constraints. Hyperdimensional computing (HDC) is attractive for this setting, but unsupervised HDC still suffers from limited clustering accuracy. Ensemble learning can improve robustness, yet unsupervised HDC ensembles are difficult to combine because independently trained clusters lack label-based correspondence and may reside in different projected hyperspaces. We propose MultiProjHD, which combines bootstrap sampling and learner-specific random projections with projection alignment into a common HDC space, followed by intra- and inter-learner centroid consolidation. Across five datasets, MultiProjHD improves clustering accuracy by up to 8% over existing unsupe"
-  },
-  {
-   "title": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
-   "link": "https://arxiv.org/abs/2612.29026",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29026v1 Announce Type: cross Abstract: Stored-logit replay mitigates forgetting in class-incremental learning by caching earlier outputs of the model and regressing to them during later training. With a fixed classification head, however, every saved example also carries outputs for classes that had no positive training examples at the time of storage. Discarding those coordinates and distilling only over classes already observed appears to be a harmless simplification. We investigate what these omitted constraints preserve and show that the simplification is not harmless. Removing them consistently eases the acquisition of new classes, yet its net effect on final accuracy reverses across training settings. Amplifying the masked distillation gradient to match the full-gradient m"
-  },
-  {
-   "title": "Usersonas: How Language Models Hold and Use Information About the User",
-   "link": "https://arxiv.org/abs/2612.29034",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29034v1 Announce Type: cross Abstract: Post-trained language models are designed to play an assistant, but pre-trained models can play both assistant and user. After post-training, the assistant still infers who the user is, a character we call the usersona, and shapes its messages to them, so how the model takes in and uses information about the user determines how a user is treated. We trace this information from the user's words and the system prompt into the assistant's reply in open-weight models. We find that the model can describe a user one way and treat them another. For emotions, what the model is told about the user and what it infers from the user's writing lie along partly separate directions. When what the model is told conflicts with what it infers, its statements"
-  },
-  {
-   "title": "Modelling Templates: an open, object-oriented modelling language for engineers and agents",
-   "link": "https://arxiv.org/abs/2612.29043",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29043v1 Announce Type: cross Abstract: Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an adapter to a model it cannot fully read. Agent harnesses, in which language models carry out engineering tasks through tools, are likely to become the next integration layer, and on closed models they only add adapters. This paper argues that the model description must change and introduces Modelling Templates (.mt), an open, object-oriented modelling language for engineering models with declarative classes, inheritance and replaceable components, type"
-  },
-  {
-   "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
-   "link": "https://arxiv.org/abs/2612.29045",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29045v1 Announce Type: cross Abstract: Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experiments. However, the field does not yet have diagnostics with known error rates for monitoring closed-loop experiments for batch effects, despite several common techniques for pre-processing plate data. We explore how batch effects, and standard ways of correcting for them, change outcomes in an AI-driven SDL, and the detection performance of 37 candidate diagnostics. We built a closed-loop simulator calibrated to published wet-lab data. We ran 27,000 campaigns crossin"
-  },
-  {
-   "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
-   "link": "https://arxiv.org/abs/2612.29063",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29063v1 Announce Type: cross Abstract: Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptanalysis and struggle to verify whether modelling, solving and verification artifacts jointly support a conclusion. We present CryptoBench-SC, a verifiable execution-based benchmark for evaluating agents in symmetric cryptanalysis. We extract analysis problems from public papers, supplementary materials and authors' source code. Through constrained instantiation and self-contained reformulation, we construct 170 tasks with explicit boundaries and e"
-  },
-  {
-   "title": "Stability of deep test-time-training memories: divergence and silent collapse",
-   "link": "https://arxiv.org/abs/2612.29065",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29065v1 Announce Type: cross Abstract: Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed cost, regardless of the context length. The mechanism is fragile. The memory is a network continuously rewritten by the data it must retain, and several works report instabilities. Yet no stability condition has been established for a memory that is itself a deep network. We study this stability on two independent implementations, ours and the most widely used open implementation. We find two ways in which these memories fail. The first is diverge"
-  },
-  {
-   "title": "On Confidence Estimation in Knowledge-Based Visual Question Answering",
-   "link": "https://arxiv.org/abs/2612.29107",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29107v1 Announce Type: cross Abstract: Vision-language models (VLMs) are increasingly deployed in user-facing applications such as smart glasses, museum guides, and educational tools. While these systems retrieve from external knowledge bases in an attempt to ground their responses, they can still confidently generate incorrect information. This remains a key challenge for visual question answering (VQA) systems, as untruthful responses can spread misinformation and erode user trust. We introduce Dual, a lightweight MLP-based confidence estimator trained on a frozen VLM's hidden states and grounded in both the image and the retrieved text. During training the probe sees each input with the image blacked out and with the retrieved context removed or modified. Across three VLMs an"
-  },
-  {
-   "title": "J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking",
-   "link": "https://arxiv.org/abs/2612.29110",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29110v1 Announce Type: cross Abstract: Long-document reranking requires identifying relevant evidence and comparing documents, but independently scoring every block incurs substantial inference overhead. We propose J2List, a training-free, two-level listwise reranker using the JEV decision model. The inner stage jointly scores blocks within each document and selects original evidence by expected relevance (ER); the outer stage uses the same model to compare documents through their evidence, without propagating inner scores. On TREC DL19 and DL23 document ranking, J2List achieves nDCG@10 of 0.759 and 0.481, respectively. Gains over leading-block and Qwen3-based selection are significant on both datasets. Compared with independent block scoring, inner listwise scoring reduces requ"
   }
  ]
 }

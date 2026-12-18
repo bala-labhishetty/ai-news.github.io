@@ -1,90 +1,5 @@
 {
  "stories": {
-  "sf75bb34ebc": {
-   "id": "sf75bb34ebc",
-   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-15T11:30:59+00:00",
-   "description": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
-   "related": [],
-   "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc8211fa74e": {
-   "id": "sc8211fa74e",
-   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-15T12:00:00+00:00",
-   "description": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-   "related": [],
-   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-   "why": "",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s650a8d19d1": {
-   "id": "s650a8d19d1",
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-15T12:00:00+00:00",
-   "description": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
-   "related": [],
-   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Funding",
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s9eb48f9693": {
-   "id": "s9eb48f9693",
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-15T12:24:20+00:00",
-   "description": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-   "related": [],
-   "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "scb00936668": {
-   "id": "scb00936668",
-   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-15T12:41:58+00:00",
-   "description": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-   "related": [],
-   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s66353d85ff": {
    "id": "s66353d85ff",
    "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
@@ -17097,14 +17012,77 @@
     "Open source"
    ],
    "summary_by": "heuristic"
+  },
+  "s3aeade938f": {
+   "id": "s3aeade938f",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-18T08:00:00+00:00",
+   "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "related": [],
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s1ac17e5a29": {
+   "id": "s1ac17e5a29",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "link": "https://hamel.dev/blog/posts/benchmarks/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-18T08:44:07+00:00",
+   "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 291 # Comments: 121",
+   "related": [],
+   "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 291 # Comments: 121",
+   "why": "",
+   "topics": [
+    "Research"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s2d01740fb7": {
+   "id": "s2d01740fb7",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-18T13:00:03+00:00",
+   "description": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+   "related": [],
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd714817ae2": {
+   "id": "sd714817ae2",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T16:00:00+00:00",
+   "description": "The feature is powered by a new model called GPT-Live-1.2",
+   "related": [],
+   "summary": "The feature is powered by a new model called GPT-Live-1.2",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": "sf75bb34ebc",
-  "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how": "sc8211fa74e",
-  "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": "s650a8d19d1",
-  "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android": "s9eb48f9693",
-  "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": "scb00936668",
   "https://arxiv.org/abs/2612.22966": "s66353d85ff",
   "https://arxiv.org/abs/2612.22969": "s37e3705db5",
   "https://arxiv.org/abs/2612.22981": "se9119fe8bd",
@@ -18060,6 +18038,10 @@
   "https://arxiv.org/abs/2612.29120": "scd421d4e94",
   "https://arxiv.org/abs/2612.29125": "s20c67ce113",
   "https://arxiv.org/abs/2612.29127": "sa7e6a08335",
-  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "se86c773126"
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "se86c773126",
+  "https://openai.com/index/introducing-gpt-live-1-2": "s3aeade938f",
+  "https://hamel.dev/blog/posts/benchmarks": "s1ac17e5a29",
+  "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": "s2d01740fb7",
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt": "sd714817ae2"
  }
 }

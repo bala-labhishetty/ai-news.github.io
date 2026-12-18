@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-18T09:45:28.376347+00:00",
+ "updated": "2026-12-18T16:17:46.074193+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sd714817ae2",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source": "TechCrunch",
+   "published": "2026-12-18T16:00:00+00:00",
+   "topics": [
+    "Models",
+    "Developer tools",
+    "Products"
+   ],
+   "summary": "The feature is powered by a new model called GPT-Live-1.2",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s2d01740fb7",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "source": "The Verge",
+   "published": "2026-12-18T13:00:03+00:00",
+   "topics": [
+    "Models",
+    "Agents"
+   ],
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s1ac17e5a29",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "link": "https://hamel.dev/blog/posts/benchmarks/",
+   "source": "Hacker News",
+   "published": "2026-12-18T08:44:07+00:00",
+   "topics": [
+    "Research"
+   ],
+   "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 291 # Comments: 121",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s3aeade938f",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "published": "2026-12-18T08:00:00+00:00",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "se86c773126",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -30,7 +90,7 @@
    "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sd2de5fd19c",
@@ -46,7 +106,7 @@
    "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s803b9f5d4a",
@@ -62,7 +122,7 @@
    "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s5325968aae",
@@ -78,7 +138,7 @@
    "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work?",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s8526c3b6e8",
@@ -15109,81 +15169,6 @@
     "Research"
    ],
    "summary": "arXiv:2510.06878v2 Announce Type: replace Abstract: Iterative refinement has become an effective strategy for improving LLM performance on difficult coding tasks, but existing methods suffer from limited exploration…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "scb00936668",
-   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "source": "TechCrunch",
-   "published": "2026-12-15T12:41:58+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s9eb48f9693",
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "source": "TechCrunch",
-   "published": "2026-12-15T12:24:20+00:00",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc8211fa74e",
-   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "source": "TechCrunch",
-   "published": "2026-12-15T12:00:00+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s650a8d19d1",
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "source": "The Verge",
-   "published": "2026-12-15T12:00:00+00:00",
-   "topics": [
-    "Models",
-    "Funding",
-    "Regulation"
-   ],
-   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sf75bb34ebc",
-   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "source": "The Verge",
-   "published": "2026-12-15T11:30:59+00:00",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend.",
    "why": "",
    "related": [],
    "top": false

@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-18T09:42:41.499500+00:00",
+ "updated": "2026-12-18T16:17:23.018737+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T16:00:00+00:00",
+   "description": "The feature is powered by a new model called GPT-Live-1.2"
+  },
+  {
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-18T13:00:03+00:00",
+   "description": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "link": "https://hamel.dev/blog/posts/benchmarks/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-18T08:44:07+00:00",
+   "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 291 # Comments: 121"
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-18T08:00:00+00:00",
+   "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+  },
   {
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -2369,38 +2401,6 @@
    "category": "Research",
    "published": "2026-12-18T05:00:00+00:00",
    "description": "arXiv:2612.29110v1 Announce Type: cross Abstract: Long-document reranking requires identifying relevant evidence and comparing documents, but independently scoring every block incurs substantial inference overhead. We propose J2List, a training-free, two-level listwise reranker using the JEV decision model. The inner stage jointly scores blocks within each document and selects original evidence by expected relevance (ER); the outer stage uses the same model to compare documents through their evidence, without propagating inner scores. On TREC DL19 and DL23 document ranking, J2List achieves nDCG@10 of 0.759 and 0.481, respectively. Gains over leading-block and Qwen3-based selection are significant on both datasets. Compared with independent block scoring, inner listwise scoring reduces requ"
-  },
-  {
-   "title": "Juno: a Volumetric Foundation Model for Breast MRI",
-   "link": "https://arxiv.org/abs/2612.29117",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29117v1 Announce Type: cross Abstract: Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-supervision on 27,732 unlabeled breast MRI examinations from 11,260 patients. We evaluate the frozen representations in a unified benchmark of five datasets covering tumor, breast and fibroglandular tissue segmentation, global image attributes, lesion"
-  },
-  {
-   "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
-   "link": "https://arxiv.org/abs/2612.29120",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29120v1 Announce Type: cross Abstract: Self-supervised pretraining for medical images often restores patches damaged by multiple corruptions simultaneously, such as masking, noise, and rotation, on the assumption that each corruption teaches something useful. In our initial experiments, which varied corruption strengths, how corruptions are combined, and auxiliary objectives, no combination reliably improved on its best component. To understand why, we study the simplest composite case in a controlled setup rather than propose a method. A small vision transformer learns to restore corrupted patches of CT and MRI images; we add noise, rotation, or an unchanged copy of the patch to masking under one loss and compare what the encoder learns with masking alone, using a control that "
-  },
-  {
-   "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
-   "link": "https://arxiv.org/abs/2612.29125",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29125v1 Announce Type: cross Abstract: Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specifications. Verus is a natural choice for this task, but verifying these kernels requires models of their single-precision arithmetic and parallel execution. Moreover, agents may bypass proof obligations, and compiled kernels may deviate from the modeled behavior. To address these challenges, we introduce CuVerFlo, an agentic harness that combines kfloat, "
-  },
-  {
-   "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
-   "link": "https://arxiv.org/abs/2612.29127",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-18T05:00:00+00:00",
-   "description": "arXiv:2612.29127v1 Announce Type: cross Abstract: Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in other specialties). Interventions: Each doctor was assigned six vignettes: three with a large language model assistant that retrieved and cited the guidance, and three matched vignettes by manual search of the same guidance. Main outcome measures: Time"
   }
  ]
 }

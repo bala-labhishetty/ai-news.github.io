@@ -16992,6 +16992,59 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "s59f1bf3e6f": {
+   "id": "s59f1bf3e6f",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-17T22:51:03+00:00",
+   "description": "",
+   "related": [],
+   "summary": "",
+   "why": "",
+   "topics": [
+    "Open source",
+    "Models",
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc58dc2e61b": {
+   "id": "sc58dc2e61b",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T01:02:00+00:00",
+   "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "related": [],
+   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "why": "",
+   "topics": [
+    "Safety",
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s34127d6aef": {
+   "id": "s34127d6aef",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T01:32:25+00:00",
+   "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "related": [],
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
@@ -17948,6 +18001,9 @@
   "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick": "sf17cd330eb",
   "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud": "s1501d45881",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "scdc41b42f5",
-  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says": "s65e6816bf0"
+  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says": "s65e6816bf0",
+  "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "s59f1bf3e6f",
+  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite": "sc58dc2e61b",
+  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it": "s34127d6aef"
  }
 }

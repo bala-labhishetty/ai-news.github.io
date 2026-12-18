@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-17T22:50:20.230900+00:00",
+ "updated": "2026-12-18T02:24:17.691723+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T01:32:25+00:00",
+   "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+  },
+  {
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T01:02:00+00:00",
+   "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+  },
+  {
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-17T22:51:03+00:00",
+   "description": ""
+  },
   {
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -24,7 +48,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-17T21:33:07+00:00",
-   "description": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 92 # Comments: 77"
+   "description": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 127 # Comments: 167"
   },
   {
    "title": "Build and refine dashboards through conversation in AWS Quick",
@@ -256,7 +280,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-17T13:40:46+00:00",
-   "description": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 93 # Comments: 243"
+   "description": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 111 # Comments: 303"
   },
   {
    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
@@ -2377,30 +2401,6 @@
    "category": "Research",
    "published": "2026-12-17T05:00:00+00:00",
    "description": "arXiv:2612.16700v2 Announce Type: replace Abstract: Accurate solar and wind power forecasts support reserve allocation, storage scheduling, market participation, and grid operation. We propose an adaptive Dual-Clustering Neutrosophic Random Forest (DCN-RF) for direct multi-horizon forecasting. Fuzzy C-Means memberships and normalized K-Means proximity distributions capture complementary operating regimes. After centroid-based alignment, the model fuses the two representations using inverse reconstruction-error weights estimated from training data. Dominant-regime support, normalized membership entropy, and cross-partition disagreement define the Truth, Indeterminacy, and Falsity descriptors, respectively. A global Random Forest and membership-weighted local models produce forecasts. Confid"
-  },
-  {
-   "title": "The Agreement Trap in Human-AI Decision-Making",
-   "link": "https://arxiv.org/abs/2612.17588",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.17588v2 Announce Type: replace Abstract: In many high-volume selection settings, firms use a two-stage pipeline where an algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates and makes the final selection. In these settings, the screener is often trained to reproduce expert decisions and evaluated based on how closely it agrees with the expert. The logic is that if the expert is known to be a good judge of candidate quality, then higher agreement between the screener and the expert must be helpful, or at least not harmful, to the overall selection quality. We show that when there is excessive agreement between the screener and the expert, the screener can be detrimental to the overall selection quality compared to random shortlisti"
-  },
-  {
-   "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
-   "link": "https://arxiv.org/abs/2612.19411",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.19411v2 Announce Type: replace Abstract: Reward curves indexed by training updates do not directly reveal the systems cost of reinforcement learning (RL) post-training. This cost depends on the algorithm, rollout schedule, and token work generated by the evolving policy. We study these costs in 243 Qwen3 runs at 0.6B, 1.7B, and 4B parameters, combining PPO, GRPO, and DAPO with synchronous, tail batching, and SortedRL-style on-policy schedules. We use three seeds for default comparisons and six workload sweeps per algorithm-schedule pair, tracking attempted and accepted tokens, phase times, request idle, memory, and accuracy. Algorithm choice substantially affects update cost. At the default workload, synchronous PPO takes 237 seconds per update versus 168 for GRPO at 0.6B, and 4"
-  },
-  {
-   "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
-   "link": "https://arxiv.org/abs/2612.20946",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-17T05:00:00+00:00",
-   "description": "arXiv:2612.20946v2 Announce Type: replace Abstract: Large language model (LLM)-based agents typically solve tasks through sequential decision processes, repeatedly observing context and reasoning about the next action. Speculative planning (SP) accelerates this process by drafting and executing multiple actions in parallel, but the SP and dynamic SP baselines remain round-based, starting the next iteration only after the current action batch has been verified. Although dynamic-horizon SP methods trade off short-horizon action starvation against long-horizon mismatch-induced waste, they still decide how many actions to draft per round rather than when to generate new candidates, leaving cross-round parallelism underexploited. In this paper, we introduce RH-Spec, a Rolling-Horizon action Spe"
   }
  ]
 }

@@ -1,243 +1,5 @@
 {
  "stories": {
-  "s8a02740011": {
-   "id": "s8a02740011",
-   "title": "Modernizing enterprise infrastructure for AI",
-   "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-16T13:30:00+00:00",
-   "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-   "related": [],
-   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT.",
-   "why": "",
-   "topics": [
-    "Infrastructure",
-    "Developer tools",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc871c7e258": {
-   "id": "sc871c7e258",
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-16T14:00:00+00:00",
-   "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-   "related": [
-    {
-     "source": "The Verge",
-     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-     "title": "Photoshop and Lightroom will let you disable generative AI"
-    }
-   ],
-   "summary": "Adobe's new setting will turn off features like Generative Fill.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s754c963748": {
-   "id": "s754c963748",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-16T14:00:00+00:00",
-   "description": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-   "related": [],
-   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there.",
-   "why": "",
-   "topics": [
-    "Infrastructure",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s3cec60e80b": {
-   "id": "s3cec60e80b",
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-16T15:34:04+00:00",
-   "description": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-   "related": [],
-   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-   "why": "",
-   "topics": [
-    "Safety",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s07a97e6e0c": {
-   "id": "s07a97e6e0c",
-   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-16T15:54:58+00:00",
-   "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-   "related": [],
-   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-   "why": "",
-   "topics": [
-    "Funding"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s15a807b926": {
-   "id": "s15a807b926",
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-16T15:54:59+00:00",
-   "description": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 252 # Comments: 67",
-   "related": [],
-   "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 252 # Comments: 67",
-   "why": "",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s23695ecd0b": {
-   "id": "s23695ecd0b",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "source": "Google DeepMind",
-   "category": "AI Labs",
-   "published": "2026-12-16T16:00:35+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sbc9e82c2ed": {
-   "id": "sbc9e82c2ed",
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "link": "https://www.allstate.com/serviceupdate",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-16T16:22:03+00:00",
-   "description": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 143 # Comments: 76",
-   "related": [],
-   "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 143 # Comments: 76",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s85e46afb51": {
-   "id": "s85e46afb51",
-   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-   "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-16T16:24:50+00:00",
-   "description": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 70 # Comments: 71",
-   "related": [],
-   "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 70 # Comments: 71",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sb58f395e0b": {
-   "id": "sb58f395e0b",
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-16T16:33:19+00:00",
-   "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
-   "related": [],
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and -…",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sdab79a89e4": {
-   "id": "sdab79a89e4",
-   "title": "Trust in Depth at work: Let agents do more, on your terms",
-   "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-16T16:43:51+00:00",
-   "description": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
-   "related": [],
-   "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s7df2261b84": {
-   "id": "s7df2261b84",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-16T17:39:53+00:00",
-   "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "related": [],
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sd46bf1f101": {
-   "id": "sd46bf1f101",
-   "title": "AI undermines decades of research on effective problem solving",
-   "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-16T16:23:17+00:00",
-   "description": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 340 # Comments: 155",
-   "related": [],
-   "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 340 # Comments: 155",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s49db83e253": {
-   "id": "s49db83e253",
-   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-   "link": "https://news.ycombinator.com/item?id=50922488",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-16T17:10:35+00:00",
-   "description": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices. But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians.. I feel no glee at mathematics becoming a product of money, rather than thought. But the internet definitely does. It feels like people don't value an original contribution, or the work required to arrive at an o",
-   "related": [],
-   "summary": "I ask this here, because I see it here so often.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "sc8e5bc1811": {
    "id": "sc8e5bc1811",
    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
@@ -12154,24 +11916,59 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "s49db83e253": {
+   "id": "s49db83e253",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "link": "https://news.ycombinator.com/item?id=50954030",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-18T16:59:32+00:00",
+   "description": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 186 # Comments: 264",
+   "related": [],
+   "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "se6d959b1ae": {
+   "id": "se6d959b1ae",
+   "title": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-19T14:00:00+00:00",
+   "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "related": [],
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
+   "why": "",
+   "topics": [
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s62ac0a4ffa": {
+   "id": "s62ac0a4ffa",
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-19T15:00:00+00:00",
+   "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "related": [],
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai": "s8a02740011",
-  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": "sc871c7e258",
-  "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": "s754c963748",
-  "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement": "s3cec60e80b",
-  "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": "sc871c7e258",
-  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise": "s07a97e6e0c",
-  "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16": "s15a807b926",
-  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": "s23695ecd0b",
-  "https://www.allstate.com/serviceupdate": "sbc9e82c2ed",
-  "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html": "s85e46afb51",
-  "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": "sb58f395e0b",
-  "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms": "sdab79a89e4",
-  "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement": "s7df2261b84",
-  "https://www.fast.ai/posts/2026-12-09-problem-finding": "sd46bf1f101",
-  "https://news.ycombinator.com/item": "s49db83e253",
   "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months": "sc8e5bc1811",
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": "s2d5e129190",
   "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": "sea7daf6e72",
@@ -12843,6 +12640,9 @@
   "https://huggingface.co/blog/qwen4-harness-adapters": "s2bce7c1a02",
   "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": "s51ece29d8d",
   "https://www.anthropic.com/news/expanding-safeguards-ai-research": "s1e81f7a864",
-  "https://www.theverge.com/tech/1059462/best-things-installer-2026": "s628588c4c4"
+  "https://www.theverge.com/tech/1059462/best-things-installer-2026": "s628588c4c4",
+  "https://news.ycombinator.com/item": "s49db83e253",
+  "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": "se6d959b1ae",
+  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": "s62ac0a4ffa"
  }
 }

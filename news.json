@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-19T13:17:28.826165+00:00",
+ "updated": "2026-12-19T17:43:16.993977+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s62ac0a4ffa",
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge",
+   "published": "2026-12-19T15:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents"
+   ],
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "se6d959b1ae",
+   "title": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge",
+   "published": "2026-12-19T14:00:00+00:00",
+   "topics": [
+    "Developer tools",
+    "Products"
+   ],
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s628588c4c4",
    "title": "Our favorite Installer things of 2026",
@@ -59,7 +89,7 @@
    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sd1cc674af6",
@@ -74,7 +104,7 @@
    "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sd2f963af8d",
@@ -208,6 +238,20 @@
     "Products"
    ],
    "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s49db83e253",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "link": "https://news.ycombinator.com/item?id=50954030",
+   "source": "Hacker News",
+   "published": "2026-12-18T16:59:32+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.",
    "why": "",
    "related": [],
    "top": false
@@ -10580,215 +10624,6 @@
     "Developer tools"
    ],
    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s7df2261b84",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T17:39:53+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s49db83e253",
-   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-   "link": "https://news.ycombinator.com/item?id=50922488",
-   "source": "Hacker News",
-   "published": "2026-12-16T17:10:35+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "I ask this here, because I see it here so often.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sdab79a89e4",
-   "title": "Trust in Depth at work: Let agents do more, on your terms",
-   "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-16T16:43:51+00:00",
-   "topics": [
-    "Agents",
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sb58f395e0b",
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "source": "The Verge",
-   "published": "2026-12-16T16:33:19+00:00",
-   "topics": [
-    "Agents",
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and -…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s85e46afb51",
-   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-   "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-   "source": "Hacker News",
-   "published": "2026-12-16T16:24:50+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 70 # Comments: 71",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd46bf1f101",
-   "title": "AI undermines decades of research on effective problem solving",
-   "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "source": "Hacker News",
-   "published": "2026-12-16T16:23:17+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 340 # Comments: 155",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sbc9e82c2ed",
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "link": "https://www.allstate.com/serviceupdate",
-   "source": "Hacker News",
-   "published": "2026-12-16T16:22:03+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 143 # Comments: 76",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s23695ecd0b",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "source": "Google DeepMind",
-   "published": "2026-12-16T16:00:35+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s15a807b926",
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "source": "Hacker News",
-   "published": "2026-12-16T15:54:59+00:00",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 252 # Comments: 67",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s07a97e6e0c",
-   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T15:54:58+00:00",
-   "topics": [
-    "Funding"
-   ],
-   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s3cec60e80b",
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T15:34:04+00:00",
-   "topics": [
-    "Safety",
-    "Products"
-   ],
-   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc871c7e258",
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T14:00:00+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Adobe's new setting will turn off features like Generative Fill.",
-   "why": "",
-   "related": [
-    {
-     "source": "The Verge",
-     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-    }
-   ],
-   "top": false
-  },
-  {
-   "id": "s754c963748",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "source": "MIT Tech Review",
-   "published": "2026-12-16T14:00:00+00:00",
-   "topics": [
-    "Infrastructure",
-    "Products"
-   ],
-   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s8a02740011",
-   "title": "Modernizing enterprise infrastructure for AI",
-   "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "source": "MIT Tech Review",
-   "published": "2026-12-16T13:30:00+00:00",
-   "topics": [
-    "Infrastructure",
-    "Developer tools",
-    "Products"
-   ],
-   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT.",
    "why": "",
    "related": [],
    "top": false

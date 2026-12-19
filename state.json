@@ -1,108 +1,5 @@
 {
  "stories": {
-  "sec96568345": {
-   "id": "sec96568345",
-   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-16T11:02:32+00:00",
-   "description": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 546 # Comments: 329",
-   "related": [],
-   "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 546 # Comments: 329",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s91d0dd82b0": {
-   "id": "s91d0dd82b0",
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-16T12:00:00+00:00",
-   "description": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
-   "related": [],
-   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee.",
-   "why": "",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s19e31c1d63": {
-   "id": "s19e31c1d63",
-   "title": "Hugging Face Memo Series",
-   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-16T12:20:44+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Funding",
-    "Open source"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s3e457bc640": {
-   "id": "s3e457bc640",
-   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-16T13:00:00+00:00",
-   "description": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
-   "related": [],
-   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Infrastructure",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s50a4dae2f9": {
-   "id": "s50a4dae2f9",
-   "title": "Making data security an advantage in the AI era",
-   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-16T13:00:00+00:00",
-   "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-   "related": [],
-   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Safety"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc08d0e268c": {
-   "id": "sc08d0e268c",
-   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-16T13:13:06+00:00",
-   "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-   "related": [],
-   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a…",
-   "why": "",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Safety"
-   ],
-   "summary_by": "heuristic"
-  },
   "s8a02740011": {
    "id": "s8a02740011",
    "title": "Modernizing enterprise infrastructure for AI",
@@ -12240,15 +12137,26 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "s628588c4c4": {
+   "id": "s628588c4c4",
+   "title": "Our favorite Installer things of 2026",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-19T13:00:00+00:00",
+   "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+   "related": [],
+   "summary": "Hi, friends!",
+   "why": "",
+   "topics": [
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": "sec96568345",
-  "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism": "s91d0dd82b0",
-  "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": "s19e31c1d63",
-  "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on": "s3e457bc640",
-  "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era": "s50a4dae2f9",
-  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": "sc08d0e268c",
   "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai": "s8a02740011",
   "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": "sc871c7e258",
   "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": "s754c963748",
@@ -12934,6 +12842,7 @@
   "https://openai.com/index/faster-inference-with-etched": "sd89c0cd582",
   "https://huggingface.co/blog/qwen4-harness-adapters": "s2bce7c1a02",
   "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": "s51ece29d8d",
-  "https://www.anthropic.com/news/expanding-safeguards-ai-research": "s1e81f7a864"
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research": "s1e81f7a864",
+  "https://www.theverge.com/tech/1059462/best-things-installer-2026": "s628588c4c4"
  }
 }

@@ -17268,6 +17268,91 @@
     "Safety"
    ],
    "summary_by": "heuristic"
+  },
+  "s7df8069ab8": {
+   "id": "s7df8069ab8",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T22:19:44+00:00",
+   "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "related": [],
+   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd2f963af8d": {
+   "id": "sd2f963af8d",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-18T22:37:33+00:00",
+   "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+   "related": [],
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
+   "why": "",
+   "topics": [
+    "Funding",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd1cc674af6": {
+   "id": "sd1cc674af6",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-12-18T22:55:08+00:00",
+   "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+   "related": [],
+   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+   "why": "",
+   "topics": [
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s2fe628f83e": {
+   "id": "s2fe628f83e",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-18T23:04:08+00:00",
+   "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+   "related": [],
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Infrastructure",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s5d21ce2fab": {
+   "id": "s5d21ce2fab",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-18T23:43:27+00:00",
+   "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "related": [],
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
@@ -18241,6 +18326,11 @@
   "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations": "sf297deb1ca",
   "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock": "se8a3a402c6",
   "https://twitter.com/neelnanda5/status/2134011578966216936": "s1a517cb7c1",
-  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration": "s3b71120326"
+  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration": "s3b71120326",
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension": "s7df8069ab8",
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "sd2f963af8d",
+  "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data": "sd1cc674af6",
+  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "s2fe628f83e",
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse": "s5d21ce2fab"
  }
 }

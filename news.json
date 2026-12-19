@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-19T17:43:16.993977+00:00",
+ "updated": "2026-12-19T21:24:26.501669+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sdb38421563",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch",
+   "published": "2026-12-19T20:43:28+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sa0810aa18a",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "source": "TechCrunch",
+   "published": "2026-12-19T20:05:57+00:00",
+   "topics": [
+    "Safety",
+    "Products"
+   ],
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s62ac0a4ffa",
    "title": "The year AI got better, and the backlash got worse",
@@ -59,7 +88,7 @@
    "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 339 # Comments: 294",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s5d21ce2fab",
@@ -73,7 +102,7 @@
    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s2fe628f83e",
@@ -10471,159 +10500,6 @@
     "Products"
    ],
    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s57e55e4fa5",
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T20:48:54+00:00",
-   "topics": [
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s85874d110f",
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T20:40:00+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s57752613ef",
-   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-16T20:36:31+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6dc25e78a9",
-   "title": "You have to be disagreeable to use AI well",
-   "link": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-   "source": "Hacker News",
-   "published": "2026-12-16T20:28:57+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50925606 Points: 57 # Comments: 15",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s057414f2b5",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "source": "Google DeepMind",
-   "published": "2026-12-16T20:03:38+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s691e64a24b",
-   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-16T19:53:32+00:00",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ],
-   "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s21428610be",
-   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T19:13:34+00:00",
-   "topics": [
-    "Agents",
-    "Funding",
-    "Safety"
-   ],
-   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sea7daf6e72",
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "source": "The Verge",
-   "published": "2026-12-16T18:30:00+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
-   "why": "",
-   "related": [
-    {
-     "source": "TechCrunch",
-     "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-    }
-   ],
-   "top": false
-  },
-  {
-   "id": "s2d5e129190",
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "source": "The Verge",
-   "published": "2026-12-16T18:20:59+00:00",
-   "topics": [
-    "Regulation",
-    "Products"
-   ],
-   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc8e5bc1811",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T18:00:00+00:00",
-   "topics": [
-    "Agents",
-    "Funding",
-    "Developer tools"
-   ],
-   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
    "why": "",
    "related": [],
    "top": false

@@ -1,206 +1,5 @@
 {
  "stories": {
-  "s460b149b75": {
-   "id": "s460b149b75",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T18:29:37+00:00",
-   "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "related": [],
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Open source"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf9d7feb4f4": {
-   "id": "sf9d7feb4f4",
-   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-   "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-17T18:31:34+00:00",
-   "description": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-   "related": [],
-   "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s314173d4f3": {
-   "id": "s314173d4f3",
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-17T18:53:08+00:00",
-   "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
-   "related": [],
-   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…",
-   "why": "",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s826ff95d40": {
-   "id": "s826ff95d40",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-17T19:24:18+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Open source"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s4c1ecd2700": {
-   "id": "s4c1ecd2700",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T19:30:32+00:00",
-   "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-   "related": [],
-   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty…",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Developer tools",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc235c5e15c": {
-   "id": "sc235c5e15c",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T19:55:41+00:00",
-   "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "related": [],
-   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "why": "",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf5bb7c120a": {
-   "id": "sf5bb7c120a",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T20:52:29+00:00",
-   "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "related": [],
-   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "why": "",
-   "topics": [
-    "Safety"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s309c84e12d": {
-   "id": "s309c84e12d",
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T20:58:38+00:00",
-   "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-   "related": [],
-   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Developer tools",
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf17cd330eb": {
-   "id": "sf17cd330eb",
-   "title": "Build and refine dashboards through conversation in AWS Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-17T21:02:54+00:00",
-   "description": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
-   "related": [],
-   "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s1501d45881": {
-   "id": "s1501d45881",
-   "title": "AI companies said the quiet part out loud",
-   "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-17T21:33:07+00:00",
-   "description": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 92 # Comments: 77",
-   "related": [],
-   "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 92 # Comments: 77",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "scdc41b42f5": {
-   "id": "scdc41b42f5",
-   "title": "Congress found a guy they’re madder at than Jensen Huang",
-   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-17T21:56:23+00:00",
-   "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
-   "related": [],
-   "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy.",
-   "why": "",
-   "topics": [
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s65e6816bf0": {
-   "id": "s65e6816bf0",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T22:16:36+00:00",
-   "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "related": [],
-   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
   "s59f1bf3e6f": {
    "id": "s59f1bf3e6f",
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -6267,21 +6066,42 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "sbf6839663c": {
+   "id": "sbf6839663c",
+   "title": "US Senate passes new chip export controls",
+   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-20T21:05:06+00:00",
+   "description": "The House could take up the bill on Monday.",
+   "related": [],
+   "summary": "The House could take up the bill on Monday.",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sbb3ff95e94": {
+   "id": "sbb3ff95e94",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-20T21:48:42+00:00",
+   "description": "\"If it replaces human creativity, then there's a problem.\"",
+   "related": [],
+   "summary": "\"If it replaces human creativity, then there's a problem.\"",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models": "s460b149b75",
-  "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2": "sf9d7feb4f4",
-  "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": "s314173d4f3",
-  "https://huggingface.co/blog/allenai/molmo3-vllm": "s826ff95d40",
-  "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it": "s4c1ecd2700",
-  "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china": "sc235c5e15c",
-  "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang": "sf5bb7c120a",
-  "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident": "s309c84e12d",
-  "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick": "sf17cd330eb",
-  "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud": "s1501d45881",
-  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "scdc41b42f5",
-  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says": "s65e6816bf0",
   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "s59f1bf3e6f",
   "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite": "sc58dc2e61b",
   "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it": "s34127d6aef",
@@ -6622,6 +6442,8 @@
   "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "sc42d354102",
   "https://publicseminar.org/2026/12/archives-in-the-age-of-ai": "s08370e2544",
   "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld": "s42f62d9a91",
-  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": "sca4e492657"
+  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": "sca4e492657",
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": "sbf6839663c",
+  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": "sbb3ff95e94"
  }
 }

@@ -1,342 +1,5 @@
 {
  "stories": {
-  "sbeea060f09": {
-   "id": "sbeea060f09",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-17T13:30:00+00:00",
-   "description": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
-   "related": [],
-   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc4b0537d73": {
-   "id": "sc4b0537d73",
-   "title": "What artists taught us about creative tools in 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "source": "Google AI",
-   "category": "AI Labs",
-   "published": "2026-12-17T14:00:00+00:00",
-   "description": "Scrolling collage of various artistic works",
-   "related": [],
-   "summary": "Scrolling collage of various artistic works",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s37aec233da": {
-   "id": "s37aec233da",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T14:30:22+00:00",
-   "description": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-   "related": [],
-   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s0fefa54199": {
-   "id": "s0fefa54199",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-17T15:00:00+00:00",
-   "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-   "related": [],
-   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal.",
-   "why": "",
-   "topics": [
-    "Developer tools",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sdd7959584f": {
-   "id": "sdd7959584f",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T15:21:16+00:00",
-   "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-   "related": [],
-   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-   "why": "",
-   "topics": [
-    "Safety",
-    "Research"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s8cf416be3e": {
-   "id": "s8cf416be3e",
-   "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-   "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-17T16:02:12+00:00",
-   "description": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
-   "related": [],
-   "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "se875584a2c": {
-   "id": "se875584a2c",
-   "title": "Where to split large models across GPU nodes, Part 2: Inference",
-   "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-17T16:07:06+00:00",
-   "description": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
-   "related": [],
-   "summary": "Serving a large model across GPU nodes exposes the network on every token.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s7379159793": {
-   "id": "s7379159793",
-   "title": "Global post-election report",
-   "link": "https://openai.com/index/global-post-election-report",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-17T17:00:00+00:00",
-   "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-   "related": [],
-   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Safety"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s224080d562": {
-   "id": "s224080d562",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "source": "Google AI",
-   "category": "AI Labs",
-   "published": "2026-12-17T17:00:00+00:00",
-   "description": "EmbeddingGemma for Biomedicine",
-   "related": [],
-   "summary": "EmbeddingGemma for Biomedicine",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s5004236b28": {
-   "id": "s5004236b28",
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "source": "Google AI",
-   "category": "AI Labs",
-   "published": "2026-12-17T17:00:00+00:00",
-   "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-   "related": [],
-   "summary": "The new Google Finance app is now on iOS.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc2e6e3b30e": {
-   "id": "sc2e6e3b30e",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T17:00:00+00:00",
-   "description": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "related": [],
-   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s1112027d59": {
-   "id": "s1112027d59",
-   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-   "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "source": "NVIDIA",
-   "category": "AI Labs",
-   "published": "2026-12-17T17:00:35+00:00",
-   "description": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-   "related": [],
-   "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s8a35124681": {
-   "id": "s8a35124681",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T17:42:57+00:00",
-   "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-   "related": [],
-   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf4110be563": {
-   "id": "sf4110be563",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-17T17:52:43+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Open source",
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sb7179f5afc": {
-   "id": "sb7179f5afc",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T18:00:08+00:00",
-   "description": "Claude can also now live translate a conversation with another person",
-   "related": [],
-   "summary": "Claude can also now live translate a conversation with another person",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s6c5f962414": {
-   "id": "s6c5f962414",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T18:00:31+00:00",
-   "description": "The same model powering Muse's voice interactions is now available to developers.",
-   "related": [],
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc8e41075ba": {
-   "id": "sc8e41075ba",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T18:09:35+00:00",
-   "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "related": [],
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sbd3f7bc849": {
-   "id": "sbd3f7bc849",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-17T18:12:25+00:00",
-   "description": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-   "related": [],
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s513b8a967f": {
-   "id": "s513b8a967f",
-   "title": "How operations teams use AWS Quick to achieve operational excellence",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-17T18:12:48+00:00",
-   "description": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
-   "related": [],
-   "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer.",
-   "why": "",
-   "topics": [
-    "Agents"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s4412a47eb9": {
-   "id": "s4412a47eb9",
-   "title": "If AI takes all the jobs, what will people do all day?",
-   "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-17T13:40:46+00:00",
-   "description": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 93 # Comments: 243",
-   "related": [],
-   "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 93 # Comments: 243",
-   "why": "",
-   "topics": [
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
   "s460b149b75": {
    "id": "s460b149b75",
    "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -6556,30 +6219,57 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "s08370e2544": {
+   "id": "s08370e2544",
+   "title": "Can Archives Remain Open in the Age of AI?",
+   "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-20T07:51:46+00:00",
+   "description": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 57 # Comments: 20",
+   "related": [],
+   "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 57 # Comments: 20",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s42f62d9a91": {
+   "id": "s42f62d9a91",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-20T16:10:00+00:00",
+   "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "related": [],
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sca4e492657": {
+   "id": "sca4e492657",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-20T17:26:34+00:00",
+   "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "related": [],
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": "sbeea060f09",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": "sc4b0537d73",
-  "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": "s37aec233da",
-  "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": "s0fefa54199",
-  "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing": "sdd7959584f",
-  "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer": "s8cf416be3e",
-  "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference": "se875584a2c",
-  "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training": "se875584a2c",
-  "https://openai.com/index/global-post-election-report": "s7379159793",
-  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": "s224080d562",
-  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app": "s5004236b28",
-  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation": "sc2e6e3b30e",
-  "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": "s1112027d59",
-  "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year": "s8a35124681",
-  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": "sf4110be563",
-  "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice": "sb7179f5afc",
-  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app": "s6c5f962414",
-  "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps": "sc8e41075ba",
-  "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": "sbd3f7bc849",
-  "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence": "s513b8a967f",
-  "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day": "s4412a47eb9",
   "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models": "s460b149b75",
   "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2": "sf9d7feb4f4",
   "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": "s314173d4f3",
@@ -6929,6 +6619,9 @@
   "https://www.manifold.security/blog/chicane-open-source-web-decoy": "s53b45cb5c6",
   "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19": "sabc4d7a455",
   "https://dumpclaude.com": "se9d17ccd3e",
-  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "sc42d354102"
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "sc42d354102",
+  "https://publicseminar.org/2026/12/archives-in-the-age-of-ai": "s08370e2544",
+  "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld": "s42f62d9a91",
+  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": "sca4e492657"
  }
 }

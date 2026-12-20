@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T21:24:26.501669+00:00",
+ "updated": "2026-12-20T01:02:06.310085+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "se9d17ccd3e",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "link": "https://dumpclaude.com/",
+   "source": "Hacker News",
+   "published": "2026-12-19T21:29:21+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 208 # Comments: 45",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sdb38421563",
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -32,6 +46,35 @@
    "top": true
   },
   {
+   "id": "sabc4d7a455",
+   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+   "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "source": "Hacker News",
+   "published": "2026-12-19T20:04:52+00:00",
+   "topics": [
+    "Developer tools",
+    "Enterprise"
+   ],
+   "summary": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 52…",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s53b45cb5c6",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "source": "Hacker News",
+   "published": "2026-12-19T17:41:33+00:00",
+   "topics": [
+    "Open source"
+   ],
+   "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 65 # Comments: 8",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
    "id": "s62ac0a4ffa",
    "title": "The year AI got better, and the backlash got worse",
    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -44,7 +87,7 @@
    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "se6d959b1ae",
@@ -59,7 +102,7 @@
    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s628588c4c4",
@@ -74,7 +117,7 @@
    "summary": "Hi, friends!",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s1e81f7a864",
@@ -10422,84 +10465,6 @@
     "Enterprise"
    ],
    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s3bf7f4bcff",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "link": "https://openai.com/business/customer-stories/perfectted",
-   "source": "OpenAI",
-   "published": "2026-12-17T00:00:00+00:00",
-   "topics": [
-    "Models",
-    "Agents",
-    "Developer tools"
-   ],
-   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s2521eacaea",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "source": "Hugging Face",
-   "published": "2026-12-17T00:00:00+00:00",
-   "topics": [
-    "Open source",
-    "Funding",
-    "Products"
-   ],
-   "summary": "",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s824bc94222",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face",
-   "published": "2026-12-17T00:00:00+00:00",
-   "topics": [
-    "Open source"
-   ],
-   "summary": "",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "seb0a3fbf4a",
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "link": "https://wisdomtable.ai/",
-   "source": "Hacker News",
-   "published": "2026-12-16T23:02:25+00:00",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary": "Hi HN.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s0e555d8606",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "source": "TechCrunch",
-   "published": "2026-12-16T22:01:11+00:00",
-   "topics": [
-    "Models",
-    "Research",
-    "Products"
-   ],
-   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
    "why": "",
    "related": [],
    "top": false

@@ -1,23 +1,5 @@
 {
  "stories": {
-  "s0e555d8606": {
-   "id": "s0e555d8606",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-16T22:01:11+00:00",
-   "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "related": [],
-   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Research",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s19ec5b8992": {
    "id": "s19ec5b8992",
    "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
@@ -11518,76 +11500,6 @@
    ],
    "summary_by": "heuristic"
   },
-  "seb0a3fbf4a": {
-   "id": "seb0a3fbf4a",
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "link": "https://wisdomtable.ai/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-16T23:02:25+00:00",
-   "description": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you. The replies are imagined by AI from each person's real teachings and way",
-   "related": [],
-   "summary": "Hi HN.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s3bf7f4bcff": {
-   "id": "s3bf7f4bcff",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "link": "https://openai.com/business/customer-stories/perfectted",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-17T00:00:00+00:00",
-   "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "related": [],
-   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s2521eacaea": {
-   "id": "s2521eacaea",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-17T00:00:00+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Open source",
-    "Funding",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s824bc94222": {
-   "id": "s824bc94222",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-17T00:00:00+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Open source"
-   ],
-   "summary_by": "heuristic"
-  },
   "s05d1211086": {
    "id": "s05d1211086",
    "title": "How Higgsfield built a fast-growing business around AI video",
@@ -11825,10 +11737,58 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "s53b45cb5c6": {
+   "id": "s53b45cb5c6",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-19T17:41:33+00:00",
+   "description": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 65 # Comments: 8",
+   "related": [],
+   "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 65 # Comments: 8",
+   "why": "",
+   "topics": [
+    "Open source"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sabc4d7a455": {
+   "id": "sabc4d7a455",
+   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+   "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-19T20:04:52+00:00",
+   "description": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 52 # Comments: 11",
+   "related": [],
+   "summary": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 52…",
+   "why": "",
+   "topics": [
+    "Developer tools",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "se9d17ccd3e": {
+   "id": "se9d17ccd3e",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "link": "https://dumpclaude.com/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-19T21:29:21+00:00",
+   "description": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 208 # Comments: 45",
+   "related": [],
+   "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 208 # Comments: 45",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model": "s0e555d8606",
   "https://arxiv.org/abs/2612.25152": "s19ec5b8992",
   "https://arxiv.org/abs/2612.25160": "s266c645396",
   "https://arxiv.org/abs/2612.25177": "se617365201",
@@ -12476,10 +12436,6 @@
   "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data": "sd1cc674af6",
   "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "s2fe628f83e",
   "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse": "s5d21ce2fab",
-  "https://wisdomtable.ai": "seb0a3fbf4a",
-  "https://openai.com/business/customer-stories/perfectted": "s3bf7f4bcff",
-  "https://huggingface.co/blog/mapping-evaluation-ecosystem": "s2521eacaea",
-  "https://huggingface.co/blog/smolswarm": "s824bc94222",
   "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video": "s05d1211086",
   "https://openai.com/business/customer-stories/abundance-wealth-counselors": "s82e2ef08ec",
   "https://openai.com/business/customer-stories/qodo": "sd0c14dbf5a",
@@ -12493,6 +12449,9 @@
   "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": "se6d959b1ae",
   "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": "s62ac0a4ffa",
   "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors": "sa0810aa18a",
-  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": "sdb38421563"
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": "sdb38421563",
+  "https://www.manifold.security/blog/chicane-open-source-web-decoy": "s53b45cb5c6",
+  "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19": "sabc4d7a455",
+  "https://dumpclaude.com": "se9d17ccd3e"
  }
 }

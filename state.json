@@ -1,21 +1,5 @@
 {
  "stories": {
-  "s7cd4eaa9f5": {
-   "id": "s7cd4eaa9f5",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-17T09:40:09+00:00",
-   "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-   "related": [],
-   "summary": "It’s been a crazy year for AI.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "sbeea060f09": {
    "id": "sbeea060f09",
    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
@@ -6555,10 +6539,26 @@
     "Models"
    ],
    "summary_by": "heuristic"
+  },
+  "sc42d354102": {
+   "id": "sc42d354102",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-20T11:59:15+00:00",
+   "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "related": [],
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+   "why": "",
+   "topics": [
+    "Funding",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026": "s7cd4eaa9f5",
   "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": "sbeea060f09",
   "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": "sc4b0537d73",
   "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": "s37aec233da",
@@ -6928,6 +6928,7 @@
   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": "sdb38421563",
   "https://www.manifold.security/blog/chicane-open-source-web-decoy": "s53b45cb5c6",
   "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19": "sabc4d7a455",
-  "https://dumpclaude.com": "se9d17ccd3e"
+  "https://dumpclaude.com": "se9d17ccd3e",
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "sc42d354102"
  }
 }

@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-20T06:26:46.113486+00:00",
+ "updated": "2026-12-20T13:26:37.396616+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sc42d354102",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "The Verge",
+   "published": "2026-12-20T11:59:15+00:00",
+   "topics": [
+    "Funding",
+    "Developer tools"
+   ],
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "se9d17ccd3e",
    "title": "Cancel Claude and Keep AI Research Open",
@@ -72,7 +87,7 @@
    "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 65 # Comments: 8",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s62ac0a4ffa",
@@ -5802,20 +5817,6 @@
     "Enterprise"
    ],
    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s7cd4eaa9f5",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "source": "MIT Tech Review",
-   "published": "2026-12-17T09:40:09+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "It’s been a crazy year for AI.",
    "why": "",
    "related": [],
    "top": false

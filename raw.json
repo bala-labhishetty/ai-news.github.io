@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-20T06:26:29.955504+00:00",
+ "updated": "2026-12-20T13:26:14.022600+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-20T11:59:15+00:00",
+   "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]"
+  },
   {
    "title": "Cancel Claude and Keep AI Research Open",
    "link": "https://dumpclaude.com/",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-19T21:29:21+00:00",
-   "description": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 252 # Comments: 59"
+   "description": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 265 # Comments: 63"
   },
   {
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -32,7 +40,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-19T20:04:52+00:00",
-   "description": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 64 # Comments: 22"
+   "description": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 68 # Comments: 25"
   },
   {
    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
@@ -40,7 +48,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-19T17:41:33+00:00",
-   "description": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 79 # Comments: 8"
+   "description": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 83 # Comments: 9"
   },
   {
    "title": "The year AI got better, and the backlash got worse",
@@ -72,7 +80,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-19T01:45:19+00:00",
-   "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 770 # Comments: 792"
+   "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 786 # Comments: 800"
   },
   {
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -128,7 +136,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-18T20:30:37+00:00",
-   "description": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 159 # Comments: 250"
+   "description": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 160 # Comments: 251"
   },
   {
    "title": "Introducing GLM 5.4 on Amazon Bedrock",
@@ -176,7 +184,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-18T16:59:32+00:00",
-   "description": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 195 # Comments: 269"
+   "description": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 197 # Comments: 271"
   },
   {
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -224,7 +232,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-18T08:44:07+00:00",
-   "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 545 # Comments: 191"
+   "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 546 # Comments: 194"
   },
   {
    "title": "How we built Intelligent UI in ChatGPT",
@@ -419,14 +427,6 @@
    "description": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language."
   },
   {
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-17T18:12:25+00:00",
-   "description": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]"
-  },
-  {
    "title": "Lovable now lets you vibe-code native iOS and Android apps",
    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "source": "TechCrunch",
@@ -552,7 +552,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-17T13:40:46+00:00",
-   "description": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 181 # Comments: 515"
+   "description": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 182 # Comments: 518"
   },
   {
    "title": "These 10 charts show what changed in AI in 2026",
@@ -648,7 +648,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-16T16:23:17+00:00",
-   "description": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 630 # Comments: 271"
+   "description": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 631 # Comments: 271"
   },
   {
    "title": "Allstate has been attacked almost continuously by AI tools",
@@ -712,7 +712,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-16T11:02:32+00:00",
-   "description": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 350"
+   "description": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 577 # Comments: 354"
   },
   {
    "title": "AI attack tools are making margin calls on tech debt",

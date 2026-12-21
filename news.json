@@ -1,7 +1,332 @@
 {
- "updated": "2026-12-21T09:02:39.796183+00:00",
+ "updated": "2026-12-21T19:03:50.171675+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sfd5314a234",
+   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-21T19:01:49+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sfa2c2fbdf2",
+   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+   "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-21T19:00:09+00:00",
+   "topics": [
+    "Regulation",
+    "Developer tools",
+    "Enterprise"
+   ],
+   "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s60c0e7ed2f",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge",
+   "published": "2026-12-21T19:00:00+00:00",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s621fffd28b",
+   "title": "Cyber security LLM training and long-context inference at TrendAI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-21T18:57:41+00:00",
+   "topics": [
+    "Models",
+    "Infrastructure"
+   ],
+   "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25…",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s4b502bee87",
+   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+   "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-21T18:55:13+00:00",
+   "topics": [
+    "Open source",
+    "Infrastructure",
+    "Products"
+   ],
+   "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s054103a344",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T18:13:37+00:00",
+   "topics": [
+    "Safety",
+    "Developer tools"
+   ],
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6576477da3",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "published": "2026-12-21T18:12:39+00:00",
+   "topics": [
+    "Open source"
+   ],
+   "summary": "",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s4c66e0b85e",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T18:05:35+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s5c9f69a453",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T17:42:29+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd7185ea5b9",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "published": "2026-12-21T17:08:49+00:00",
+   "topics": [
+    "Open source",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s20c8fe844b",
+   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T17:00:00+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s493362d807",
+   "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+   "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+   "source": "Hacker News",
+   "published": "2026-12-21T16:49:21+00:00",
+   "topics": [
+    "Models",
+    "Research"
+   ],
+   "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s83ded02c4e",
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T16:42:11+00:00",
+   "topics": [
+    "Agents",
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6f66ab28bc",
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "source": "The Verge",
+   "published": "2026-12-21T15:00:00+00:00",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary": "This interview has been lightly edited by length and clarity.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s239a2d3d90",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T14:52:36+00:00",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sbc70442d24",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T14:34:10+00:00",
+   "topics": [
+    "Models",
+    "Research"
+   ],
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s6c6bf9729b",
+   "title": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "published": "2026-12-21T14:00:00+00:00",
+   "topics": [
+    "Research"
+   ],
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s130099018c",
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge",
+   "published": "2026-12-21T14:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s590a5bff97",
+   "title": "When we look at AI all we see is ourselves",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "source": "The Verge",
+   "published": "2026-12-21T12:00:00+00:00",
+   "topics": [
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sd4ba9351ec",
+   "title": "Epic Games Prohibits AI Models to Train on Their Content",
+   "link": "https://legal.epicgames.com/epicgames/tos/preview",
+   "source": "Hacker News",
+   "published": "2026-12-21T09:38:13+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Article URL: https://legal.epicgames.com/epicgames/tos/preview Comments URL: https://news.ycombinator.com/item?id=50988148 Points: 61 # Comments: 63",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s161319e6b5",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "published": "2026-12-21T06:00:00+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf63c4d8b71",
+   "title": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "published": "2026-12-21T05:44:00+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "s893eb9a437",
    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
@@ -16,7 +341,7 @@
    "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sb8cbc89d03",
@@ -32,7 +357,7 @@
    "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s91b99727eb",
@@ -48,7 +373,7 @@
    "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sa9469c245d",
@@ -64,7 +389,7 @@
    "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sf789244ec6",
@@ -79,7 +404,7 @@
    "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s4aaa4a118c",
@@ -5161,156 +5486,6 @@
     "Products"
    ],
    "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sf297deb1ca",
-   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-   "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-18T18:44:55+00:00",
-   "topics": [
-    "Regulation",
-    "Infrastructure",
-    "Products"
-   ],
-   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s892b550766",
-   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-18T18:17:12+00:00",
-   "topics": [
-    "Agents",
-    "Funding",
-    "Infrastructure"
-   ],
-   "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s056f282c45",
-   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-   "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-   "source": "Hacker News",
-   "published": "2026-12-18T18:16:57+00:00",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 72 # Comments: 38",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s0d7711ded4",
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "source": "Ars Technica",
-   "published": "2026-12-18T17:23:52+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s49db83e253",
-   "title": "Ask HN: What is the point of LICENCE in the AI age?",
-   "link": "https://news.ycombinator.com/item?id=50954030",
-   "source": "Hacker News",
-   "published": "2026-12-18T16:59:32+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd714817ae2",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source": "TechCrunch",
-   "published": "2026-12-18T16:00:00+00:00",
-   "topics": [
-    "Models",
-    "Developer tools",
-    "Products"
-   ],
-   "summary": "The feature is powered by a new model called GPT-Live-1.2",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6bce76f242",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "source": "Google AI",
-   "published": "2026-12-18T16:00:00+00:00",
-   "topics": [
-    "Models",
-    "Agents"
-   ],
-   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s2d01740fb7",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "source": "The Verge",
-   "published": "2026-12-18T13:00:03+00:00",
-   "topics": [
-    "Models",
-    "Agents"
-   ],
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s7937d54a3b",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "source": "OpenAI",
-   "published": "2026-12-18T11:30:00+00:00",
-   "topics": [
-    "Agents",
-    "Research",
-    "Developer tools"
-   ],
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "se9aa80ce53",
-   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-   "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-   "source": "Hacker News",
-   "published": "2026-12-18T09:50:47+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 65 # Comments: 35",
    "why": "",
    "related": [],
    "top": false

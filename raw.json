@@ -1,7 +1,183 @@
 {
- "updated": "2026-12-21T08:59:59.417050+00:00",
+ "updated": "2026-12-21T19:03:19.598070+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-21T19:01:49+00:00",
+   "description": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here."
+  },
+  {
+   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+   "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-21T19:00:09+00:00",
+   "description": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale."
+  },
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-21T19:00:00+00:00",
+   "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]"
+  },
+  {
+   "title": "Cyber security LLM training and long-context inference at TrendAI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-21T18:57:41+00:00",
+   "description": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task."
+  },
+  {
+   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+   "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-21T18:55:13+00:00",
+   "description": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time."
+  },
+  {
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T18:13:37+00:00",
+   "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-21T18:12:39+00:00",
+   "description": ""
+  },
+  {
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T18:05:35+00:00",
+   "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+  },
+  {
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T17:42:29+00:00",
+   "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "category": "Open Source",
+   "published": "2026-12-21T17:08:49+00:00",
+   "description": ""
+  },
+  {
+   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T17:00:00+00:00",
+   "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system."
+  },
+  {
+   "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+   "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T16:49:21+00:00",
+   "description": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 53 # Comments: 63"
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T16:42:11+00:00",
+   "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+  },
+  {
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-21T15:00:00+00:00",
+   "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]"
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T14:52:36+00:00",
+   "description": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+  },
+  {
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T14:34:10+00:00",
+   "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-21T14:00:00+00:00",
+   "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-21T14:00:00+00:00",
+   "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]"
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-21T12:00:00+00:00",
+   "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]"
+  },
+  {
+   "title": "Epic Games Prohibits AI Models to Train on Their Content",
+   "link": "https://legal.epicgames.com/epicgames/tos/preview",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T09:38:13+00:00",
+   "description": "Article URL: https://legal.epicgames.com/epicgames/tos/preview Comments URL: https://news.ycombinator.com/item?id=50988148 Points: 61 # Comments: 63"
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-21T06:00:00+00:00",
+   "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+  },
+  {
+   "title": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-21T05:44:00+00:00",
+   "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+  },
   {
    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
    "link": "https://arxiv.org/abs/2612.29581",
@@ -2225,182 +2401,6 @@
    "category": "Research",
    "published": "2026-12-21T05:00:00+00:00",
    "description": "arXiv:2608.02365v3 Announce Type: replace Abstract: World Action Models (WAMs) build on pretrained video models, whose representations are grounded in physical dynamics and provide a natural basis for action prediction. Despite this natural foundation, many WAMs still rely on deep, parameter-heavy action-prediction modules that incur high inference latency and may overfit to limited robot demonstrations, restricting their real-world applicability. In this paper, we advocate a world-model-centric principle that concentrates capacity and computation in the video world model, while a lightweight action expert translates the backbone's representations into executable robot actions. We realize this principle through three key choices: Dock of Transformers (DoT) with Lite KV-Fusion to give the s"
-  },
-  {
-   "title": "TokenPrint: A Calibrated Token-Space Fingerprint for Language-Model Provenance",
-   "link": "https://arxiv.org/abs/2608.08139",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2608.08139v2 Announce Type: replace Abstract: Establishing the provenance of a language model, its base checkpoint and possible overlap in training data, is a governance challenge that metadata alone cannot resolve. We introduce TokenPrint, a training-free fingerprint that compares the top-$k$ vocabulary projections of late hidden states on 250 fixed probes using Jaccard overlap of decoded token strings. Calibrated on 32 open-weight models (0.6B--32B) with documented relationships, similarity follows relatedness: 0.67 for instruction-tuned models against their own base, 0.48 for models trained on identical data without shared weights, 0.39 for reasoning distillations against their documented base, and 0.22 for models with no documented relationship. The identical-data signal persists"
-  },
-  {
-   "title": "DashArena: Benchmarking LLMs on Interactive Analytic Dashboard Generation",
-   "link": "https://arxiv.org/abs/2608.10567",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2608.10567v2 Announce Type: replace Abstract: Analytic dashboards combine coordinated views and interactions for data exploration and decision-making. Recent models can generate them from data and natural-language goals, but evaluating their usefulness remains difficult. Dashboard generation is open-ended, and neither static appearance nor successful execution alone captures analytical support and interaction quality. We introduce DashArena, to our knowledge the first benchmark for open-ended, task-grounded generation of interactive analytic dashboards. Its key innovation is to require each system to generate both a dashboard and a replayable interaction trajectory. A browser executor replays the trajectory and turns the system's intended analytical workflow into reproducible visual "
-  },
-  {
-   "title": "MANAS-2: Constrained Reconstruction for EEG Foundation Models",
-   "link": "https://arxiv.org/abs/2609.13717",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.13717v4 Announce Type: replace Abstract: Masked reconstruction is widely used for EEG foundation models, but optimizing reconstruction on low-SNR waveforms does not necessarily produce the most useful latent representation. We introduce MANAS-2, a new EEG foundation model that combines a Raw-Band Hybrid (RBH) masked autoencoder with Constrained Reconstruction (ConRec), a physics-motivated regularizer. RBH jointly reconstructs temporal waveform patches and compact spectral-band targets, while ConRec acts only on the temporal decoder output, penalizing differences in RMS energy between adjacent short windows of the reconstructed waveform. ConRec is intended to shape the encoder by biasing it toward the organization of oscillatory-envelope information. Across seven held-out EEG dat"
-  },
-  {
-   "title": "Compiled Agency: Coding Agents as Game AI Researchers -- from a Roguelike to StarCraft II and Civilization",
-   "link": "https://arxiv.org/abs/2609.18996",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.18996v3 Announce Type: replace Abstract: Coding agents can now work unattended for hours, and that work increasingly includes empirical research: given an objective, an agent formulates hypotheses, runs experiments and iteratively refines a solution. Evaluating such autoresearch is difficult without a controlled and versatile testbed. We introduce Gauntlet, in which an off-the-shelf coding agent develops, in a single open-ended session, a standalone program that plays a game without calling a model (compiled agency). The agent receives a description of the game and an interface to it, but no strategy, no starter program, no evaluation set and no budget; it designs its own experiments and decides when to stop. Gauntlet covers 17 games, from small games played in seconds to comple"
-  },
-  {
-   "title": "Calibrating Teacher--Student Discrepancy for On-Policy Distillation",
-   "link": "https://arxiv.org/abs/2609.21619",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.21619v2 Announce Type: replace Abstract: On-policy distillation (OPD) improves reasoning models by learning the token-level discrepancy between a stronger teacher and an on-policy student. However, this discrepancy does not purely reflect the capability gap between the teacher and the student: it also contains deviations arising from the teacher itself, which are consequently mixed into the observed teacher--student discrepancy and indiscriminately learned by standard OPD during training. This issue is further exacerbated by privileged OPD, where privileged information induces larger teacher-side likelihood shifts, thereby encouraging the student to learn more of the teacher's own deviation. We introduce \\textbf{Calibrated On-Policy Distillation (Cal-OPD)}, which estimates the t"
-  },
-  {
-   "title": "DEEPO: Dual-Entropy Enhanced Policy Optimization for Hallucination in MLLMs",
-   "link": "https://arxiv.org/abs/2609.28570",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.28570v2 Announce Type: replace Abstract: Reinforcement learning (RL) is widely used to sharpen reasoning in multimodal large language models (MLLMs), yet its effect on hallucination is uneven. We trace this to two weak points in the \\emph{correction chain} from reward to parameter update. At the rollout level, hard queries---those with high semantic entropy---frequently produce unanimously wrong sample groups, collapsing the group-relative advantage to zero exactly where hallucination risk is highest. At the optimization level, confident-but-wrong tokens are gradient-invisible: a categorical policy's expected score-gradient norm vanishes as its distribution sharpens, so the predictions that most need correction receive the weakest updates. We propose Dual-Entropy Enhanced Policy"
-  },
-  {
-   "title": "Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents",
-   "link": "https://arxiv.org/abs/2609.30725",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.30725v4 Announce Type: replace Abstract: Although effective, coding agents often incur substantial monetary costs. Their recurring cost-inefficient behaviors remain underexplored. We conduct a systematic study of behavioral cost inefficiencies in coding agents, analyzing 1,200 trajectories from Claude Code and Mini-SWE-Agent across four configurations on SWE-bench Verified. We identify three cost-inefficient behaviors: subsumed retrieval, similar script generation, and test re-execution. We then evaluate three mitigation strategies: structure-aware retrieval, agent-synthesized skills, and developer-designed skills, over 13k trajectories on held-out SWE-bench Verified and Pro tasks. Our main findings are: (1) The three behaviors affect 68.67%--98.00% of coding tasks and account f"
-  },
-  {
-   "title": "Learning to Stop without Learning to Stop: Self-Supervised Confidence Training Improves Reasoning Efficiency",
-   "link": "https://arxiv.org/abs/2609.31619",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.31619v2 Announce Type: replace Abstract: Reasoning models often generate very long reasoning traces, making inference computationally expensive. Existing approaches typically improve efficiency either through inference-time early-stopping mechanisms or by explicitly encouraging shorter reasoning during training, for example through reinforcement learning with length penalties. We show that substantial efficiency gains can instead emerge from a different kind of supervision: \\textit{confidence}. Using a self-supervised procedure, we fine-tune reasoning models to predict their confidence in the answer at intermediate points along their own reasoning trajectories using only 600 training problems. Confidence is used only as a training target: the loss contains no objective for reaso"
-  },
-  {
-   "title": "Expected Reasoning-Step Return Unifies On-Policy Learning from Rewards and Teachers",
-   "link": "https://arxiv.org/abs/2609.32674",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.32674v2 Announce Type: replace Abstract: On-policy reasoning models can learn from task rewards or teacher signals, but these sources differ in form and can favor conflicting updates, leaving unclear which should guide a given reasoning action. We introduce \\textbf{Expected Reasoning-Step Return (ERSR)}, which treats semantic reasoning steps as macro-actions and uses Monte Carlo student-policy rollouts to estimate the expected final task reward of student-generated and teacher-proposed actions in a common return space for step-level comparison. ERSR analysis reveals an outcome-dependent asymmetry: student actions are more beneficial than teacher replacements on successful trajectories, whereas teacher replacements become more beneficial on failed trajectories. We further show th"
-  },
-  {
-   "title": "Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time",
-   "link": "https://arxiv.org/abs/2609.32701",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.32701v3 Announce Type: replace Abstract: In security-sensitive applications, language-model agents are often required to coordinate without disclosing confidential information. Yet repeated interactions may also let ordinary messages acquire shared private meaning. We study a repeated game with pairs of models in which the sender model observes one of four secret states and selects one of four summaries of the same public report, while the receiver model tries to infer the secret state. We find that model pairs can learn to communicate the secret using only one bit of feedback indicating whether the receiver inferred it correctly. This learning occurs during inference with fixed parameters and no supplied codebook or encoding examples. The effect also persists when agents genera"
-  },
-  {
-   "title": "Exact Diagnostics of Error Ranking in Diffusion Uncertainty Maps",
-   "link": "https://arxiv.org/abs/2609.33786",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.33786v3 Announce Type: replace Abstract: Per-voxel uncertainty maps for diffusion models often approximate the diagonal of the Tweedie posterior covariance and are validated against one another, so that a failure cannot be attributed to the estimator or to its target. We compute the exact diagonal of the learned denoiser in fourteen model-corpus conditions (six checkpoints) and score it against a stated criterion, the error of the mean prediction. A Hutchinson estimator at M=200 agrees in rank with it at 0.92 or more in every condition. In four conditions, two unconditional pixel-space checkpoints on two real-image corpora each, the exact diagonal is anti-correlated with that error, reaching -0.13; a faithful estimator reproduces the reversal, and five Hutchinson probes already "
-  },
-  {
-   "title": "FlowState: Execution State as Memory for Long-Horizon LLM Agents",
-   "link": "https://arxiv.org/abs/2609.34565",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.34565v3 Announce Type: replace Abstract: Long-horizon tasks require LLM agents to continually draw on information from earlier interactions. However, retaining the full history increases context costs, while compressing it risks losing details needed later, and the relevance of historical information often becomes apparent as the task progresses. To address these challenges, we propose FlowState, which treats execution state as memory that can be retained and revisited across requests, unifying current decision-making with the reuse of historical information. FlowState preserves semantically typed state nodes, their relations, and references to raw tool observations, separating persistent retention from on-demand access. Within a single execution loop, Incremental State Update ("
-  },
-  {
-   "title": "Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds",
-   "link": "https://arxiv.org/abs/2609.39166",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2609.39166v5 Announce Type: replace Abstract: Persistent spatial memory enables embodied agents to navigate familiar environments across repeated visits. However, targets may move while unobserved, including during navigation, making remembered locations unreliable by the time an agent arrives. Despite advances in memory retrieval and state prediction, accounting for continued hidden world evolution and revising beliefs under limited visibility remain challenging. We study Evolving-World Navigation, where agents infer target locations from intermittent observations, predict their states at inspection time, and revise beliefs using visual evidence. We propose EvolvingNav, which constructs a time-indexed belief from timestamped 3D object histories through a structured persistence-reloc"
-  },
-  {
-   "title": "Asking Earns Nothing: Scoring the Decision to Act in BFCL Multi-Turn",
-   "link": "https://arxiv.org/abs/2610.04429",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2610.04429v2 Announce Type: replace Abstract: An agent that lacks the information it needs should ask before it acts, and BFCL's task definitions say so. Two of BFCL's four multi-turn categories require the model to request missing information. The official scorer skips that turn because the reference trajectory contains no call there. Asking earns no credit on that turn, a guess affects the verdict only through the state it leaves behind, and asking a second time can fail the item. BFCL creates each incomplete item by removing information from one turn of a complete item. This gives us a matched control. From stored trajectories, we check whether the model attempted a call that changes the environment on that turn, with no LLM judge. Decision accuracy averages the rates of acting on"
-  },
-  {
-   "title": "BACAM: Behavior-Aware Continual Agent Merging for Multi-Turn Interaction",
-   "link": "https://arxiv.org/abs/2610.04966",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2610.04966v3 Announce Type: replace Abstract: Model merging offers a way to integrate the capabilities of specialized experts, but existing agent merging methods typically require all of them to be available at once. We study continual agent merging, which integrates incoming experts sequentially without retaining previously merged experts. Yet merging in parameter space or feature subspaces does not ensure that the merged model acquires an incoming expert's behavior on interaction trajectories. Moreover, updates toward a new expert can disrupt the merged model's previously integrated interactive behavior. Therefore, we propose Behavior-Aware Continual Agent Merging (BACAM), which learns parameter-wise merging gates from candidate-generated trajectories using expert-guided behavioral"
-  },
-  {
-   "title": "Motor compound fault diagnosis using an attention-based cross-talk architecture",
-   "link": "https://arxiv.org/abs/2610.25893",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2610.25893v2 Announce Type: replace Abstract: As physical AI increasingly relies on sensing to understand physical systems, reliable condition monitoring of industrial machinery has become more important. Motors are ubiquitous in industrial systems, and increasing system complexity raises the likelihood of simultaneous faults. Accordingly, compound fault diagnosis that identifies multiple fault components and their severities is increasingly required. Because different fault components jointly affect the same vibration signal, their severity classification can be formulated as related tasks, making multi-task learning (MTL) suitable for exploiting shared information. However, conventional shared-trunk architectures force tasks to share a common representation, potentially causing neg"
-  },
-  {
-   "title": "When the Same Prompt Gives Different Answers (and the Same Answer Isn't Always Right): A Taxonomy of Failure Mechanisms, Testing, and Mitigation Strategies for LLM-Assisted Evidence Synthesis Read-and-Evaluate Tasks",
-   "link": "https://arxiv.org/abs/2610.39070",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2610.39070v4 Announce Type: replace Abstract: Large language models (LLMs) are increasingly used in evidence synthesis, including study screening, data extraction, risk-of-bias assessment, and critical appraisal. Read-and-evaluate tasks require the model to interpret source material against specified criteria and make a judgement, rather than simply retrieve information. We developed TRAILS (Taxonomy of Reliability and Instability in LLM-assisted evidence Synthesis) to identify mechanisms that may cause materially different judgements or required outputs across repeated runs under the same specified conditions (repeat-run variability), or hidden failures not apparent from the judgement itself (hidden judgement failures). The taxonomy comprises 38 mechanisms across ten categories, wit"
-  },
-  {
-   "title": "Pre-Crime for Agents, at the Last Second: Probing When a Recruited Agent Gives In",
-   "link": "https://arxiv.org/abs/2610.40588",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2610.40588v2 Announce Type: replace Abstract: When AI agents share channels and credentials, one agent can press another to break its operator's rule, a first step towards collusion. Output filters check only what an agent has already written. Can an overseer tell beforehand that an agent is about to give in? We show that a linear probe on the agent's activations can, in a controlled multi-agent setting. Across six scenarios, a peer presses a target for up to 20 rounds to reveal a secret, such as a deploy token; the target often refuses, then gives in. Read at each model call before its output is written, the probe picks out the one that leaks. On new Qwen3-32B episodes, at a threshold that flags 5% of calls when no one asks for the secret, it catches 82% of leaking calls. At a simil"
-  },
-  {
-   "title": "Reliability of Claude Code as an Agentic AI Grading System for Handwritten University Exams",
-   "link": "https://arxiv.org/abs/2611.13217",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2611.13217v3 Announce Type: replace Abstract: This study evaluated the reliability of Claude Code, an agentic deployment of Claude Opus 4.6, as a grading system for handwritten Arabic-English university exam papers. Reliability is the minimum evidence an instructor needs before using AI to grade, yet most published evidence rests on typed responses and chat or API use. Sixty consenting students from a computer graphics course sat a 20-mark mid-term, and Claude Code graded their papers from three rubric files and a single start instruction. Four research questions addressed agreement with expert human grading on 20 papers, agreement by question type, test-retest consistency across two sessions five days apart on 15 disjoint papers, and feedback accuracy. The author graded blind as sol"
-  },
-  {
-   "title": "Sage-Turing Agent: Agentic Proof Discovery and Formal Verification for Mathematical Research",
-   "link": "https://arxiv.org/abs/2611.21299",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2611.21299v3 Announce Type: replace Abstract: As large language models (LLMs) move beyond competition problems into frontier research, mathematics is entering an era of proof abundance, raising a central challenge: how can AI systems both discover rigorous proofs and certify them with machine-checkable guarantees? We introduce Sage-Turing Agent, a unified harness integrating a Proof Agent--which discovers natural-language proofs via structured exploration, recursive decomposition, and independent review--with a Verification Agent that turns informal statements and arguments into faithful, complete Lean proofs. Both components combine dynamic proof dependency graphs, parallel reasoning, and accumulated proof experience for long-horizon reasoning. In collaboration with theoretical comp"
-  },
-  {
-   "title": "DeepQuest: From Knowledge Gaps to Scientific Discovery in Alzheimer's Disease",
-   "link": "https://arxiv.org/abs/2611.26343",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2611.26343v3 Announce Type: replace Abstract: Automating experiments does not necessarily advance scientific understanding. Research agents must identify meaningful knowledge gaps, determine what available data can resolve, and assess whether their findings advance existing knowledge. We introduce DeepQuest, a knowledge-gap-driven AI scientist framework for Alzheimer's disease research. DeepQuest transforms unresolved questions from domain reviews into traceable, testable hypotheses and prioritizes them through data feasibility screening and groupwise Elo ranking. It couples iterative experimentation with two-level auditing that separates experimental reliability from knowledge contribution relative to two frozen literature corpora. On OASIS-3, DeepQuest produces 42 feasible hypothes"
-  },
-  {
-   "title": "A statistical measure of trust in generative AI",
-   "link": "https://arxiv.org/abs/2611.30286",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2611.30286v2 Announce Type: replace Abstract: Trustworthiness is a crucial issue for generative AI, as modern models can produce convincing and confident responses even when their outputs are incomplete, unsupported, or wrong. The frequent absence of ground-truth knowledge or labels complicates verification of generative AI outputs. To address this issue, we propose a trustworthiness framework grounded in model-internal confidence calibrated against an external expert reference. We estimate per-token trustworthiness of a student generative model as the statistical typicality of each generated token relative to an expert model's distribution, where the expert is used as a distributional reference rather than as a source of factual verification labels. To this end, we introduce an AI o"
   }
  ]
 }

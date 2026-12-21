@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-20T22:28:14.626439+00:00",
+ "updated": "2026-12-21T02:12:25.389308+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-21T02:03:04+00:00",
+   "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]"
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T01:00:00+00:00",
+   "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+  },
   {
    "title": "‘Dune’ director says ‘there’s no AI in the film’",
    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -40,7 +56,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-20T14:12:38+00:00",
-   "description": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 143 # Comments: 286"
+   "description": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 162 # Comments: 341"
   },
   {
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -56,7 +72,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-20T07:51:46+00:00",
-   "description": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 65 # Comments: 24"
+   "description": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 66 # Comments: 27"
   },
   {
    "title": "Cancel Claude and Keep AI Research Open",
@@ -64,7 +80,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-19T21:29:21+00:00",
-   "description": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 275 # Comments: 63"
+   "description": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 277 # Comments: 63"
   },
   {
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -88,7 +104,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-19T20:04:52+00:00",
-   "description": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 75 # Comments: 29"
+   "description": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 75 # Comments: 30"
   },
   {
    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
@@ -128,7 +144,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-19T01:45:19+00:00",
-   "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 808 # Comments: 818"
+   "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 811 # Comments: 819"
   },
   {
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -435,14 +451,6 @@
    "description": ""
   },
   {
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-17T18:53:08+00:00",
-   "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]"
-  },
-  {
    "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
    "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
    "source": "AWS ML Blog",
@@ -473,14 +481,6 @@
    "category": "Industry",
    "published": "2026-12-17T18:09:35+00:00",
    "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
-  },
-  {
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-17T18:00:31+00:00",
-   "description": "The same model powering Muse's voice interactions is now available to developers."
   },
   {
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -664,7 +664,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-16T16:22:03+00:00",
-   "description": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 556 # Comments: 408"
+   "description": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 557 # Comments: 408"
   },
   {
    "title": "Advancing frontier cyber defense with Gemini Titanium",

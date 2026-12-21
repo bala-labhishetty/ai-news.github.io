@@ -1,58 +1,5 @@
 {
  "stories": {
-  "s59f1bf3e6f": {
-   "id": "s59f1bf3e6f",
-   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-17T22:51:03+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Open source",
-    "Models",
-    "Agents"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc58dc2e61b": {
-   "id": "sc58dc2e61b",
-   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-18T01:02:00+00:00",
-   "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-   "related": [],
-   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-   "why": "",
-   "topics": [
-    "Safety",
-    "Developer tools",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s34127d6aef": {
-   "id": "s34127d6aef",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-18T01:32:25+00:00",
-   "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-   "related": [],
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "sac3f270541": {
    "id": "sac3f270541",
    "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
@@ -5732,111 +5679,6 @@
    ],
    "summary_by": "heuristic"
   },
-  "s82e2ef08ec": {
-   "id": "s82e2ef08ec",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-18T00:00:00+00:00",
-   "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "related": [],
-   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Research"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sd0c14dbf5a": {
-   "id": "sd0c14dbf5a",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "link": "https://openai.com/business/customer-stories/qodo",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-18T00:00:00+00:00",
-   "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "related": [],
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Funding",
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s73dd2a7b88": {
-   "id": "s73dd2a7b88",
-   "title": "Market beyond your means",
-   "link": "https://openai.com/index/market-beyond-your-means",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-18T00:00:00+00:00",
-   "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "related": [],
-   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sd89c0cd582": {
-   "id": "sd89c0cd582",
-   "title": "From better models to faster inference with Etched",
-   "link": "https://openai.com/index/faster-inference-with-etched",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-18T00:00:00+00:00",
-   "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "related": [],
-   "summary": "OpenAI models sped up inference on Etched chips.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s2bce7c1a02": {
-   "id": "s2bce7c1a02",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "source": "Hugging Face",
-   "category": "Open Source",
-   "published": "2026-12-18T00:00:00+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Open source",
-    "Models",
-    "Agents"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s51ece29d8d": {
-   "id": "s51ece29d8d",
-   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-18T02:01:55+00:00",
-   "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-   "related": [],
-   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
   "s1e81f7a864": {
    "id": "s1e81f7a864",
    "title": "Expanding our safeguards on AI research",
@@ -6099,12 +5941,43 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "sb5bc40303c": {
+   "id": "sb5bc40303c",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T01:00:00+00:00",
+   "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "related": [],
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s305e0e084d": {
+   "id": "s305e0e084d",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-21T02:03:04+00:00",
+   "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+   "related": [],
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+   "why": "",
+   "topics": [
+    "Models",
+    "Open source",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "s59f1bf3e6f",
-  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite": "sc58dc2e61b",
-  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it": "s34127d6aef",
   "https://arxiv.org/abs/2612.27260": "sac3f270541",
   "https://arxiv.org/abs/2612.27282": "sd2de5fd19c",
   "https://arxiv.org/abs/2612.27320": "s803b9f5d4a",
@@ -6423,12 +6296,6 @@
   "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data": "sd1cc674af6",
   "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "s2fe628f83e",
   "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse": "s5d21ce2fab",
-  "https://openai.com/business/customer-stories/abundance-wealth-counselors": "s82e2ef08ec",
-  "https://openai.com/business/customer-stories/qodo": "sd0c14dbf5a",
-  "https://openai.com/index/market-beyond-your-means": "s73dd2a7b88",
-  "https://openai.com/index/faster-inference-with-etched": "sd89c0cd582",
-  "https://huggingface.co/blog/qwen4-harness-adapters": "s2bce7c1a02",
-  "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": "s51ece29d8d",
   "https://www.anthropic.com/news/expanding-safeguards-ai-research": "s1e81f7a864",
   "https://www.theverge.com/tech/1059462/best-things-installer-2026": "s628588c4c4",
   "https://news.ycombinator.com/item": "s49db83e253",
@@ -6444,6 +6311,8 @@
   "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld": "s42f62d9a91",
   "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": "sca4e492657",
   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": "sbf6839663c",
-  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": "sbb3ff95e94"
+  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": "sbb3ff95e94",
+  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai": "sb5bc40303c",
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "s305e0e084d"
  }
 }

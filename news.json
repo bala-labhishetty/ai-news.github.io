@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:30:08.344561+00:00",
+ "updated": "2026-12-22T08:59:31.291124+00:00",
  "model": "claude-haiku-5-5",
  "items": [
   {
@@ -14,6 +14,20 @@
     "Developer tools"
    ],
    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sdf811de4e4",
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "link": "https://iacr.org/policy/ai_statement.html",
+   "source": "Hacker News",
+   "published": "2026-12-21T22:56:11+00:00",
+   "topics": [
+    "Regulation"
+   ],
+   "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 84 # Comments: 18",
    "why": "",
    "related": [],
    "top": true
@@ -64,6 +78,20 @@
    "top": true
   },
   {
+   "id": "s774f7412d1",
+   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "link": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+   "source": "Hacker News",
+   "published": "2026-12-21T20:35:49+00:00",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc Comments URL: https://news.ycombinator.com/item?id=50996897 Points: 51 # Comments: 3",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
    "id": "s803ea778c4",
    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -75,7 +103,7 @@
    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sdd8070af33",
@@ -5301,6 +5329,49 @@
    "top": false
   },
   {
+   "id": "safd5721058",
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "source": "Hacker News",
+   "published": "2026-12-21T01:58:31+00:00",
+   "topics": [
+    "Research"
+   ],
+   "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 326 #…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s8d7b033f16",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "source": "Hacker News",
+   "published": "2026-12-21T01:45:19+00:00",
+   "topics": [
+    "Agents",
+    "Enterprise"
+   ],
+   "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 190 # Comments: 136",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "seeec5d9c85",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source": "Hacker News",
+   "published": "2026-12-21T01:30:52+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 565 # Comments: 130",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
    "id": "sb5bc40303c",
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
@@ -5310,6 +5381,48 @@
     "Products"
    ],
    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "seac6358bcb",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source": "Hacker News",
+   "published": "2026-12-21T00:41:17+00:00",
+   "topics": [
+    "Regulation"
+   ],
+   "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 600 # Comments: 218",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s1c9692f315",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI",
+   "published": "2026-12-21T00:00:00+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s996a2b0ffa",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI",
+   "published": "2026-12-21T00:00:00+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "why": "",
    "related": [],
    "top": false
@@ -5367,6 +5480,20 @@
     "Products"
    ],
    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s49db83e253",
+   "title": "Ask HN: Future of AI?",
+   "link": "https://news.ycombinator.com/item?id=50977135",
+   "source": "Hacker News",
+   "published": "2026-12-20T14:12:38+00:00",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future?",
    "why": "",
    "related": [],
    "top": false
@@ -5513,20 +5640,6 @@
     "Developer tools"
    ],
    "summary": "Hi, friends!",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s1e81f7a864",
-   "title": "Expanding our safeguards on AI research",
-   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "source": "Hacker News",
-   "published": "2026-12-19T01:45:19+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 339 # Comments: 294",
    "why": "",
    "related": [],
    "top": false

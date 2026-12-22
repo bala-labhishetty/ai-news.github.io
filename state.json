@@ -1,21 +1,5 @@
 {
  "stories": {
-  "s1e81f7a864": {
-   "id": "s1e81f7a864",
-   "title": "Expanding our safeguards on AI research",
-   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-19T01:45:19+00:00",
-   "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 339 # Comments: 294",
-   "related": [],
-   "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 339 # Comments: 294",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s628588c4c4": {
    "id": "s628588c4c4",
    "title": "Our favorite Installer things of 2026",
@@ -6228,10 +6212,154 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "s49db83e253": {
+   "id": "s49db83e253",
+   "title": "Ask HN: Future of AI?",
+   "link": "https://news.ycombinator.com/item?id=50977135",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-20T14:12:38+00:00",
+   "description": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 182 # Comments: 421",
+   "related": [],
+   "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future?",
+   "why": "",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s1c9692f315": {
+   "id": "s1c9692f315",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-21T00:00:00+00:00",
+   "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "related": [],
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s996a2b0ffa": {
+   "id": "s996a2b0ffa",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-21T00:00:00+00:00",
+   "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "related": [],
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "seac6358bcb": {
+   "id": "seac6358bcb",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T00:41:17+00:00",
+   "description": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 600 # Comments: 218",
+   "related": [],
+   "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 600 # Comments: 218",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "seeec5d9c85": {
+   "id": "seeec5d9c85",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T01:30:52+00:00",
+   "description": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 565 # Comments: 130",
+   "related": [],
+   "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 565 # Comments: 130",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s8d7b033f16": {
+   "id": "s8d7b033f16",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T01:45:19+00:00",
+   "description": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 190 # Comments: 136",
+   "related": [],
+   "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 190 # Comments: 136",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "safd5721058": {
+   "id": "safd5721058",
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T01:58:31+00:00",
+   "description": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 326 # Comments: 221",
+   "related": [],
+   "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 326 #…",
+   "why": "",
+   "topics": [
+    "Research"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s774f7412d1": {
+   "id": "s774f7412d1",
+   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "link": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T20:35:49+00:00",
+   "description": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc Comments URL: https://news.ycombinator.com/item?id=50996897 Points: 51 # Comments: 3",
+   "related": [],
+   "summary": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc Comments URL: https://news.ycombinator.com/item?id=50996897 Points: 51 # Comments: 3",
+   "why": "",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sdf811de4e4": {
+   "id": "sdf811de4e4",
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "link": "https://iacr.org/policy/ai_statement.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T22:56:11+00:00",
+   "description": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 84 # Comments: 18",
+   "related": [],
+   "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 84 # Comments: 18",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.anthropic.com/news/expanding-safeguards-ai-research": "s1e81f7a864",
   "https://www.theverge.com/tech/1059462/best-things-installer-2026": "s628588c4c4",
   "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": "se6d959b1ae",
   "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": "s62ac0a4ffa",
@@ -6580,6 +6708,15 @@
   "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation": "s83d30b4ca2",
   "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": "s6d7f51d51a",
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "s50c18b99e2",
-  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "s73718ec6f8"
+  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "s73718ec6f8",
+  "https://news.ycombinator.com/item": "s49db83e253",
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "s1c9692f315",
+  "https://openai.com/index/introducing-gpt-6-2-cyber": "s996a2b0ffa",
+  "https://danclark.org/blog/anthropic-verified-ai-guardrails": "seac6358bcb",
+  "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": "seeec5d9c85",
+  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "s8d7b033f16",
+  "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "safd5721058",
+  "https://www.youtube.com/watch": "s774f7412d1",
+  "https://iacr.org/policy/ai_statement.html": "sdf811de4e4"
  }
 }

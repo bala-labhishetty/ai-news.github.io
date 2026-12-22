@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-21T19:03:19.598070+00:00",
+ "updated": "2026-12-22T01:29:45.256318+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-21T23:05:26+00:00",
+   "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T21:55:48+00:00",
+   "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T21:35:40+00:00",
+   "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+  },
+  {
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-21T21:20:55+00:00",
+   "description": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard."
+  },
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T20:14:47+00:00",
+   "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+  },
+  {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-21T19:58:28+00:00",
+   "description": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock."
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "link": "https://commontraces.org/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-21T19:52:37+00:00",
+   "description": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 412 # Comments: 46"
+  },
+  {
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-21T19:48:44+00:00",
+   "description": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure."
+  },
+  {
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-21T19:30:00+00:00",
+   "description": "Pricing will remain the same for both models."
+  },
+  {
+   "title": "Why biologists sense an AI reckoning ahead",
+   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-21T19:26:41+00:00",
+   "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…"
+  },
   {
    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
@@ -83,12 +163,12 @@
    "description": ""
   },
   {
-   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
    "source": "TechCrunch",
    "category": "Industry",
    "published": "2026-12-21T17:00:00+00:00",
-   "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system."
+   "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
   },
   {
    "title": "Japan favoured by AI models when tested on open-ended cultural questions",
@@ -96,15 +176,23 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-21T16:49:21+00:00",
-   "description": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 53 # Comments: 63"
+   "description": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 71 # Comments: 105"
   },
   {
-   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
    "source": "TechCrunch",
    "category": "Industry",
    "published": "2026-12-21T16:42:11+00:00",
    "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+  },
+  {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-21T16:00:00+00:00",
+   "description": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects."
   },
   {
    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -120,10 +208,10 @@
    "source": "TechCrunch",
    "category": "Industry",
    "published": "2026-12-21T14:52:36+00:00",
-   "description": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+   "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
   },
   {
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
    "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
    "source": "TechCrunch",
    "category": "Industry",
@@ -155,12 +243,12 @@
    "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]"
   },
   {
-   "title": "Epic Games Prohibits AI Models to Train on Their Content",
+   "title": "Epic Games prohibits AI models to train on their content",
    "link": "https://legal.epicgames.com/epicgames/tos/preview",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-21T09:38:13+00:00",
-   "description": "Article URL: https://legal.epicgames.com/epicgames/tos/preview Comments URL: https://news.ycombinator.com/item?id=50988148 Points: 61 # Comments: 63"
+   "description": "Article URL: https://legal.epicgames.com/epicgames/tos/preview Comments URL: https://news.ycombinator.com/item?id=50988148 Points: 62 # Comments: 64"
   },
   {
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -2313,94 +2401,6 @@
    "category": "Research",
    "published": "2026-12-21T05:00:00+00:00",
    "description": "arXiv:2612.31328v1 Announce Type: cross Abstract: Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provi"
-  },
-  {
-   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-   "link": "https://arxiv.org/abs/2612.31345",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2612.31345v1 Announce Type: cross Abstract: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the "
-  },
-  {
-   "title": "Causal Counterfactuals Reconsidered",
-   "link": "https://arxiv.org/abs/2512.12804",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2512.12804v2 Announce Type: replace Abstract: I develop a novel semantics for probabilities of counterfactuals that generalizes the standard Pearlian semantics: it applies to probabilistic causal models that cannot be extended into realistic structural causal models and are therefore beyond the scope of Pearl's semantics. This generalization is needed because, as I show, such probabilistic models emerge through abstraction from deterministic ones. My semantics offers a natural compromise in the long-standing debate between Pearl and Dawid over counterfactuals: I agree with Dawid that universal causal determinism and unrealistic variables should be rejected, but I agree with Pearl that a general semantics of counterfactuals is nonetheless possible. I restrict attention to causal model"
-  },
-  {
-   "title": "Benchmarking LLMs for Predictive Applications in the Intensive Care Units",
-   "link": "https://arxiv.org/abs/2512.20520",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2512.20520v2 Announce Type: replace Abstract: With the advent of LLMs, various tasks across the natural language processing domain have been transformed. However, their application in predictive tasks remains less researched. This study compares large language models, including GatorTron-Base (trained on clinical data), Llama 8B, and Mistral 7B, against models like BioBERT, DocBERT, BioClinicalBERT, Word2Vec, and Doc2Vec, setting benchmarks for predicting Shock in critically ill patients. Timely prediction of shock can enable early interventions, thus improving patient outcomes. Text data from 17,294 ICU stays of patients in the MIMIC III database were scored for length of stay > 24 hours and shock index (SI) > 0.7 to yield 355 and 87 patients with normal and abnormal SI-index, respe"
-  },
-  {
-   "title": "El Agente Gr\\'afico: A Semantic Execution Runtime for Scientific Agents",
-   "link": "https://arxiv.org/abs/2602.17902",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2602.17902v3 Announce Type: replace Abstract: Scientific agents built on large language models (LLMs) need a consistent way to manage state across computational and experimental tools. We present El Agente Gr\\'afico, a semantic execution runtime that uses typed graphs to enforce admissible transitions, record provenance and place model judgement at explicit decision points. In a quantum chemistry benchmark, one task-level agent with an LLM-routed graph achieved higher observed success rates than the multi-agent architecture, with 71--81% lower LLM API cost and 29--53% shorter mean execution times. Graph execution also reduced token use and fees relative to direct tool use. On recorded routing inputs, Jev, a System One model, matched 99.6% of the LLM router's decisions with lower medi"
-  },
-  {
-   "title": "Proactive Memory for Ad-Hoc Recall over Streaming Dialogues",
-   "link": "https://arxiv.org/abs/2603.04885",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2603.04885v3 Announce Type: replace Abstract: Real-world dialogue usually unfolds as an infinite stream. It thus requires bounded-state memory mechanisms to operate within an infinite horizon. However, existing read-then-think memory is fundamentally misaligned with this setting, as it cannot support ad-hoc memory recall while streams unfold. To explore this challenge, we introduce \\textbf{STEM-Bench}, the first benchmark for \\textbf{ST}reaming \\textbf{E}valuation of \\textbf{M}emory. It comprises over 14K QA pairs in dialogue streams that assess perception fidelity, temporal reasoning, and global awareness under infinite-horizon constraints. The preliminary analysis on STEM-Bench indicates a critical textit{fidelity-efficiency dilemma}: retrieval-based methods use fragment context, w"
-  },
-  {
-   "title": "RenderMem: Rendering as a Spatial Memory Read",
-   "link": "https://arxiv.org/abs/2603.14669",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2603.14669v2 Announce Type: replace Abstract: Many spatial reasoning tasks in embodied environments are inherently viewpoint-dependent. However, existing spatial memory systems primarily organize memory around what was observed rather than where it was observed from, making viewpoint-conditioned reasoning difficult. We introduce RenderMem, a spatial memory framework built on the principle that rendering is the read operation of spatial memory. Instead of storing observations, RenderMem maintains a 3D scene representation and generates query-conditioned visual evidence by rendering the scene from viewpoints implied by the query. This enables embodied agents to reason directly about line-of-sight, visibility, and position of objects from various perspectives. RenderMem is architectural"
-  },
-  {
-   "title": "SimPersona: Learning Discrete Buyer Personas from Raw Clickstreams for Grounded E-Commerce Agents",
-   "link": "https://arxiv.org/abs/2605.14205",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2605.14205v3 Announce Type: replace Abstract: Large language model (LLM)-based web agents can navigate live storefronts, yet often collapse to a single average buyer policy, failing to capture the heterogeneous, distributional nature of real buyer populations. Existing personalization relies on hand-crafted prompt-based personas that are brittle, hard to scale, and unable to faithfully represent population-level behavior. We introduce SimPersona, a framework that learns discrete buyer types from historical traffic and exposes them to LLM agents as compact persona tokens. From raw clickstreams, a behavior-aware vector-quantized variational autoencoder (VQ-VAE) induces a discrete buyer-type space capturing the statistical structure of real buyer behavior and merchant-specific populatio"
-  },
-  {
-   "title": "CAPS: Cascaded Adaptive Pairwise Selection for Efficient Parallel Reasoning",
-   "link": "https://arxiv.org/abs/2605.15513",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2605.15513v2 Announce Type: replace Abstract: Parallel reasoning, where a generator samples many candidate solutions and an aggregator selects the best, is one of the most effective forms of test-time scaling in large language models, and pairwise self-verification has become its strongest aggregation primitive. Yet pairwise verification carries a heavy cost: each judgment reads two complete solutions in full, and existing methods perform tens of such judgments per problem regardless of whether the comparison is informative. We introduce CAPS (Cascaded Adaptive Pairwise Selection), an inference-only framework that allocates verifier compute non-uniformly along two orthogonal axes: an evidence axis that adapts how much of each candidate the judge sees, and a distribution axis that ada"
-  },
-  {
-   "title": "RTSGameBench: Evaluating VLMs for Strategic Reasoning in Game Environments",
-   "link": "https://arxiv.org/abs/2606.18950",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2606.18950v5 Announce Type: replace Abstract: Vision-Language Models (VLMs) often struggle with strategic reasoning in a multi-agent setting, i.e., deciding under uncertainty while coordinating with and adapting to other agents. Real-time strategy (RTS) games can be a natural testbed for this capability, requiring long-horizon planning, coordination with allies, and adaptation to opponents under partial observability. But existing RTS benchmarks cover limited agent configurations, lack controlled evaluation across distinct strategic demands, and remain confined to fixed scenarios. To address these gaps, we propose RTSGAMEBENCH, built on Beyond All Reason, an RTS game whose larger scale broadens the strategic space beyond prior testbeds. In RTSGAMEBENCH, we offer holistic evaluation a"
-  },
-  {
-   "title": "Bayesian Control for Coding Agents",
-   "link": "https://arxiv.org/abs/2606.24453",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2606.24453v2 Announce Type: replace Abstract: Modern coding agents pair LLM generators with various tools, including cheap diagnostics and expensive verifiers. The tool-use decisions are typically governed by orchestrators that often use fixed rules and ignore uncertainty. We formulate orchestration as cost-sensitive sequential hypothesis testing: a Bayesian controller maintains a belief over candidate correctness and dynamically decides whether to gather more evidence, refine the candidate, verify it, or stop. Across six generators and nine coding benchmarks, Bayesian control proves to be most valuable when verification is costly and critics are informative but imperfect. Beyond control, the belief state yields an interpretable correctness score that outperforms token-probability an"
-  },
-  {
-   "title": "Faster-WAM: Do World Action Models Need Deep Action Modules?",
-   "link": "https://arxiv.org/abs/2608.02365",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-21T05:00:00+00:00",
-   "description": "arXiv:2608.02365v3 Announce Type: replace Abstract: World Action Models (WAMs) build on pretrained video models, whose representations are grounded in physical dynamics and provide a natural basis for action prediction. Despite this natural foundation, many WAMs still rely on deep, parameter-heavy action-prediction modules that incur high inference latency and may overfit to limited robot demonstrations, restricting their real-world applicability. In this paper, we advocate a world-model-centric principle that concentrates capacity and computation in the video world model, while a lightweight action expert translates the backbone's representations into executable robot actions. We realize this principle through three key choices: Dock of Transformers (DoT) with Lite KV-Fusion to give the s"
   }
  ]
 }

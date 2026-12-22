@@ -1,7 +1,155 @@
 {
- "updated": "2026-12-21T19:03:50.171675+00:00",
+ "updated": "2026-12-22T01:30:08.344561+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s73718ec6f8",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge",
+   "published": "2026-12-21T23:05:26+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s50c18b99e2",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T21:55:48+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s6d7f51d51a",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T21:35:40+00:00",
+   "topics": [
+    "Models",
+    "Enterprise"
+   ],
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s83d30b4ca2",
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-21T21:20:55+00:00",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Research"
+   ],
+   "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s803ea778c4",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T20:14:47+00:00",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sdd8070af33",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-21T19:58:28+00:00",
+   "topics": [
+    "Models",
+    "Products"
+   ],
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s71764760ee",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "link": "https://commontraces.org/",
+   "source": "Hacker News",
+   "published": "2026-12-21T19:52:37+00:00",
+   "topics": [
+    "Agents",
+    "Open source"
+   ],
+   "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 412 # Comments: 46",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sf3f3be545e",
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-21T19:48:44+00:00",
+   "topics": [
+    "Agents"
+   ],
+   "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s353ec62059",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "source": "TechCrunch",
+   "published": "2026-12-21T19:30:00+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Pricing will remain the same for both models.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sca72581ccd",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "MIT Tech Review",
+   "published": "2026-12-21T19:26:41+00:00",
+   "topics": [
+    "Models",
+    "Products"
+   ],
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "sfd5314a234",
    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
@@ -14,7 +162,7 @@
    "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sfa2c2fbdf2",
@@ -30,7 +178,7 @@
    "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s60c0e7ed2f",
@@ -45,7 +193,7 @@
    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s621fffd28b",
@@ -60,7 +208,7 @@
    "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s4b502bee87",
@@ -76,7 +224,7 @@
    "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s054103a344",
@@ -194,6 +342,20 @@
     "Developer tools"
    ],
    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sb2314f97e6",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI",
+   "published": "2026-12-21T16:00:00+00:00",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
    "why": "",
    "related": [],
    "top": false
@@ -5365,127 +5527,6 @@
     "Products"
    ],
    "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 339 # Comments: 294",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s5d21ce2fab",
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch",
-   "published": "2026-12-18T23:43:27+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s2fe628f83e",
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "source": "The Verge",
-   "published": "2026-12-18T23:04:08+00:00",
-   "topics": [
-    "Models",
-    "Infrastructure",
-    "Products"
-   ],
-   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd1cc674af6",
-   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-   "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-   "source": "Ars Technica",
-   "published": "2026-12-18T22:55:08+00:00",
-   "topics": [
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd2f963af8d",
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge",
-   "published": "2026-12-18T22:37:33+00:00",
-   "topics": [
-    "Funding",
-    "Regulation"
-   ],
-   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s7df8069ab8",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "source": "TechCrunch",
-   "published": "2026-12-18T22:19:44+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s3b71120326",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "source": "TechCrunch",
-   "published": "2026-12-18T20:48:26+00:00",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s1a517cb7c1",
-   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-   "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-   "source": "Hacker News",
-   "published": "2026-12-18T20:30:37+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 55 # Comments: 29",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "se8a3a402c6",
-   "title": "Introducing GLM 5.4 on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-18T19:10:24+00:00",
-   "topics": [
-    "Models",
-    "Developer tools",
-    "Products"
-   ],
-   "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.",
    "why": "",
    "related": [],
    "top": false

@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-22T16:52:00.200211+00:00",
+ "updated": "2026-12-22T22:02:06.870385+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T21:40:14+00:00",
+   "description": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get."
+  },
+  {
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-22T21:13:30+00:00",
+   "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+  },
+  {
+   "title": "AI is worse for the climate than previously known",
+   "link": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-22T21:02:33+00:00",
+   "description": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 96 # Comments: 37"
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-22T20:43:51+00:00",
+   "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-22T19:43:10+00:00",
+   "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]"
+  },
+  {
+   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T19:42:53+00:00",
+   "description": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system."
+  },
+  {
+   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T19:38:45+00:00",
+   "description": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill."
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-22T19:00:00+00:00",
+   "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  },
   {
    "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
@@ -24,7 +88,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-22T15:58:09+00:00",
-   "description": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 114 # Comments: 22"
+   "description": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1086 # Comments: 221"
   },
   {
    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -40,7 +104,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-22T15:33:22+00:00",
-   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 61 # Comments: 73"
+   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 78 # Comments: 102"
   },
   {
    "title": "Are we in the middle of the next crypto war?",
@@ -48,7 +112,15 @@
    "source": "TechCrunch",
    "category": "Industry",
    "published": "2026-12-22T15:00:00+00:00",
-   "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption."
+   "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
+  },
+  {
+   "title": "Please Stop Talking to Me with AI",
+   "link": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-22T14:13:17+00:00",
+   "description": "Article URL: https://www.404media.co/please-stop-talking-to-me-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51006986 Points: 70 # Comments: 24"
   },
   {
    "title": "Bringing real-time security oversight to AI agents",
@@ -75,12 +147,28 @@
    "description": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]"
   },
   {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "category": "AI Labs",
+   "published": "2026-12-22T12:00:00+00:00",
+   "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+  },
+  {
    "title": "Meta Muses can now talk to each other",
    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
    "source": "The Verge",
    "category": "Industry",
    "published": "2026-12-22T10:41:22+00:00",
    "description": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]"
+  },
+  {
+   "title": "Does software architecture still matter when AI writes all the code?",
+   "link": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-22T10:00:52+00:00",
+   "description": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 58 # Comments: 83"
   },
   {
    "title": "AI in science: 5 existential questions, answered",
@@ -96,7 +184,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-22T09:36:14+00:00",
-   "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1003 # Comments: 441"
+   "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1225 # Comments: 537"
   },
   {
    "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
@@ -2313,94 +2401,6 @@
    "category": "Research",
    "published": "2026-12-22T05:00:00+00:00",
    "description": "arXiv:2612.31995v1 Announce Type: cross Abstract: We model AI as an agent whose preferences can be changed by instructions of the principal (the user), and we study AI alignment problems caused by the user's inability to communicate her preferences perfectly. The user delegates a high-dimensional decision to an AI that observes the state but whose default preferences differ from hers. She can state her preferences on a limited number of dimensions, perfectly aligning the AI with her on those dimensions, and can impose guardrails on its actions. Without guardrails, no instruction hurts, the values of instructions are additive, and she should communicate the most misaligned dimensions. With ambiguity about the state distribution beyond its known mean and covariance, (i) a single linear guard"
-  },
-  {
-   "title": "TradeFL: Coordinating Resource Trade-offs in Federated Edge Systems",
-   "link": "https://arxiv.org/abs/2612.32000",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32000v1 Announce Type: cross Abstract: Federated edge systems combine decisions about client participation, model adaptation, and execution placement, but independently optimized decisions can conflict over shared memory, compute, energy, and network capacity. We present TradeFL, a runtime that coordinates these decisions through a common interface describing their resource demands, dependencies, and mandatory requirements. TradeFL combines compatible alternatives, rejects those predicted to violate resource or deployment constraints, and ranks the remainder by expected utility minus dynamically priced resource cost. After execution, measured resource use corrects demand estimates and updates prices as conditions change. We evaluate TradeFL using measured resource and accuracy r"
-  },
-  {
-   "title": "Seeing Is Not Understanding: Where Vision-Language Models Fall Short in Surgical Video Analysis",
-   "link": "https://arxiv.org/abs/2612.32050",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32050v1 Announce Type: cross Abstract: Vision-language models (VLMs) are increasingly used to analyze medical images and videos, but clinically grounded evidence about what these systems understand in surgical settings remains limited. A key barrier is the lack of a fine-grained taxonomy for surgical situation awareness. To address this, we developed PRISM (Progressive Reasoning and Intelligence Stratification Model for Surgical Data Science), a six-level taxonomy for evaluating surgical video analysis. We constructed JHU-Rhexis-VideoQA, a capsulorhexis-focused benchmark of 799 video-question pairs built on deidentified cataract surgery videos from the Cataract-1K dataset. Expert cataract surgeons authored questions spanning six cognitive levels: recognizing, identifying, assess"
-  },
-  {
-   "title": "Constrained Policy Optimization with Boundary Approach Rate Control",
-   "link": "https://arxiv.org/abs/2612.32060",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32060v1 Announce Type: cross Abstract: Balancing performance improvement and safety preservation is a fundamental challenge in constrained reinforcement learning. Many existing methods regulate this trade-off indirectly through penalties, dual variables, or adjustments to policy gradients. We approach this challenge by first determining how safe the next policy should be and then maximizing reward subject to this safety target. Our key observation is that a fixed cost limit may allow a safe policy to exhaust its remaining safety margin in a single update, while requiring an unsafe policy to achieve a cost reduction beyond what a local update can attain. Motivated by this observation, we propose Constrained Policy Optimization with Boundary Approach Rate Control (BAR-CPO), which "
-  },
-  {
-   "title": "Multi-Teacher On-Policy Distillation via Gated Meta-Learning",
-   "link": "https://arxiv.org/abs/2612.32062",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32062v1 Announce Type: cross Abstract: Multi-teacher on-policy distillation (MOPD) consolidates multiple domain-specialized teachers into a single deployable student through dense on-policy supervision. Yet, we find that current methods easily suffer from a teacher-strengthening paradox---stronger teachers can yield a worse merged student---due to increasingly specialized reasoning patterns and the resulting loss of student-teacher overlap across domains. In this paper, we introduce GMOPD, a gated meta-learning framework for MOPD that optimizes teacher integration based on post-adaptation performance. We formulate each base-referenced OPD task as a KL-regularized RL problem and optimize a meta-objective that learns a shared initialization capable of rapidly adapting to each teac"
-  },
-  {
-   "title": "Reframing GUI Grounding as Intent-Level Object Detection",
-   "link": "https://arxiv.org/abs/2612.32063",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32063v1 Announce Type: cross Abstract: Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propose IntentLoc, an intent-level object detection model that uses high-level semantic queries to equip a detector with intent understanding ability and introduces Crosshair Attention to progressively locate small GUI targets. Under the same backbone and"
-  },
-  {
-   "title": "DefectPFN: Prior-Fitted Contextual Learning for Heterogeneous Software Defect Prediction",
-   "link": "https://arxiv.org/abs/2612.32068",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32068v1 Announce Type: cross Abstract: Software defect prediction often relies on labelled target-project data, while cross-project approaches must account for differences in software metrics and defect distributions. This study investigates prior-fitted learning for cross-project defect prediction when target defect labels are unavailable. We propose DefectPFN, which learns from synthetic source-target tasks covering variations in metric schemas, defect prevalence, distribution shifts and source relationships. The framework combines semantic metric encoding, compatibility-based source selection, a learned fallback representation and cross-attention. During inference, DefectPFN uses labelled data from a selected external project and unlabelled target metrics without target-speci"
-  },
-  {
-   "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
-   "link": "https://arxiv.org/abs/2612.32070",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32070v1 Announce Type: cross Abstract: Economists know little about how AI agents form prices. Yet developers are releasing millions of agents to engage in various forms of exchange across the web. To study these new agentic markets, we need some basis for modeling their behavior. We propose a harness that lets us compare AI agents' behavior with that of zero-intelligence traders under the same conditions. We start from them because they make clear that institutional rules determine much of market behavior. One of our core questions is whether rules similarly determine AI agent behavior. Most of the rationality in zero-intelligence traders' markets derives from the no-loss rule operating in the context of stable institutions (e.g., secure property rights) (Gode and Sunder 1993)."
-  },
-  {
-   "title": "Learning How Classes Vary for Continual Generalized Category Discovery",
-   "link": "https://arxiv.org/abs/2612.32078",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32078v1 Announce Type: cross Abstract: In continual generalized category discovery, even a correctly identified group of novel examples may capture little of the variation that later instances will exhibit. Can a model anticipate this variation when it first stores the class in memory? We find that variation absent from the initial examples often recurs within other classes, but differences between classes can obscure it. We propose Within-Class Geometry Transfer (WCGT), which learns shared patterns of variation within labeled base classes and adapts their contribution to the evidence available for each novel class. We show that the transferred covariance determines the relative variances along directions unobserved at discovery, enabling the model to distinguish examples equall"
-  },
-  {
-   "title": "Linden: Linear-Typed Agent Collaboration",
-   "link": "https://arxiv.org/abs/2612.32083",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32083v1 Announce Type: cross Abstract: Language-model agents increasingly collaborate over shared files, tools, and subagents, but common sandboxes provide mostly static authority boundaries and make reallocating authority as collaboration evolves difficult. We present Linden, a system for agent collaboration grounded in linear types. Linden represents each resource and its update authority as a linear value---one that cannot be duplicated and must be consumed exactly once---enforcing unique ownership while permitting explicit transfer. Resource versions and collections follow the same discipline; a read-only projection and Share monad support runtime-mediated observation without conveying update authority. Humans, agents, and terminals form a participant tree that constrains li"
-  },
-  {
-   "title": "MedBiasBench: Medical Question Benchmark for LLM Bias Estimation",
-   "link": "https://arxiv.org/abs/2612.32087",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32087v1 Announce Type: cross Abstract: Large language models (LLMs) are rapidly integrated into clinical workflows, but biases inherited from their training data can lead to inequitable medical recommendations. Existing bias evaluations are model-specific or single-axis, and cannot automatically assess newly released LLMs. We introduce MedBiasBench, a medical benchmark for automatically estimating demographic and social bias in LLMs, comprising 261 clinical prompts written by experts across six bias categories (including gender, age, race, disability, occupation, and other). Two clinical experts labeled five responses per prompt from four LLMs as biased, unbiased or inconclusive, yielding 5,220 annotated instances. We frame bias detection as three-way classification and benchmar"
-  },
-  {
-   "title": "Delay, Detect, or Mislead? What Cyber Deception Does to Attacks by LLM Agents",
-   "link": "https://arxiv.org/abs/2612.32096",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.32096v1 Announce Type: cross Abstract: Large language model (LLM) agents can now carry out cyber attacks autonomously. Cyber deception, which plants decoys on the target, has been proposed to delay, detect, and mislead them. Prior studies use decoys that are the same on every target, and they do not report what the agent does with a decoy during a full attack. We measure this for two kinds of decoy: a static decoy, which is general and placed where an attacker looks first, and a dynamic decoy, which is built from the objects of the attack and placed along its path. We build fifteen attack tasks in which every path to the goal is known, and run three open-weight models on each task without deception and with each decoy, with three attacker personas, and with a warning that decept"
   }
  ]
 }

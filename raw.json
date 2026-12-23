@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-23T17:23:59.869243+00:00",
+ "updated": "2026-12-23T23:02:23.310777+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-23T22:19:38+00:00",
+   "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-23T21:52:19+00:00",
+   "description": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session."
+  },
+  {
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T20:58:30+00:00",
+   "description": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 65 # Comments: 37"
+  },
+  {
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T19:56:25+00:00",
+   "description": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 81 # Comments: 45"
+  },
+  {
+   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+   "link": "https://gpumart.com/listings",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T19:34:22+00:00",
+   "description": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 57 # Comments: 89"
+  },
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-23T18:51:10+00:00",
+   "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+  },
+  {
+   "title": "No human or AI has collected our security bounty yet",
+   "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T18:20:05+00:00",
+   "description": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 62 # Comments: 34"
+  },
+  {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T17:46:50+00:00",
+   "description": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 286 # Comments: 139"
+  },
+  {
+   "title": "See the data behind our investigation of deaths at the border",
+   "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-23T17:00:00+00:00",
+   "description": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…"
+  },
+  {
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-23T17:00:00+00:00",
+   "description": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
+  },
   {
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -48,15 +128,15 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T13:43:24+00:00",
-   "description": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 198 # Comments: 45"
+   "description": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 288 # Comments: 81"
   },
   {
-   "title": "The Great AI Freakout Is Coming",
+   "title": "The great AI freakout is coming",
    "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T13:24:42+00:00",
-   "description": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 114 # Comments: 196"
+   "description": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 164 # Comments: 292"
   },
   {
    "title": "Meta is glasslighting me on smart glasses privacy",
@@ -2321,86 +2401,6 @@
    "category": "Research",
    "published": "2026-12-23T05:00:00+00:00",
    "description": "arXiv:2612.37610v1 Announce Type: cross Abstract: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to s"
-  },
-  {
-   "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
-   "link": "https://arxiv.org/abs/2612.37611",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37611v1 Announce Type: cross Abstract: We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original specification with clarifying context, a purpose-built execution environment, and fine-grained behavioral verifiers that distinguish requirement-level comple"
-  },
-  {
-   "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
-   "link": "https://arxiv.org/abs/2612.37618",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37618v1 Announce Type: cross Abstract: Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation. Voting agents then rank their preferred policy to determine how electoral systems can sa"
-  },
-  {
-   "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
-   "link": "https://arxiv.org/abs/2612.37619",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37619v1 Announce Type: cross Abstract: World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene resets, and stopping rules that monitor the predicted cost keep searching as long as that cost falls. Through theoretical analysis and controlled error injections, we show that prediction errors that persist across rounds repeatedly favor plans whose cost is underestimated, turning small predicted improvements into execution losses. Building on th"
-  },
-  {
-   "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
-   "link": "https://arxiv.org/abs/2612.37644",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37644v1 Announce Type: cross Abstract: Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries. Coded inference saves workers by sending query combinations, but for nonlinear models, the prediction on a combination can differ from the same combination of predictions. Two approaches address this coding mismatch. Learned parity models (ParM) approximate these combinations but must be trained per deployed model and handle only stragglers. The model-agnostic ApproxIFER encodes with Berrut's rational interpolant and fits a rational function per output, usin"
-  },
-  {
-   "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
-   "link": "https://arxiv.org/abs/2612.37647",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37647v1 Announce Type: cross Abstract: Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g., directly identifiable), and Purpose (what the CA is asked to do, e.g., edit or transform material). We develop a pipeline that screens messages for CT"
-  },
-  {
-   "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
-   "link": "https://arxiv.org/abs/2612.37660",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37660v1 Announce Type: cross Abstract: Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distribution-learning stage whose cost grows from linear to cubic with the number of samples, overloading resource-constrained edge platforms. We propose Fed-OOD, which applies post-hoc OOD detection to proxy data, removing the distribution-learning stage and reducing the filtering overhead by reusing each client's own outputs. Across model initialization regimes and extreme data and model heterogeneity, Fed-OOD achieves the highest performance in 14 of"
-  },
-  {
-   "title": "VoxWM: A Self-Evolving Voxel World Model",
-   "link": "https://arxiv.org/abs/2612.37697",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37697v1 Announce Type: cross Abstract: Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservat"
-  },
-  {
-   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-   "link": "https://arxiv.org/abs/2612.37731",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37731v1 Announce Type: cross Abstract: LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-dou"
-  },
-  {
-   "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
-   "link": "https://arxiv.org/abs/2612.37735",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37735v1 Announce Type: cross Abstract: Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 84,000 images generated from 420 occupational prompts across four T2I models. Gender, age, and racial representation are assessed using DeepFace, FairFa"
-  },
-  {
-   "title": "Goal Recognition via Linear Programming",
-   "link": "https://arxiv.org/abs/2404.07934",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2404.07934v2 Announce Type: replace Abstract: Goal Recognition is the task by which an observer aims to discern the goals that correspond to plans that comply with the perceived behavior of subject agents given as a sequence of observations. Research on Goal Recognition as Planning encompasses reasoning about the model of a planning task, the observations, and the goals using planning techniques, resulting in very efficient recognition approaches. In this article, we design a novel recognition approach that relies on the Operator-Counting framework, propose new constraints, and analyze these constraints' properties both theoretically and empirically. The Operator-Counting framework is a technique that efficiently computes heuristic estimates of cost-to-goal using Integer/Linear Progr"
   }
  ]
 }

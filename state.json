@@ -1,54 +1,5 @@
 {
  "stories": {
-  "sca4e492657": {
-   "id": "sca4e492657",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-20T17:26:34+00:00",
-   "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-   "related": [],
-   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sbf6839663c": {
-   "id": "sbf6839663c",
-   "title": "US Senate passes new chip export controls",
-   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-20T21:05:06+00:00",
-   "description": "The House could take up the bill on Monday.",
-   "related": [],
-   "summary": "The House could take up the bill on Monday.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sbb3ff95e94": {
-   "id": "sbb3ff95e94",
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-20T21:48:42+00:00",
-   "description": "\"If it replaces human creativity, then there's a problem.\"",
-   "related": [],
-   "summary": "\"If it replaces human creativity, then there's a problem.\"",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "sb5bc40303c": {
    "id": "sb5bc40303c",
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -17265,12 +17216,174 @@
     "Infrastructure"
    ],
    "summary_by": "heuristic"
+  },
+  "s35a9c7456e": {
+   "id": "s35a9c7456e",
+   "title": "See the data behind our investigation of deaths at the border",
+   "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-23T17:00:00+00:00",
+   "description": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+   "related": [],
+   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sf6ac4f9c56": {
+   "id": "sf6ac4f9c56",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Tech Review",
+   "category": "Industry",
+   "published": "2026-12-23T17:00:00+00:00",
+   "description": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+   "related": [],
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sdece009a35": {
+   "id": "sdece009a35",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T17:46:50+00:00",
+   "description": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 286 # Comments: 139",
+   "related": [],
+   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 286 # Comments: 139",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s8825afb312": {
+   "id": "s8825afb312",
+   "title": "No human or AI has collected our security bounty yet",
+   "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T18:20:05+00:00",
+   "description": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 62 # Comments: 34",
+   "related": [],
+   "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 62 # Comments: 34",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s7961b417b7": {
+   "id": "s7961b417b7",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-23T18:51:10+00:00",
+   "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "related": [],
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Research",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sb78a12b810": {
+   "id": "sb78a12b810",
+   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+   "link": "https://gpumart.com/listings",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T19:34:22+00:00",
+   "description": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 57 # Comments: 89",
+   "related": [],
+   "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 57 # Comments: 89",
+   "why": "",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s3ac06279d1": {
+   "id": "s3ac06279d1",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T19:56:25+00:00",
+   "description": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 81 # Comments: 45",
+   "related": [],
+   "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 81 # Comments: 45",
+   "why": "",
+   "topics": [
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sed787b9694": {
+   "id": "sed787b9694",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T20:58:30+00:00",
+   "description": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 65 # Comments: 37",
+   "related": [],
+   "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 65 # Comments: 37",
+   "why": "",
+   "topics": [
+    "Agents"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s921e8d3603": {
+   "id": "s921e8d3603",
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-23T21:52:19+00:00",
+   "description": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+   "related": [],
+   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email…",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sfa035a9450": {
+   "id": "sfa035a9450",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-23T22:19:38+00:00",
+   "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "related": [],
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": "sca4e492657",
-  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": "sbf6839663c",
-  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": "sbb3ff95e94",
   "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai": "sb5bc40303c",
   "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "s305e0e084d",
   "https://arxiv.org/abs/2612.29581": "s893eb9a437",
@@ -18240,6 +18353,16 @@
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "s5998c93a59",
   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "s57dfb3160a",
   "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "s9160d05c2d",
-  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": "sa7524814d2"
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": "sa7524814d2",
+  "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border": "s35a9c7456e",
+  "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out": "sf6ac4f9c56",
+  "https://www.adriankrebs.ch/hn-lab-sentiment": "sdece009a35",
+  "https://blog.okturtles.org/2026/12/chelonia-bounty": "s8825afb312",
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": "s7961b417b7",
+  "https://gpumart.com/listings": "sb78a12b810",
+  "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": "s3ac06279d1",
+  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": "sed787b9694",
+  "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": "s921e8d3603",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "sfa035a9450"
  }
 }

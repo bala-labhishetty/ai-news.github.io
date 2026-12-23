@@ -11732,6 +11732,107 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "seabb91c168": {
+   "id": "seabb91c168",
+   "title": "I do not consent to be governed by AI corporations",
+   "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-22T19:28:08+00:00",
+   "description": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 401 # Comments: 191",
+   "related": [],
+   "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 401 # Comments: 191",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sf4c805d986": {
+   "id": "sf4c805d986",
+   "title": "Making AI represent knowledge more accurately using less space",
+   "link": "https://arxiv.org/abs/2612.32595",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-22T21:20:14+00:00",
+   "description": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 63 # Comments: 9",
+   "related": [],
+   "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 63 # Comments: 9",
+   "why": "",
+   "topics": [
+    "Research"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sef059b55ee": {
+   "id": "sef059b55ee",
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T22:45:37+00:00",
+   "description": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+   "related": [],
+   "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s21babb00ff": {
+   "id": "s21babb00ff",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-22T22:54:35+00:00",
+   "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+   "related": [],
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sea938a8a6c": {
+   "id": "sea938a8a6c",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T23:03:22+00:00",
+   "description": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+   "related": [],
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service.",
+   "why": "",
+   "topics": [
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s8426a1b67f": {
+   "id": "s8426a1b67f",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T23:26:22+00:00",
+   "description": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+   "related": [],
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
@@ -12394,6 +12495,12 @@
   "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": "se4e87d0308",
   "https://skepticalscience.com/ai-worse-for-climate.html": "s5d946535ff",
   "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month": "s41bdf14720",
-  "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore": "sd1de6f71c3"
+  "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore": "sd1de6f71c3",
+  "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations": "seabb91c168",
+  "https://arxiv.org/abs/2612.32595": "sf4c805d986",
+  "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock": "sef059b55ee",
+  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": "s21babb00ff",
+  "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock": "sea938a8a6c",
+  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": "s8426a1b67f"
  }
 }

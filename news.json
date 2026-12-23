@@ -1,7 +1,68 @@
 {
- "updated": "2026-12-22T22:02:29.508398+00:00",
+ "updated": "2026-12-23T02:27:20.777421+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s8426a1b67f",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-22T23:26:22+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Funding"
+   ],
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sea938a8a6c",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-22T23:03:22+00:00",
+   "topics": [
+    "Enterprise"
+   ],
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s21babb00ff",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge",
+   "published": "2026-12-22T22:54:35+00:00",
+   "topics": [
+    "Regulation",
+    "Products"
+   ],
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sef059b55ee",
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-22T22:45:37+00:00",
+   "topics": [
+    "Agents",
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sd1de6f71c3",
    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
@@ -19,6 +80,20 @@
    "top": true
   },
   {
+   "id": "sf4c805d986",
+   "title": "Making AI represent knowledge more accurately using less space",
+   "link": "https://arxiv.org/abs/2612.32595",
+   "source": "Hacker News",
+   "published": "2026-12-22T21:20:14+00:00",
+   "topics": [
+    "Research"
+   ],
+   "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 63 # Comments: 9",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
    "id": "s41bdf14720",
    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -30,7 +105,7 @@
    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s5d946535ff",
@@ -44,7 +119,7 @@
    "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 96 # Comments: 37",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "se4e87d0308",
@@ -58,7 +133,7 @@
    "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s17308d4c21",
@@ -72,7 +147,7 @@
    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sea0a5cfaeb",
@@ -100,6 +175,20 @@
     "Enterprise"
    ],
    "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "seabb91c168",
+   "title": "I do not consent to be governed by AI corporations",
+   "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source": "Hacker News",
+   "published": "2026-12-22T19:28:08+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 401 # Comments: 191",
    "why": "",
    "related": [],
    "top": false

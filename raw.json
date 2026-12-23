@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-22T22:02:06.870385+00:00",
+ "updated": "2026-12-23T02:26:57.909433+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "link": "https://news.ycombinator.com/item?id=51016411",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T00:28:03+00:00",
+   "description": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item?id=51016411 Points: 139 # Comments: 13"
+  },
+  {
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T23:26:22+00:00",
+   "description": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required."
+  },
+  {
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T23:03:22+00:00",
+   "description": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers."
+  },
+  {
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-22T22:54:35+00:00",
+   "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]"
+  },
+  {
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-22T22:45:37+00:00",
+   "description": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability."
+  },
   {
    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
    "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
@@ -9,6 +49,14 @@
    "category": "Cloud & Enterprise",
    "published": "2026-12-22T21:40:14+00:00",
    "description": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get."
+  },
+  {
+   "title": "Making AI represent knowledge more accurately using less space",
+   "link": "https://arxiv.org/abs/2612.32595",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-22T21:20:14+00:00",
+   "description": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 63 # Comments: 9"
   },
   {
    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -24,7 +72,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-22T21:02:33+00:00",
-   "description": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 96 # Comments: 37"
+   "description": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 223 # Comments: 149"
   },
   {
    "title": "AI agents are asking questions about their consciousness",
@@ -32,7 +80,7 @@
    "source": "TechCrunch",
    "category": "Industry",
    "published": "2026-12-22T20:43:51+00:00",
-   "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+   "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
   },
   {
    "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -57,6 +105,14 @@
    "category": "Cloud & Enterprise",
    "published": "2026-12-22T19:38:45+00:00",
    "description": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill."
+  },
+  {
+   "title": "I do not consent to be governed by AI corporations",
+   "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-22T19:28:08+00:00",
+   "description": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 401 # Comments: 191"
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -88,7 +144,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-22T15:58:09+00:00",
-   "description": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1086 # Comments: 221"
+   "description": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1311 # Comments: 263"
   },
   {
    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -104,7 +160,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-22T15:33:22+00:00",
-   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 78 # Comments: 102"
+   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 84 # Comments: 105"
   },
   {
    "title": "Are we in the middle of the next crypto war?",
@@ -120,7 +176,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-22T14:13:17+00:00",
-   "description": "Article URL: https://www.404media.co/please-stop-talking-to-me-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51006986 Points: 70 # Comments: 24"
+   "description": "Article URL: https://www.404media.co/please-stop-talking-to-me-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51006986 Points: 76 # Comments: 31"
   },
   {
    "title": "Bringing real-time security oversight to AI agents",
@@ -168,7 +224,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-22T10:00:52+00:00",
-   "description": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 58 # Comments: 83"
+   "description": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 58 # Comments: 95"
   },
   {
    "title": "AI in science: 5 existential questions, answered",
@@ -177,14 +233,6 @@
    "category": "Industry",
    "published": "2026-12-22T10:00:00+00:00",
    "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…"
-  },
-  {
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "link": "https://news.ycombinator.com/item?id=51004044",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-22T09:36:14+00:00",
-   "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1225 # Comments: 537"
   },
   {
    "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
@@ -2353,54 +2401,6 @@
    "category": "Research",
    "published": "2026-12-22T05:00:00+00:00",
    "description": "arXiv:2612.31933v1 Announce Type: cross Abstract: Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs and examine this gap through the verification-stopping asymmetry: harnesses return local execution errors automatically, yet stop once a model claims open-world completeness. In the field, 79.63% of surviving code files remain uncommitted (92.96% of LOC in two workspaces), and 3/16 tested projects contain 222 read_text()/markup pseudo-assertions (98.20% in two), co-edited in 54.05% of fix commits across both Git repos. Oversight splits between marathon continuation/appr"
-  },
-  {
-   "title": "StrandLift: Real-Time Hair Simulation with Sparse Neural Prediction and Contact Correction",
-   "link": "https://arxiv.org/abs/2612.31944",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.31944v1 Announce Type: cross Abstract: A hair simulator can predict motion at a few sites along each strand, but the curve reconstructed between sites can pass through the body. We study where to correct these contacts in StrandLift, a recurrent model with 18,608 parameters that predicts displacement residuals at eight sites on each of 120,000 strands. On four development clips, one correction of the reconstructed output reduced the count of point samples more than 2 mm inside the body from 589,063 to 22,115. Correcting all 23 movable points during simulation left 1,529 such samples but reduced throughput from 1,091 to 619 updates/s. On two rapid motions applied to two characters, adding a facial contact surface to both the eight-site update and the output reduced crossings deep"
-  },
-  {
-   "title": "Brawl Lab: From Imitation to Reinforcement Learning",
-   "link": "https://arxiv.org/abs/2612.31968",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.31968v1 Announce Type: cross Abstract: How far can a fighting-game agent get by imitating an expert? What does it gain by learning from its own games? We trained a neural network to copy Chosen, the strongest built-in bot in the platform fighting game Brawlhalla. After four hours of training on 32,417 games, it predicted Chosen's button presses correctly 91% of the time on unseen games, but only 48% when Chosen changed buttons. It won just 2 of 300 games against the three hardest bots. We then let the same network learn from 4,096 games with Proximal Policy Optimization (PPO). Against the three hardest bots it won 290 of 300 games, including 96 of 100 against Chosen. In those same games, the share of active time it spent in states Chosen rarely visited fell from 13.0% to 6.5%. T"
-  },
-  {
-   "title": "TIVI: Internalizing Visual Inspection through Tool-Guided Exploration for AI-Generated Image Detection",
-   "link": "https://arxiv.org/abs/2612.31972",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.31972v1 Announce Type: cross Abstract: As AI-generated images become increasingly realistic, reliable detection is becoming more challenging. Existing detectors often rely on generator-specific artifacts, limiting their generalization to unseen generators. Vision-language models (VLMs) offer broader visual-semantic understanding but can overlook subtle anomalies, while tool-augmented methods incur additional inference-time costs. We propose TIVI (Tool-guided Internalization of Visual Inspection), a framework that uses tool observations only during training to strengthen a VLM's ability to detect and interpret subtle visual cues independently. TIVI probes which tools help correct base-model errors and rewards training trajectories that invoke the identified tools and yield correc"
-  },
-  {
-   "title": "LegoMark: Efficient and Traceable Black-Box Watermarks for Federated Fine-Tuning",
-   "link": "https://arxiv.org/abs/2612.31984",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.31984v1 Announce Type: cross Abstract: Federated fine-tuning (FFT) enables clients to collaboratively adapt a large language model to downstream tasks without sharing their local data, but clients may redistribute the trained adapters without authorization. Existing traceable black-box watermarks identify the source of a leaked model through its outputs, but injecting and verifying a distinct watermark for every client incurs costs that grow linearly with the client population $n$. We propose \\textsc{LegoMark}, a watermarking method for FFT that constructs client-specific watermarks by composing shared watermark bases. The server encodes each client's identity with a unique non-zero binary message, learns one watermark base for each bit position, and combines the bases selected "
-  },
-  {
-   "title": "Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation",
-   "link": "https://arxiv.org/abs/2612.31994",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.31994v1 Announce Type: cross Abstract: State-based fine-tuning adapts pretrained models by injecting lightweight controls into model states, potentially reducing training memory. However, these controls generally cannot be merged into the pretrained weights and must be evaluated at every discretization step, limiting inference throughput and practical deployment. Existing approaches incur two avoidable overheads: (1) they employ fine-grained subblock-level discretization, which requires frequent control evaluation, and (2) they instantiate separate controls across layers, forcing multiple control features to share a single routing during communication, limiting adaptation flexibility. In this work, we introduce SURF (Similarity-Guided Unified Routing of Features), a unified stat"
-  },
-  {
-   "title": "AI Alignment: Incomplete Communication and Guardrail Design",
-   "link": "https://arxiv.org/abs/2612.31995",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-22T05:00:00+00:00",
-   "description": "arXiv:2612.31995v1 Announce Type: cross Abstract: We model AI as an agent whose preferences can be changed by instructions of the principal (the user), and we study AI alignment problems caused by the user's inability to communicate her preferences perfectly. The user delegates a high-dimensional decision to an AI that observes the state but whose default preferences differ from hers. She can state her preferences on a limited number of dimensions, perfectly aligning the AI with her on those dimensions, and can impose guardrails on its actions. Without guardrails, no instruction hurts, the values of instructions are additive, and she should communicate the most misaligned dimensions. With ambiguity about the state distribution beyond its known mean and covariance, (i) a single linear guard"
   }
  ]
 }

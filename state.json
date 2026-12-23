@@ -1,38 +1,5 @@
 {
  "stories": {
-  "sc42d354102": {
-   "id": "sc42d354102",
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-20T11:59:15+00:00",
-   "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-   "related": [],
-   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
-   "why": "",
-   "topics": [
-    "Funding",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s42f62d9a91": {
-   "id": "s42f62d9a91",
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-20T16:10:00+00:00",
-   "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-   "related": [],
-   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "sca4e492657": {
    "id": "sca4e492657",
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -6064,22 +6031,6 @@
    ],
    "summary_by": "heuristic"
   },
-  "s49db83e253": {
-   "id": "s49db83e253",
-   "title": "Ask HN: Future of AI?",
-   "link": "https://news.ycombinator.com/item?id=50977135",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-20T14:12:38+00:00",
-   "description": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? Comments URL: https://news.ycombinator.com/item?id=50977135 Points: 182 # Comments: 421",
-   "related": [],
-   "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future?",
-   "why": "",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
   "s1c9692f315": {
    "id": "s1c9692f315",
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -11691,7 +11642,13 @@
    "category": "Industry",
    "published": "2026-12-22T21:13:30+00:00",
    "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "related": [],
+   "related": [
+    {
+     "source": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+     "title": "Friend’s AI pendant is now $999 per month"
+    }
+   ],
    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
    "why": "",
    "topics": [
@@ -17140,11 +17097,177 @@
     "Funding"
    ],
    "summary_by": "heuristic"
+  },
+  "s49db83e253": {
+   "id": "s49db83e253",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "link": "https://news.ycombinator.com/item?id=51020354",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T08:57:45+00:00",
+   "description": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the per",
+   "related": [],
+   "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s6c0ddd2485": {
+   "id": "s6c0ddd2485",
+   "title": "This $99 phone has a vibe-codable OS",
+   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T10:39:56+00:00",
+   "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+   "related": [],
+   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
+   "why": "",
+   "topics": [
+    "Open source",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s544dbd742c": {
+   "id": "s544dbd742c",
+   "title": "No human in the loop",
+   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T12:00:00+00:00",
+   "description": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+   "related": [],
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s6ec7e19a83": {
+   "id": "s6ec7e19a83",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T12:30:00+00:00",
+   "description": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
+   "related": [],
+   "summary": "Last month, I got a strange email from Meta.",
+   "why": "",
+   "topics": [
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s51157f84ee": {
+   "id": "s51157f84ee",
+   "title": "The Great AI Freakout Is Coming",
+   "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T13:24:42+00:00",
+   "description": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 114 # Comments: 196",
+   "related": [],
+   "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 114 # Comments: 196",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "scaf11fb467": {
+   "id": "scaf11fb467",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "link": "https://github.com/erfanzar/inferrex",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T13:43:24+00:00",
+   "description": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 198 # Comments: 45",
+   "related": [],
+   "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 198 # Comments: 45",
+   "why": "",
+   "topics": [
+    "Open source"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s5998c93a59": {
+   "id": "s5998c93a59",
+   "title": "Claude is refusing to do a ton of math now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T15:13:22+00:00",
+   "description": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+   "related": [],
+   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s57dfb3160a": {
+   "id": "s57dfb3160a",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T16:07:21+00:00",
+   "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+   "related": [],
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s9160d05c2d": {
+   "id": "s9160d05c2d",
+   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-23T16:21:50+00:00",
+   "description": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+   "related": [],
+   "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sa7524814d2": {
+   "id": "sa7524814d2",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-23T16:43:29+00:00",
+   "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "related": [],
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "why": "",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "sc42d354102",
-  "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld": "s42f62d9a91",
   "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": "sca4e492657",
   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": "sbf6839663c",
   "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": "sbb3ff95e94",
@@ -17483,7 +17606,6 @@
   "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": "s6d7f51d51a",
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "s50c18b99e2",
   "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "s73718ec6f8",
-  "https://news.ycombinator.com/item": "s49db83e253",
   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "s1c9692f315",
   "https://openai.com/index/introducing-gpt-6-2-cyber": "s996a2b0ffa",
   "https://danclark.org/blog/anthropic-verified-ai-guardrails": "seac6358bcb",
@@ -18107,6 +18229,17 @@
   "https://arxiv.org/abs/2602.22413": "sad6c874aa0",
   "https://arxiv.org/abs/2604.10219": "s2f403edf6c",
   "https://arxiv.org/abs/2604.10333": "s8de331c284",
-  "https://arxiv.org/abs/2604.11307": "s59a7b4700d"
+  "https://arxiv.org/abs/2604.11307": "s59a7b4700d",
+  "https://news.ycombinator.com/item": "s49db83e253",
+  "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": "s6c0ddd2485",
+  "https://www.theverge.com/features/1055139/no-human-in-the-loop": "s544dbd742c",
+  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": "s6ec7e19a83",
+  "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming": "s51157f84ee",
+  "https://github.com/erfanzar/inferrex": "scaf11fb467",
+  "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": "s41bdf14720",
+  "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "s5998c93a59",
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "s57dfb3160a",
+  "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "s9160d05c2d",
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": "sa7524814d2"
  }
 }

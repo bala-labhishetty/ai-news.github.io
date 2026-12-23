@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-23T10:12:25.327834+00:00",
+ "updated": "2026-12-23T17:23:59.869243+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-23T16:43:29+00:00",
+   "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+  },
+  {
+   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-23T16:21:50+00:00",
+   "description": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish."
+  },
+  {
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T16:07:21+00:00",
+   "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]"
+  },
+  {
+   "title": "Claude is refusing to do a ton of math now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T15:13:22+00:00",
+   "description": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]"
+  },
+  {
+   "title": "Friend’s AI pendant is now $999 per month",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T14:03:21+00:00",
+   "description": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]"
+  },
+  {
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "link": "https://github.com/erfanzar/inferrex",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T13:43:24+00:00",
+   "description": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 198 # Comments: 45"
+  },
+  {
+   "title": "The Great AI Freakout Is Coming",
+   "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T13:24:42+00:00",
+   "description": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 114 # Comments: 196"
+  },
+  {
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T12:30:00+00:00",
+   "description": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]"
+  },
+  {
+   "title": "No human in the loop",
+   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T12:00:00+00:00",
+   "description": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
+  },
+  {
+   "title": "This $99 phone has a vibe-codable OS",
+   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-23T10:39:56+00:00",
+   "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]"
+  },
+  {
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "link": "https://news.ycombinator.com/item?id=51020354",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-23T08:57:45+00:00",
+   "description": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the per"
+  },
   {
    "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
    "link": "https://arxiv.org/abs/2612.35591",
@@ -2313,94 +2401,6 @@
    "category": "Research",
    "published": "2026-12-23T05:00:00+00:00",
    "description": "arXiv:2404.07934v2 Announce Type: replace Abstract: Goal Recognition is the task by which an observer aims to discern the goals that correspond to plans that comply with the perceived behavior of subject agents given as a sequence of observations. Research on Goal Recognition as Planning encompasses reasoning about the model of a planning task, the observations, and the goals using planning techniques, resulting in very efficient recognition approaches. In this article, we design a novel recognition approach that relies on the Operator-Counting framework, propose new constraints, and analyze these constraints' properties both theoretically and empirically. The Operator-Counting framework is a technique that efficiently computes heuristic estimates of cost-to-goal using Integer/Linear Progr"
-  },
-  {
-   "title": "Cost-Effective Communication: An Auction-based Method for Language Agent Interaction",
-   "link": "https://arxiv.org/abs/2511.13193",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2511.13193v4 Announce Type: replace Abstract: Multi-agent systems (MAS) built on large language models (LLMs) often suffer from inefficient \"free-for-all\" communication, leading to exponential token costs and low signal-to-noise ratios that hinder their practical deployment. We challenge the notion that more communication is always beneficial, hypothesizing instead that the core issue is the absence of resource rationality. We argue that \"free\" communication, by ignoring the principle of scarcity, inherently breeds inefficiency and unnecessary expenses. To address this, we introduce the Dynamic Auction-based Language Agent (DALA), a novel framework that treats communication bandwidth as a scarce and tradable resource. Specifically, our DALA regards inter-agent communication as a cent"
-  },
-  {
-   "title": "AI can effectively promote belief in conspiracies unless truth constrained",
-   "link": "https://arxiv.org/abs/2601.05050",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2601.05050v4 Announce Type: replace Abstract: Large language models (LLMs) are persuasive across many contexts, yet it remains unclear whether this persuasive power advantages accuracy or whether bad actors can just as easily use LLMs to promote misbeliefs. We investigate this question across four experiments in which participants (N = 3,996 Americans) discussed a conspiracy theory they were uncertain about with an LLM instructed to argue either against (\"debunking\") or for (\"bunking\") that conspiracy. Across several frontier models (with standard guardrails, but prompted to permit fabrications), we found no consistent truth advantage: LLMs substantially increased and decreased average conspiracy belief, and participants in the bunking condition appraised the LLM more positively than"
-  },
-  {
-   "title": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
-   "link": "https://arxiv.org/abs/2601.08079",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2601.08079v2 Announce Type: replace Abstract: Complex reasoning in tool-augmented agent frameworks is inherently long-horizon, causing reasoning traces and transient tool artifacts to accumulate and strain the bounded working context of large language models. Without explicit memory mechanisms, such accumulation disrupts logical continuity and undermines task alignment. This positions memory not as an auxiliary efficiency concern, but as a core component for sustaining coherent, goal-directed reasoning over long horizons. We propose MemoBrain, an executive memory model for tool-augmented agents that constructs a dependency-aware memory over reasoning steps, capturing salient intermediate states and their logical relations. Operating as a co-pilot alongside the reasoning agent, MemoBr"
-  },
-  {
-   "title": "Improving LLM Reasoning with Homophily-aware Structural and Semantic Text-Attributed Graph Compression",
-   "link": "https://arxiv.org/abs/2601.08187",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2601.08187v4 Announce Type: replace Abstract: Large language models (LLMs) have demonstrated promising capabilities in Text-Attributed Graph (TAG) understanding. Recent studies typically focus on verbalizing the graph structures via handcrafted prompts, feeding the target node and its neighborhood context into LLMs. However, constrained by the context window, existing methods mainly resort to random sampling, often implemented via dropping node/edge randomly, which inevitably introduces noise and cause reasoning instability. We argue that graphs inherently contain rich structural and semantic information, and that their effective exploitation can unlock potential gains in LLMs reasoning performance. To this end, we propose Homophily-aware Structural and Semantic Compression for LLMs "
-  },
-  {
-   "title": "Do Reasoning Models Enhance Embedding Models?",
-   "link": "https://arxiv.org/abs/2601.21192",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2601.21192v2 Announce Type: replace Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) makes large language models better problem solvers, but does it also make their representations better foundations for text embeddings? We compare embedding models initialized from matched base backbones and backbones tuned with RLVR, using identical recipes for contrastive learning. Across MTEB Multilingual, MTEB Code, and BRIGHT, RLVR initialization provides no consistent advantage: the absolute paired mean differences reach at most 0.67 points. To explain this result, we introduce Hierarchical Representation Similarity Analysis (HRSA), which separates three properties often conflated by a single similarity measure: feature correspondence at the coordinate level, global and local man"
-  },
-  {
-   "title": "RecNet: Self-Evolving Preference Propagation for Agentic Recommender Systems",
-   "link": "https://arxiv.org/abs/2601.21609",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2601.21609v2 Announce Type: replace Abstract: Agentic recommender systems leverage Large Language Models (LLMs) to model complex user behaviors and support personalized decision-making. However, existing methods primarily model preference changes based on explicit user-item interactions, which are sparse, noisy, and unable to reflect the real-time, mutual influences among users and items. To address these limitations, we propose RecNet, a self-evolving preference propagation framework that proactively propagates real-time preference updates across related users and items. RecNet consists of two complementary phases. In the forward phase, the centralized preference routing mechanism leverages router agents to integrate preference updates and dynamically propagate them to the most rele"
-  },
-  {
-   "title": "When LLM Routers Overpay: The Cost of Strong-Model Preference",
-   "link": "https://arxiv.org/abs/2602.03478",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2602.03478v3 Announce Type: replace Abstract: LLM routing aims to reduce inference costs by assigning easy queries to less expensive models and reserving stronger models for cases in which they are needed. However, we find that existing routers often violate this principle under loose cost budgets: as the budget increases, they increasingly select the strongest and most expensive model even when less expensive feasible candidates provide comparable or identical utility. We refer to this behavior as strong-model over-selection under loose budgets. Our analysis shows that ambiguity alone does not explain this phenomenon. Substantial overpayment can arise when differently priced models offer equivalent or near-equivalent utility and the router retains a persistent model-level preference"
-  },
-  {
-   "title": "Learning When to Abstain: Jury Theorems for Epistemic Filtering",
-   "link": "https://arxiv.org/abs/2602.22413",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2602.22413v4 Announce Type: replace Abstract: The Condorcet Jury Theorem illustrates how a group of individually fallible agents can become increasingly reliable by pooling their judgments. Yet, can a group benefit from some of its members remaining silent? While abstention reduces the number of judgments aggregated, it may improve their epistemic quality. We investigate this tension when agents learn about their initially unknown competencies through feedback on previous judgments. By characterizing how quickly collective decisions converge to the truth, we show that even individually reliable agents may benefit the collective by abstaining. We derive an optimal participation threshold that depends on participant competence and show why more accurate self-assessment need not improve"
-  },
-  {
-   "title": "Cognitive Pivot Points and Visual Anchoring: Unveiling and Rectifying Hallucinations in Multimodal Reasoning Models",
-   "link": "https://arxiv.org/abs/2604.10219",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2604.10219v3 Announce Type: replace Abstract: Multimodal Large Reasoning Models (MLRMs) have achieved remarkable strides in visual reasoning through test time compute scaling, yet long chain reasoning remains prone to hallucinations. We identify a concerning phenomenon termed the Reasoning Vision Truth Disconnect (RVTD): hallucinations are strongly correlated with cognitive bifurcation points that often exhibit high entropy states. We attribute this vulnerability to a breakdown in visual semantic anchoring, localized within the network's intermediate layers; specifically, during these high uncertainty transitions, the model fails to query visual evidence, reverting instead to language priors. Consequently, we advocate a shift from solely outcome level supervision to augmenting it wit"
-  },
-  {
-   "title": "Zero-shot World Models Are Developmentally Efficient Learners",
-   "link": "https://arxiv.org/abs/2604.10333",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2604.10333v3 Announce Type: replace Abstract: Young children demonstrate early abilities to understand their physical world, estimating depth, motion, object coherence, interactions, and many other aspects of physical scene understanding. Children are both data-efficient and flexible cognitive systems, creating competence despite extremely limited training data, while generalizing to myriad untrained tasks -- a major challenge even for today's best AI systems. Here we introduce a novel computational hypothesis for these abilities, the Zero-shot World Model (ZWM). ZWM is based on three principles: a sparse temporally-factored predictor that decouples appearance from dynamics; zero-shot estimation through approximate causal inference; and composition of inferences to build more complex"
-  },
-  {
-   "title": "PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers",
-   "link": "https://arxiv.org/abs/2604.11307",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2604.11307v2 Announce Type: replace Abstract: Leveraging Multi-modal Large Language Models (MLLMs) to accelerate frontier scientific research is promising, yet how to rigorously evaluate such systems remains unclear. Existing benchmarks mainly focus on single-document understanding, whereas real scientific workflows require integrating evidence from multiple papers, including their text, tables, and figures. As a result, multi-modal, multi-document scientific reasoning remains underexplored and lacks systematic evaluation. To address this gap, we introduce PaperScope, a multi-modal multi-document benchmark designed for agentic deep research. PaperScope presents three advantages: (1) Structured scientific grounding. It is built on a knowledge graph of over 2,000 AI papers spanning thr"
   }
  ]
 }

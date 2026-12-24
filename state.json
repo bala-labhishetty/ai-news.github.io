@@ -1,291 +1,5 @@
 {
  "stories": {
-  "s4b502bee87": {
-   "id": "s4b502bee87",
-   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-21T18:55:13+00:00",
-   "description": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
-   "related": [],
-   "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey.",
-   "why": "",
-   "topics": [
-    "Open source",
-    "Infrastructure",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s621fffd28b": {
-   "id": "s621fffd28b",
-   "title": "Cyber security LLM training and long-context inference at TrendAI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-21T18:57:41+00:00",
-   "description": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
-   "related": [],
-   "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25…",
-   "why": "",
-   "topics": [
-    "Models",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s60c0e7ed2f": {
-   "id": "s60c0e7ed2f",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-21T19:00:00+00:00",
-   "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-   "related": [],
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
-   "why": "",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sfa2c2fbdf2": {
-   "id": "sfa2c2fbdf2",
-   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-   "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-21T19:00:09+00:00",
-   "description": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
-   "related": [],
-   "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Developer tools",
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sfd5314a234": {
-   "id": "sfd5314a234",
-   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-21T19:01:49+00:00",
-   "description": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
-   "related": [],
-   "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sca72581ccd": {
-   "id": "sca72581ccd",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-21T19:26:41+00:00",
-   "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-   "related": [],
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s353ec62059": {
-   "id": "s353ec62059",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-21T19:30:00+00:00",
-   "description": "Pricing will remain the same for both models.",
-   "related": [],
-   "summary": "Pricing will remain the same for both models.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf3f3be545e": {
-   "id": "sf3f3be545e",
-   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-21T19:48:44+00:00",
-   "description": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
-   "related": [],
-   "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle.",
-   "why": "",
-   "topics": [
-    "Agents"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s71764760ee": {
-   "id": "s71764760ee",
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "link": "https://commontraces.org/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-21T19:52:37+00:00",
-   "description": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 412 # Comments: 46",
-   "related": [],
-   "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 412 # Comments: 46",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Open source"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sdd8070af33": {
-   "id": "sdd8070af33",
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-21T19:58:28+00:00",
-   "description": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-   "related": [],
-   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s803ea778c4": {
-   "id": "s803ea778c4",
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-21T20:14:47+00:00",
-   "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "related": [],
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "why": "",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s83d30b4ca2": {
-   "id": "s83d30b4ca2",
-   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-   "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-21T21:20:55+00:00",
-   "description": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
-   "related": [],
-   "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Funding",
-    "Research"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s6d7f51d51a": {
-   "id": "s6d7f51d51a",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-21T21:35:40+00:00",
-   "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "related": [],
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s50c18b99e2": {
-   "id": "s50c18b99e2",
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-21T21:55:48+00:00",
-   "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "related": [],
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s73718ec6f8": {
-   "id": "s73718ec6f8",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-21T23:05:26+00:00",
-   "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
-   "related": [],
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s774f7412d1": {
-   "id": "s774f7412d1",
-   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-   "link": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-21T20:35:49+00:00",
-   "description": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc Comments URL: https://news.ycombinator.com/item?id=50996897 Points: 51 # Comments: 3",
-   "related": [],
-   "summary": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc Comments URL: https://news.ycombinator.com/item?id=50996897 Points: 51 # Comments: 3",
-   "why": "",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sdf811de4e4": {
-   "id": "sdf811de4e4",
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-   "link": "https://iacr.org/policy/ai_statement.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-21T22:56:11+00:00",
-   "description": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 84 # Comments: 18",
-   "related": [],
-   "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 84 # Comments: 18",
-   "why": "",
-   "topics": [
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
   "sab94c1a216": {
    "id": "sab94c1a216",
    "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
@@ -16958,26 +16672,42 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "s47edcb05fd": {
+   "id": "s47edcb05fd",
+   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+   "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-24T17:17:48+00:00",
+   "description": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 55 # Comments: 17",
+   "related": [],
+   "summary": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 55 # Comments: 17",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s95c68ee570": {
+   "id": "s95c68ee570",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-24T22:32:42+00:00",
+   "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "related": [],
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos": "s4b502bee87",
-  "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": "s621fffd28b",
-  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "s60c0e7ed2f",
-  "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift": "sfa2c2fbdf2",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": "sfd5314a234",
-  "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead": "sca72581ccd",
-  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills": "s353ec62059",
-  "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore": "sf3f3be545e",
-  "https://commontraces.org": "s71764760ee",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws": "sdd8070af33",
-  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": "s803ea778c4",
-  "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation": "s83d30b4ca2",
-  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": "s6d7f51d51a",
-  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "s50c18b99e2",
-  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "s73718ec6f8",
-  "https://www.youtube.com/watch": "s774f7412d1",
-  "https://iacr.org/policy/ai_statement.html": "sdf811de4e4",
   "https://arxiv.org/abs/2612.31364": "sab94c1a216",
   "https://arxiv.org/abs/2612.31382": "s42c4d6c67b",
   "https://arxiv.org/abs/2612.31455": "s93c4d2c5cd",
@@ -17920,6 +17650,8 @@
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": "sef080b5efb",
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": "s030bc2c4c8",
   "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year": "se1e483354d",
-  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "sdd87d41dc2"
+  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "sdd87d41dc2",
+  "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell": "s47edcb05fd",
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": "s95c68ee570"
  }
 }

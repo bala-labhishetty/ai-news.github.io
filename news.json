@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T18:49:23.137322+00:00",
+ "updated": "2026-12-24T23:30:07.214676+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s95c68ee570",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
+   "published": "2026-12-24T22:32:42+00:00",
+   "topics": [
+    "Agents",
+    "Developer tools"
+   ],
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sdd87d41dc2",
    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -13,6 +28,20 @@
     "Products"
    ],
    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s47edcb05fd",
+   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+   "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+   "source": "Hacker News",
+   "published": "2026-12-24T17:17:48+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 55 # Comments: 17",
    "why": "",
    "related": [],
    "top": true
@@ -60,7 +89,7 @@
    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sec3aab4dd0",
@@ -75,7 +104,7 @@
    "summary": "Everyone hates data centers.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sd259095bd8",
@@ -14808,258 +14837,6 @@
     "Regulation"
    ],
    "summary": "arXiv:2612.32096v1 Announce Type: cross Abstract: Large language model (LLM) agents can now carry out cyber attacks autonomously.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s73718ec6f8",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "source": "The Verge",
-   "published": "2026-12-21T23:05:26+00:00",
-   "topics": [
-    "Regulation",
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sdf811de4e4",
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-   "link": "https://iacr.org/policy/ai_statement.html",
-   "source": "Hacker News",
-   "published": "2026-12-21T22:56:11+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 84 # Comments: 18",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s50c18b99e2",
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T21:55:48+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6d7f51d51a",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T21:35:40+00:00",
-   "topics": [
-    "Models",
-    "Enterprise"
-   ],
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s83d30b4ca2",
-   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-   "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-21T21:20:55+00:00",
-   "topics": [
-    "Agents",
-    "Funding",
-    "Research"
-   ],
-   "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s774f7412d1",
-   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-   "link": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-   "source": "Hacker News",
-   "published": "2026-12-21T20:35:49+00:00",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary": "Article URL: https://www.youtube.com/watch?v=-x8V1sE9WLc Comments URL: https://news.ycombinator.com/item?id=50996897 Points: 51 # Comments: 3",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s803ea778c4",
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T20:14:47+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sdd8070af33",
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-21T19:58:28+00:00",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s71764760ee",
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "link": "https://commontraces.org/",
-   "source": "Hacker News",
-   "published": "2026-12-21T19:52:37+00:00",
-   "topics": [
-    "Agents",
-    "Open source"
-   ],
-   "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 412 # Comments: 46",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sf3f3be545e",
-   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-21T19:48:44+00:00",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s353ec62059",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T19:30:00+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "Pricing will remain the same for both models.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sca72581ccd",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "source": "MIT Tech Review",
-   "published": "2026-12-21T19:26:41+00:00",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sfd5314a234",
-   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-21T19:01:49+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sfa2c2fbdf2",
-   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-   "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-21T19:00:09+00:00",
-   "topics": [
-    "Regulation",
-    "Developer tools",
-    "Enterprise"
-   ],
-   "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s60c0e7ed2f",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "source": "The Verge",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s621fffd28b",
-   "title": "Cyber security LLM training and long-context inference at TrendAI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-21T18:57:41+00:00",
-   "topics": [
-    "Models",
-    "Infrastructure"
-   ],
-   "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s4b502bee87",
-   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-21T18:55:13+00:00",
-   "topics": [
-    "Open source",
-    "Infrastructure",
-    "Products"
-   ],
-   "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey.",
    "why": "",
    "related": [],
    "top": false

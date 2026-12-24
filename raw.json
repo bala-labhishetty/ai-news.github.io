@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T18:49:00.353367+00:00",
+ "updated": "2026-12-24T23:29:43.764419+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-24T22:32:42+00:00",
+   "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
   {
    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -9,6 +17,14 @@
    "category": "Industry",
    "published": "2026-12-24T18:00:00+00:00",
    "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
+  },
+  {
+   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+   "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-24T17:17:48+00:00",
+   "description": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 55 # Comments: 17"
   },
   {
    "title": "Why tech made us feel insane this year",
@@ -56,7 +72,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-24T11:33:09+00:00",
-   "description": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 862 # Comments: 511"
+   "description": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1039 # Comments: 633"
   },
   {
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -2385,22 +2401,6 @@
    "category": "Research",
    "published": "2026-12-24T05:00:00+00:00",
    "description": "arXiv:2611.22174v2 Announce Type: replace Abstract: General-purpose behavior models increasingly internalize broad procedural knowledge during training, making their adaptation to new goals and skill interfaces less a problem of learning entirely new behaviors than of reconfiguring existing competence. We study this capability as reconfigurability, the ability to realize new behaviors by cost-efficiently restructuring existing components and relations under sparse governing information, where task specifications provide high-level goals and procedure specifications expose a limited set of reusable factors, leaving the concrete bindings and compositions required for execution underdetermined. We propose RecPo, a framework that represents skills task-agnostically through multiple procedure v"
-  },
-  {
-   "title": "Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching",
-   "link": "https://arxiv.org/abs/2611.22238",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2611.22238v2 Announce Type: replace Abstract: Coding agents repeatedly send their conversation history to a language model. Adding useful code may reduce search, while removing old tool outputs may shorten later prompts. But do these changes reduce the cost of solving a task? We study this as a measurement problem in more than 20,000 runs of open models on SWE-bench Verified, SWE-bench and Loc-Bench. We account separately for uncached input, cached input and output tokens. Three findings emerge. First, in our main evidence-package experiments, retrieved code reduces read and search commands by 18--34%, but increases cost by 33--42% when cached input costs one tenth of uncached input, without a measurable improvement in resolution. Second, removing old observations can either save mon"
-  },
-  {
-   "title": "Done, But Still Working: Anytime Evaluation of When Coding Agents Should Stop",
-   "link": "https://arxiv.org/abs/2611.22901",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2611.22901v2 Announce Type: replace Abstract: Coding agents often continue working after their own tests pass. Does this additional work improve the patch, and how much could be saved by stopping earlier? We study these questions through anytime evaluation: replaying recorded runs, scoring intermediate patches with hidden tests, and measuring the cost incurred at each step. For policies that only stop a run or select an earlier patch, this allows paired comparisons without generating new trajectories, provided replay preserves the relevant states. Across about 6,000 runs of eight open models in two scaffolds on SWE-bench Verified, we find substantial differences in the value of continued work. The hindsight saving available at passing self-tests ranges from under 1% to 57%, depending"
   }
  ]
 }

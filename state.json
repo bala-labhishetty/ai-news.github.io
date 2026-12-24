@@ -1,39 +1,5 @@
 {
  "stories": {
-  "sb5bc40303c": {
-   "id": "sb5bc40303c",
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-21T01:00:00+00:00",
-   "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-   "related": [],
-   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s305e0e084d": {
-   "id": "s305e0e084d",
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-21T02:03:04+00:00",
-   "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-   "related": [],
-   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
-   "why": "",
-   "topics": [
-    "Models",
-    "Open source",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
   "s893eb9a437": {
    "id": "s893eb9a437",
    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
@@ -5979,103 +5945,6 @@
     "Regulation",
     "Infrastructure",
     "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s1c9692f315": {
-   "id": "s1c9692f315",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-21T00:00:00+00:00",
-   "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "related": [],
-   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s996a2b0ffa": {
-   "id": "s996a2b0ffa",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "source": "OpenAI",
-   "category": "AI Labs",
-   "published": "2026-12-21T00:00:00+00:00",
-   "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "related": [],
-   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "seac6358bcb": {
-   "id": "seac6358bcb",
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-21T00:41:17+00:00",
-   "description": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 600 # Comments: 218",
-   "related": [],
-   "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 600 # Comments: 218",
-   "why": "",
-   "topics": [
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "seeec5d9c85": {
-   "id": "seeec5d9c85",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-21T01:30:52+00:00",
-   "description": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 565 # Comments: 130",
-   "related": [],
-   "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 565 # Comments: 130",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s8d7b033f16": {
-   "id": "s8d7b033f16",
-   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-   "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-21T01:45:19+00:00",
-   "description": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 190 # Comments: 136",
-   "related": [],
-   "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 190 # Comments: 136",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "safd5721058": {
-   "id": "safd5721058",
-   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-   "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-21T01:58:31+00:00",
-   "description": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 326 # Comments: 221",
-   "related": [],
-   "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 326 #…",
-   "why": "",
-   "topics": [
-    "Research"
    ],
    "summary_by": "heuristic"
   },
@@ -17381,11 +17250,45 @@
     "Safety"
    ],
    "summary_by": "heuristic"
+  },
+  "sf893644184": {
+   "id": "sf893644184",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-23T23:54:25+00:00",
+   "description": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+   "related": [],
+   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick.",
+   "why": "",
+   "topics": [
+    "Infrastructure",
+    "Developer tools",
+    "Enterprise"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s387e9364dd": {
+   "id": "s387e9364dd",
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-24T01:38:04+00:00",
+   "description": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+   "related": [],
+   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai": "sb5bc40303c",
-  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "s305e0e084d",
   "https://arxiv.org/abs/2612.29581": "s893eb9a437",
   "https://arxiv.org/abs/2612.29645": "sb8cbc89d03",
   "https://arxiv.org/abs/2612.29654": "s91b99727eb",
@@ -17719,12 +17622,6 @@
   "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": "s6d7f51d51a",
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "s50c18b99e2",
   "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "s73718ec6f8",
-  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "s1c9692f315",
-  "https://openai.com/index/introducing-gpt-6-2-cyber": "s996a2b0ffa",
-  "https://danclark.org/blog/anthropic-verified-ai-guardrails": "seac6358bcb",
-  "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": "seeec5d9c85",
-  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "s8d7b033f16",
-  "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "safd5721058",
   "https://www.youtube.com/watch": "s774f7412d1",
   "https://iacr.org/policy/ai_statement.html": "sdf811de4e4",
   "https://arxiv.org/abs/2612.31364": "sab94c1a216",
@@ -18363,6 +18260,8 @@
   "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": "s3ac06279d1",
   "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": "sed787b9694",
   "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": "s921e8d3603",
-  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "sfa035a9450"
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "sfa035a9450",
+  "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": "sf893644184",
+  "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": "s387e9364dd"
  }
 }

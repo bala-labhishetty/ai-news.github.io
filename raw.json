@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T23:02:23.310777+00:00",
+ "updated": "2026-12-24T03:20:46.577660+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-24T01:38:04+00:00",
+   "description": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+  },
+  {
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-23T23:54:25+00:00",
+   "description": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team."
+  },
   {
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -24,7 +40,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T20:58:30+00:00",
-   "description": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 65 # Comments: 37"
+   "description": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 92 # Comments: 78"
   },
   {
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -32,7 +48,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T19:56:25+00:00",
-   "description": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 81 # Comments: 45"
+   "description": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 125 # Comments: 67"
   },
   {
    "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
@@ -40,7 +56,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T19:34:22+00:00",
-   "description": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 57 # Comments: 89"
+   "description": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 59 # Comments: 95"
   },
   {
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -56,7 +72,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T18:20:05+00:00",
-   "description": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 62 # Comments: 34"
+   "description": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 62 # Comments: 35"
   },
   {
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
@@ -64,7 +80,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T17:46:50+00:00",
-   "description": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 286 # Comments: 139"
+   "description": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 362 # Comments: 175"
   },
   {
    "title": "See the data behind our investigation of deaths at the border",
@@ -128,7 +144,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T13:43:24+00:00",
-   "description": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 288 # Comments: 81"
+   "description": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 311 # Comments: 94"
   },
   {
    "title": "The great AI freakout is coming",
@@ -136,7 +152,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-23T13:24:42+00:00",
-   "description": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 164 # Comments: 292"
+   "description": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 189 # Comments: 313"
   },
   {
    "title": "Meta is glasslighting me on smart glasses privacy",
@@ -2385,22 +2401,6 @@
    "category": "Research",
    "published": "2026-12-23T05:00:00+00:00",
    "description": "arXiv:2612.37577v1 Announce Type: cross Abstract: Real-time control of high-rate scientific instruments requires fast and deterministic machine-learning inference that is tightly integrated with data acquisition and communication hardware. We present an ultra-low-latency inference engine that combines statically scheduled Language Processing Unit execution, an FPGA-based interface, and optimized host networking that is together evaluated against demonstrative scientific models from magnetic confinement fusion-energy and x-ray free-electron laser domains. End-to-end measurements show that data movement can dominate the inference-accelerator execution time while kernel-bypass networking and low-precision I/O reduce overall latency as well as timing variability with negligible loss of numeric"
-  },
-  {
-   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-   "link": "https://arxiv.org/abs/2612.37602",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37602v1 Announce Type: cross Abstract: We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only"
-  },
-  {
-   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "link": "https://arxiv.org/abs/2612.37610",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-23T05:00:00+00:00",
-   "description": "arXiv:2612.37610v1 Announce Type: cross Abstract: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to s"
   }
  ]
 }

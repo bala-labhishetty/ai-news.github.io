@@ -1,7 +1,96 @@
 {
- "updated": "2026-12-24T11:36:46.278771+00:00",
+ "updated": "2026-12-24T18:49:23.137322+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sdd87d41dc2",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
+   "published": "2026-12-24T18:00:00+00:00",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "se1e483354d",
+   "title": "Why tech made us feel insane this year",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch",
+   "published": "2026-12-24T16:01:28+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s030bc2c4c8",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch",
+   "published": "2026-12-24T15:00:00+00:00",
+   "topics": [
+    "Models",
+    "Products"
+   ],
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sef080b5efb",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge",
+   "published": "2026-12-24T13:08:03+00:00",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Safety"
+   ],
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sec3aab4dd0",
+   "title": "The night sky is not your server farm",
+   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "source": "The Verge",
+   "published": "2026-12-24T12:00:00+00:00",
+   "topics": [
+    "Infrastructure",
+    "Products"
+   ],
+   "summary": "Everyone hates data centers.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sd259095bd8",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "source": "Hacker News",
+   "published": "2026-12-24T11:33:09+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 862 # Comments: 511",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "s59aa7564c3",
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -16,7 +105,7 @@
    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s6ef33df76d",
@@ -30,7 +119,7 @@
    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "se63e52fb5a",
@@ -46,7 +135,7 @@
    "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sbb9c75c3b0",
@@ -62,7 +151,7 @@
    "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sc787554bca",
@@ -78,7 +167,7 @@
    "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s0b4b8d8f52",
@@ -14971,227 +15060,6 @@
     "Products"
    ],
    "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s054103a344",
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T18:13:37+00:00",
-   "topics": [
-    "Safety",
-    "Developer tools"
-   ],
-   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6576477da3",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "source": "Hugging Face",
-   "published": "2026-12-21T18:12:39+00:00",
-   "topics": [
-    "Open source"
-   ],
-   "summary": "",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s4c66e0b85e",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T18:05:35+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s5c9f69a453",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T17:42:29+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd7185ea5b9",
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "source": "Hugging Face",
-   "published": "2026-12-21T17:08:49+00:00",
-   "topics": [
-    "Open source",
-    "Agents",
-    "Regulation"
-   ],
-   "summary": "",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s20c8fe844b",
-   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T17:00:00+00:00",
-   "topics": [
-    "Models",
-    "Agents",
-    "Funding"
-   ],
-   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s493362d807",
-   "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-   "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-   "source": "Hacker News",
-   "published": "2026-12-21T16:49:21+00:00",
-   "topics": [
-    "Models",
-    "Research"
-   ],
-   "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s83ded02c4e",
-   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T16:42:11+00:00",
-   "topics": [
-    "Agents",
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sb2314f97e6",
-   "title": "70 of our most helpful tips and prompts of 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-   "source": "Google AI",
-   "published": "2026-12-21T16:00:00+00:00",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6f66ab28bc",
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "source": "The Verge",
-   "published": "2026-12-21T15:00:00+00:00",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary": "This interview has been lightly edited by length and clarity.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s239a2d3d90",
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T14:52:36+00:00",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sbc70442d24",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch",
-   "published": "2026-12-21T14:34:10+00:00",
-   "topics": [
-    "Models",
-    "Research"
-   ],
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6c6bf9729b",
-   "title": "Introducing OpenAI Voyager",
-   "link": "https://openai.com/index/voyager",
-   "source": "OpenAI",
-   "published": "2026-12-21T14:00:00+00:00",
-   "topics": [
-    "Research"
-   ],
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s130099018c",
-   "title": "Instinct is the first AI agent given access to Amazon listings",
-   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "source": "The Verge",
-   "published": "2026-12-21T14:00:00+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s590a5bff97",
-   "title": "When we look at AI all we see is ourselves",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "source": "The Verge",
-   "published": "2026-12-21T12:00:00+00:00",
-   "topics": [
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves.",
    "why": "",
    "related": [],
    "top": false

@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-24T11:34:06.106450+00:00",
+ "updated": "2026-12-24T18:49:00.353367+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-24T18:00:00+00:00",
+   "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-24T16:01:28+00:00",
+   "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+  },
+  {
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "link": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-24T15:58:39+00:00",
+   "description": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these high power machines will depreciate in value at a much slower rate. The setup is capable of running 4-7 1M context Muse Spark Glimmer models concurrently, so comfortably powering a swarm of agents. It"
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-24T15:00:00+00:00",
+   "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+  },
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-24T13:08:03+00:00",
+   "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]"
+  },
+  {
+   "title": "The night sky is not your server farm",
+   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-24T12:00:00+00:00",
+   "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-24T11:33:09+00:00",
+   "description": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 862 # Comments: 511"
+  },
   {
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -2345,62 +2401,6 @@
    "category": "Research",
    "published": "2026-12-24T05:00:00+00:00",
    "description": "arXiv:2611.22901v2 Announce Type: replace Abstract: Coding agents often continue working after their own tests pass. Does this additional work improve the patch, and how much could be saved by stopping earlier? We study these questions through anytime evaluation: replaying recorded runs, scoring intermediate patches with hidden tests, and measuring the cost incurred at each step. For policies that only stop a run or select an earlier patch, this allows paired comparisons without generating new trajectories, provided replay preserves the relevant states. Across about 6,000 runs of eight open models in two scaffolds on SWE-bench Verified, we find substantial differences in the value of continued work. The hindsight saving available at passing self-tests ranges from under 1% to 57%, depending"
-  },
-  {
-   "title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
-   "link": "https://arxiv.org/abs/2611.33943",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2611.33943v3 Announce Type: replace Abstract: Agent skills are directories of instructions, reference materials, and scripts loaded on demand by coding agents. SkillsBench reports that human-curated skills raise pass rates by 16.6 percentage points (pp) on average while lowering scores on some tasks, prompting recent work to gate or retire skills using per-task gains. We audit SkillsBench at the source-code level and reanalyze 8,769 public trials across 1,531 paired \"(configuration, task)\" cells, scoring unscored timeout trials as failures (0). Two controlled-verified grader dependencies and one source-identified operational-definition gap account for 17% of the summed lift, averaging 68.4 pp; excluding them reduces the mean lift from 17.6 to 15.3 pp. Four tasks also retain placehold"
-  },
-  {
-   "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
-   "link": "https://arxiv.org/abs/2611.35443",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2611.35443v2 Announce Type: replace Abstract: Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structural descendants, but does reliable repair require recording the full lineage? We distinguish historical dependency, update sensitivity, and stored-state error, then compare provenance graphs under a fixed repair operator in controlled memory lifecycles and public multi-hop tasks. In the controlled testbed, LLM material-support provenance reaches 95-100% of stale state despite covering only about half of structural descendants at greater depth. Matched-random graphs with identical edge budgets, precision, and recal"
-  },
-  {
-   "title": "TIMA: Test-Time Internalization for Agentic Memory",
-   "link": "https://arxiv.org/abs/2611.35707",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2611.35707v2 Announce Type: replace Abstract: Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained modules that remain fixed at test time to inject experiential representations. Consequently, an effective mechanism for continually refining reusable latent memory from execution experience is still missing in current agents.To this end, we propose TIMA, a framework for test-time internalization that enables agents to acquire and update latent memory during interaction. TIMA couples a memory-a"
-  },
-  {
-   "title": "Not All Tokens Should Be Treated Equally: Context Credits Reassignment",
-   "link": "https://arxiv.org/abs/2611.37368",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2611.37368v2 Announce Type: replace Abstract: Multimodal Reinforcement learning with verifiable rewards (RLVR) algorithms assign the same advantage to every token in a generated sequence, providing no differential signal for tokens with varying degrees of dependence on visual evidence. A simple experiment confirms this issue: \\textbf{scaling token advantages by uninformative random noise already outperforms uniform credit}, suggesting that uniform credit is empirically suboptimal. Beyond that, we observe RLVR tuning under uniform credit weakens visual grounding along three complementary axes: attention, gradient attribution, and functional dependence on image embeddings, \\textbf{collectively indicating insufficient utilization of visual evidence}. To understand this degradation, we p"
-  },
-  {
-   "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
-   "link": "https://arxiv.org/abs/2611.37511",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2611.37511v3 Announce Type: replace Abstract: Autonomous artificial intelligence systems sometimes pursue goals their developers did not intend. Developers can patch such systems by penalizing them during training whenever a monitor detects misbehavior. If detections then fall, how much misbehavior has the patch corrected and how much has it made harder to detect? I argue from evolutionary principles that such a patch can select for concealment when detection is imperfect. In a reinforcement learning model, penalties favor concealed over overt cheating when the expected penalty avoided exceeds the cost of concealment. If concealed cheating has a positive expected payoff, it also pays more than honest work when the agent judges its chances of success sufficiently low. I propose a dive"
-  },
-  {
-   "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
-   "link": "https://arxiv.org/abs/2612.03803",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2612.03803v2 Announce Type: replace Abstract: Existing multimodal memory frameworks often retrieve relevant frames yet still misidentify the target referent, misread endpoint states, or misjudge the temporal predicate when generating or verifying natural-language claims over sparse longitudinal observations---where acquisition shifts, shifted spatial references, and unobserved intervals constrain what a statement can entail. We introduce HASTE, a cross-domain benchmark that disentangles historical retrieval from linguistic and evidential comprehension across multi-domain trajectory reporting, claim-level verification, and minimal-pair contrasts over paraphrases, spatial referents, and temporal predicates. We further propose STEM, which checks acquisition and semantic compatibility, g"
-  },
-  {
-   "title": "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
-   "link": "https://arxiv.org/abs/2612.05292",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-24T05:00:00+00:00",
-   "description": "arXiv:2612.05292v2 Announce Type: replace Abstract: Probabilistic precipitation nowcasting mitigates over-smoothing by modeling rainfall distributions, but still struggles to accurately predict the location and intensity of extreme precipitation, which motivates preference optimization to explicitly align forecasts with skill-based objectives. However, existing methods remain closed and off-policy: they cannot move beyond behaviors already present in the pretrained model, and their fixed preference data also become increasingly misaligned as the policy evolves. To overcome these limitations, we propose DistillCast, the first framework to introduce self-distillation into preference optimization for precipitation nowcasting. By deriving teacher feedback jointly from privileged future radar o"
   }
  ]
 }

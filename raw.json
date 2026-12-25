@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T06:10:37.645689+00:00",
+ "updated": "2026-12-25T13:55:21.358148+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-25T12:00:00+00:00",
+   "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
+  },
   {
    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
    "link": "https://arxiv.org/abs/2612.39780",
@@ -2393,14 +2401,6 @@
    "category": "Research",
    "published": "2026-12-25T05:00:00+00:00",
    "description": "arXiv:2612.34209v2 Announce Type: replace Abstract: Multimodal instruction tuning relies on large scale image text datasets, making effective data selection critical for improving training efficiency. Existing approaches mostly adopt static offline scoring or measure visual dependence at inference time, yet these metrics cannot directly quantify how a training example gradient update will benefit the current evolving multimodal model. To address this gap, we propose DOVAS, a region based dynamic data allocation framework that combines offline visual evidence scoring with online optimizer aligned utility estimation. DOVAS first partitions the instruction corpus into fixed, semantically stratified regions. During training, it periodically reweights regional sampling probabilities by estimati"
-  },
-  {
-   "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
-   "link": "https://arxiv.org/abs/2612.35255",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-25T05:00:00+00:00",
-   "description": "arXiv:2612.35255v2 Announce Type: replace Abstract: In simulation question answering, an agent can often infer which dynamics to compute from the question itself. We ask how an agent should prepare an executable world model when it must choose its tools before the question arrives. We study two uses of imagination. An agent imagines questions about an observed scenario to select existing tools, then uses those questions to specify and implement computations it believes are missing. We compare four acquisition policies on 990 questions across four simulated environments. With fallback prediction available, selecting tools by development frequency yields the highest accuracy in all twelve model--environment comparisons. Of 3,158 proposed tools, 30 pass validation. Among the 3,128 rejections,"
   }
  ]
 }

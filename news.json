@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T06:13:17.431079+00:00",
+ "updated": "2026-12-25T13:55:44.943555+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sc1091c5560",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge",
+   "published": "2026-12-25T12:00:00+00:00",
+   "topics": [
+    "Regulation",
+    "Developer tools"
+   ],
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s7cb98c2562",
    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
@@ -80,7 +95,7 @@
    "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sff03cc8345",
@@ -14807,96 +14822,6 @@
     "Agents"
    ],
    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s8623c0de10",
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "source": "TechCrunch",
-   "published": "2026-12-22T13:33:18+00:00",
-   "topics": [
-    "Regulation",
-    "Products"
-   ],
-   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s4f1781f0cc",
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "source": "The Verge",
-   "published": "2026-12-22T13:27:18+00:00",
-   "topics": [
-    "Regulation",
-    "Infrastructure",
-    "Products"
-   ],
-   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc0efd3bb69",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "link": "https://openai.com/index/openai-safety-cases-update",
-   "source": "OpenAI",
-   "published": "2026-12-22T12:00:00+00:00",
-   "topics": [
-    "Safety",
-    "Developer tools",
-    "Products"
-   ],
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sea13722bb6",
-   "title": "Meta Muses can now talk to each other",
-   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "source": "The Verge",
-   "published": "2026-12-22T10:41:22+00:00",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s365713c2ed",
-   "title": "Does software architecture still matter when AI writes all the code?",
-   "link": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-   "source": "Hacker News",
-   "published": "2026-12-22T10:00:52+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 58 # Comments: 83",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s9b001f6d8a",
-   "title": "AI in science: 5 existential questions, answered",
-   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "source": "MIT Tech Review",
-   "published": "2026-12-22T10:00:00+00:00",
-   "topics": [
-    "Regulation",
-    "Research"
-   ],
-   "summary": "The first robot designed to perform scientific research all on its own was called Adam.",
    "why": "",
    "related": [],
    "top": false

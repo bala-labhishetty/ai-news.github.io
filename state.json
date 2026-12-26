@@ -1,73 +1,5 @@
 {
  "stories": {
-  "s49db83e253": {
-   "id": "s49db83e253",
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "link": "https://news.ycombinator.com/item?id=51020354",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-23T08:57:45+00:00",
-   "description": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface. Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the per",
-   "related": [],
-   "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Safety"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s6c0ddd2485": {
-   "id": "s6c0ddd2485",
-   "title": "This $99 phone has a vibe-codable OS",
-   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-23T10:39:56+00:00",
-   "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
-   "related": [],
-   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
-   "why": "",
-   "topics": [
-    "Open source",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s544dbd742c": {
-   "id": "s544dbd742c",
-   "title": "No human in the loop",
-   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-23T12:00:00+00:00",
-   "description": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
-   "related": [],
-   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s6ec7e19a83": {
-   "id": "s6ec7e19a83",
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-23T12:30:00+00:00",
-   "description": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
-   "related": [],
-   "summary": "Last month, I got a strange email from Meta.",
-   "why": "",
-   "topics": [
-    "Developer tools",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s51157f84ee": {
    "id": "s51157f84ee",
    "title": "The Great AI Freakout Is Coming",
@@ -11047,22 +10979,6 @@
    ],
    "summary_by": "heuristic"
   },
-  "sd93ed1bbbf": {
-   "id": "sd93ed1bbbf",
-   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-   "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-23T12:35:09+00:00",
-   "description": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 194 # Comments: 141",
-   "related": [],
-   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 194 # Comments: 141",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s52e902b33b": {
    "id": "s52e902b33b",
    "title": "Friend’s AI pendant is now $999 per month",
@@ -11160,13 +11076,27 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "s49db83e253": {
+   "id": "s49db83e253",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "link": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-24T15:58:39+00:00",
+   "description": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these high power machines will depreciate in value at a much slower rate. The setup is capable of running 4-7 1M context Muse Spark Glimmer models concurrently, so comfortably powering a swarm of agents. It",
+   "related": [],
+   "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://news.ycombinator.com/item": "s49db83e253",
-  "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": "s6c0ddd2485",
-  "https://www.theverge.com/features/1055139/no-human-in-the-loop": "s544dbd742c",
-  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": "s6ec7e19a83",
   "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming": "s51157f84ee",
   "https://github.com/erfanzar/inferrex": "scaf11fb467",
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "s5998c93a59",
@@ -11783,12 +11713,12 @@
   "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": "s2f7888b380",
   "https://jairajdevadiga.com/ai-is-an-anti-tool": "s7b550a9586",
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "sc29ce0efef",
-  "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai": "sd93ed1bbbf",
   "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": "s52e902b33b",
   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": "sc5422d67a9",
   "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": "s026de19503",
   "https://thewalrus.ca/ai-psychosis": "s51e56dac23",
   "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797": "s20a66f3576",
-  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": "s9148e31342"
+  "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": "s9148e31342",
+  "https://news.ycombinator.com/item": "s49db83e253"
  }
 }

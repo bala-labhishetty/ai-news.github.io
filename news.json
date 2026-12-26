@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:59:49.046361+00:00",
+ "updated": "2026-12-26T13:14:17.688077+00:00",
  "model": "claude-haiku-5-5",
  "items": [
   {
@@ -75,7 +75,7 @@
    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s7cb98c2562",
@@ -4776,6 +4776,22 @@
     "Products"
    ],
    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s49db83e253",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "link": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News",
+   "published": "2026-12-24T15:58:39+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Infrastructure"
+   ],
+   "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision.",
    "why": "",
    "related": [],
    "top": false
@@ -9837,80 +9853,6 @@
     "Products"
    ],
    "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 114 # Comments: 196",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd93ed1bbbf",
-   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-   "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "source": "Hacker News",
-   "published": "2026-12-23T12:35:09+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 194 # Comments: 141",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6ec7e19a83",
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "source": "The Verge",
-   "published": "2026-12-23T12:30:00+00:00",
-   "topics": [
-    "Developer tools",
-    "Products"
-   ],
-   "summary": "Last month, I got a strange email from Meta.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s544dbd742c",
-   "title": "No human in the loop",
-   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "source": "The Verge",
-   "published": "2026-12-23T12:00:00+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6c0ddd2485",
-   "title": "This $99 phone has a vibe-codable OS",
-   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "source": "The Verge",
-   "published": "2026-12-23T10:39:56+00:00",
-   "topics": [
-    "Open source",
-    "Products"
-   ],
-   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s49db83e253",
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "link": "https://news.ycombinator.com/item?id=51020354",
-   "source": "Hacker News",
-   "published": "2026-12-23T08:57:45+00:00",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology.",
    "why": "",
    "related": [],
    "top": false

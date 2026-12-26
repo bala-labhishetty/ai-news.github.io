@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-26T13:14:17.688077+00:00",
+ "updated": "2026-12-26T18:10:57.077716+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sa9af9ae659",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "Hacker News",
+   "published": "2026-12-26T16:19:19+00:00",
+   "topics": [
+    "Models",
+    "Products"
+   ],
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 226 # Comments: 93",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sc29ce0efef",
    "title": "2026 was the year AI pace-quitting became a thing",
@@ -31,7 +46,7 @@
    "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 62 # Comments: 3",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s7b550a9586",
@@ -45,7 +60,7 @@
    "summary": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 54 # Comments: 36",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s2f7888b380",
@@ -60,7 +75,7 @@
    "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 68 # Comments: 13",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sc1091c5560",
@@ -9708,151 +9723,6 @@
     "Regulation"
    ],
    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sdece009a35",
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "source": "Hacker News",
-   "published": "2026-12-23T17:46:50+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 286 # Comments: 139",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s35a9c7456e",
-   "title": "See the data behind our investigation of deaths at the border",
-   "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-   "source": "MIT Tech Review",
-   "published": "2026-12-23T17:00:00+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sf6ac4f9c56",
-   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-   "source": "MIT Tech Review",
-   "published": "2026-12-23T17:00:00+00:00",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ],
-   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sa7524814d2",
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "source": "TechCrunch",
-   "published": "2026-12-23T16:43:29+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s9160d05c2d",
-   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-   "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-23T16:21:50+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s57dfb3160a",
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "source": "The Verge",
-   "published": "2026-12-23T16:07:21+00:00",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s5998c93a59",
-   "title": "Claude is refusing to do a ton of math now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "source": "The Verge",
-   "published": "2026-12-23T15:13:22+00:00",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s52e902b33b",
-   "title": "Friend’s AI pendant is now $999 per month",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "source": "The Verge",
-   "published": "2026-12-23T14:03:21+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "scaf11fb467",
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "link": "https://github.com/erfanzar/inferrex",
-   "source": "Hacker News",
-   "published": "2026-12-23T13:43:24+00:00",
-   "topics": [
-    "Open source"
-   ],
-   "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 198 # Comments: 45",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s51157f84ee",
-   "title": "The Great AI Freakout Is Coming",
-   "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-   "source": "Hacker News",
-   "published": "2026-12-23T13:24:42+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 114 # Comments: 196",
    "why": "",
    "related": [],
    "top": false

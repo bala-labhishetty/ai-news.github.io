@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-26T18:10:57.077716+00:00",
+ "updated": "2026-12-26T21:55:46.454719+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s91b43cc492",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch",
+   "published": "2026-12-26T21:30:32+00:00",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sfc0b80cb7d",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source": "TechCrunch",
+   "published": "2026-12-26T18:25:12+00:00",
+   "topics": [
+    "Research"
+   ],
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sa9af9ae659",
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -32,6 +60,20 @@
    "why": "",
    "related": [],
    "top": true
+  },
+  {
+   "id": "s614c26e402",
+   "title": "Building a Private AI Homelab",
+   "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+   "source": "Hacker News",
+   "published": "2026-12-25T19:46:29+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.warman.life/blog/2026-12-25-private-ai-homelab/ Comments URL: https://news.ycombinator.com/item?id=51053076 Points: 61 # Comments: 21",
+   "why": "",
+   "related": [],
+   "top": false
   },
   {
    "id": "s9148e31342",
@@ -9607,122 +9649,6 @@
     "Safety"
    ],
    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s921e8d3603",
-   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-23T21:52:19+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sed787b9694",
-   "title": "Anthropic's \"shadow company\" of AI agents",
-   "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "source": "Hacker News",
-   "published": "2026-12-23T20:58:30+00:00",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 65 # Comments: 37",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s3ac06279d1",
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "source": "Hacker News",
-   "published": "2026-12-23T19:56:25+00:00",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 81 # Comments: 45",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sb78a12b810",
-   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-   "link": "https://gpumart.com/listings",
-   "source": "Hacker News",
-   "published": "2026-12-23T19:34:22+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 57 # Comments: 89",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s026de19503",
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "source": "Hacker News",
-   "published": "2026-12-23T19:17:45+00:00",
-   "topics": [
-    "Open source"
-   ],
-   "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1907 # Comments: 690",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s7961b417b7",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "source": "TechCrunch",
-   "published": "2026-12-23T18:51:10+00:00",
-   "topics": [
-    "Agents",
-    "Research",
-    "Developer tools"
-   ],
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s8825afb312",
-   "title": "No human or AI has collected our security bounty yet",
-   "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-   "source": "Hacker News",
-   "published": "2026-12-23T18:20:05+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 62 # Comments: 34",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc5422d67a9",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "source": "TechCrunch",
-   "published": "2026-12-23T18:12:10+00:00",
-   "topics": [
-    "Funding",
-    "Regulation"
-   ],
-   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
    "why": "",
    "related": [],
    "top": false

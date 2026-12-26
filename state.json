@@ -1,162 +1,5 @@
 {
  "stories": {
-  "se4e87d0308": {
-   "id": "se4e87d0308",
-   "title": "AI agents are asking questions about their consciousness",
-   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-22T20:43:51+00:00",
-   "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-   "related": [],
-   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-   "why": "",
-   "topics": [
-    "Agents"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s5d946535ff": {
-   "id": "s5d946535ff",
-   "title": "AI is worse for the climate than previously known",
-   "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-22T21:02:33+00:00",
-   "description": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 96 # Comments: 37",
-   "related": [],
-   "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 96 # Comments: 37",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s41bdf14720": {
-   "id": "s41bdf14720",
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-22T21:13:30+00:00",
-   "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "related": [
-    {
-     "source": "The Verge",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-     "title": "Friend’s AI pendant is now $999 per month"
-    }
-   ],
-   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sd1de6f71c3": {
-   "id": "sd1de6f71c3",
-   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-22T21:40:14+00:00",
-   "description": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
-   "related": [],
-   "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf4c805d986": {
-   "id": "sf4c805d986",
-   "title": "Making AI represent knowledge more accurately using less space",
-   "link": "https://arxiv.org/abs/2612.32595",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-22T21:20:14+00:00",
-   "description": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 63 # Comments: 9",
-   "related": [],
-   "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 63 # Comments: 9",
-   "why": "",
-   "topics": [
-    "Research"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sef059b55ee": {
-   "id": "sef059b55ee",
-   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-22T22:45:37+00:00",
-   "description": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
-   "related": [],
-   "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s21babb00ff": {
-   "id": "s21babb00ff",
-   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-22T22:54:35+00:00",
-   "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
-   "related": [],
-   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sea938a8a6c": {
-   "id": "sea938a8a6c",
-   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-22T23:03:22+00:00",
-   "description": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
-   "related": [],
-   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service.",
-   "why": "",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s8426a1b67f": {
-   "id": "s8426a1b67f",
-   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-22T23:26:22+00:00",
-   "description": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
-   "related": [],
-   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Funding"
-   ],
-   "summary_by": "heuristic"
-  },
   "s2a369fab4f": {
    "id": "s2a369fab4f",
    "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
@@ -16475,18 +16318,60 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "s2f7888b380": {
+   "id": "s2f7888b380",
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-25T14:59:14+00:00",
+   "description": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 68 # Comments: 13",
+   "related": [],
+   "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 68 # Comments: 13",
+   "why": "",
+   "topics": [
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s7b550a9586": {
+   "id": "s7b550a9586",
+   "title": "AI Is an Anti-Tool",
+   "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-25T16:21:01+00:00",
+   "description": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 54 # Comments: 36",
+   "related": [],
+   "summary": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 54 # Comments: 36",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc29ce0efef": {
+   "id": "sc29ce0efef",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-25T23:25:29+00:00",
+   "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "related": [],
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Safety",
+    "Research"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": "se4e87d0308",
-  "https://skepticalscience.com/ai-worse-for-climate.html": "s5d946535ff",
-  "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month": "s41bdf14720",
-  "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore": "sd1de6f71c3",
-  "https://arxiv.org/abs/2612.32595": "sf4c805d986",
-  "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock": "sef059b55ee",
-  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": "s21babb00ff",
-  "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock": "sea938a8a6c",
-  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": "s8426a1b67f",
   "https://arxiv.org/abs/2612.35591": "s2a369fab4f",
   "https://arxiv.org/abs/2612.35695": "s98fc35f660",
   "https://arxiv.org/abs/2612.35709": "sf237027e26",
@@ -16790,7 +16675,6 @@
   "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": "s6ec7e19a83",
   "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming": "s51157f84ee",
   "https://github.com/erfanzar/inferrex": "scaf11fb467",
-  "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": "s41bdf14720",
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "s5998c93a59",
   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "s57dfb3160a",
   "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "s9160d05c2d",
@@ -17408,6 +17292,9 @@
   "https://arxiv.org/abs/2612.33985": "s23edfddbda",
   "https://arxiv.org/abs/2612.34209": "s8db3c45d8f",
   "https://arxiv.org/abs/2612.35255": "sb6472f5847",
-  "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": "sc1091c5560"
+  "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": "sc1091c5560",
+  "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": "s2f7888b380",
+  "https://jairajdevadiga.com/ai-is-an-anti-tool": "s7b550a9586",
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "sc29ce0efef"
  }
 }

@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-25T19:53:45.796885+00:00",
+ "updated": "2026-12-26T00:05:28.959889+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-25T23:25:29+00:00",
+   "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+  },
+  {
+   "title": "AI Is an Anti-Tool",
+   "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-25T16:21:01+00:00",
+   "description": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 54 # Comments: 36"
+  },
+  {
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-25T14:59:14+00:00",
+   "description": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 68 # Comments: 13"
+  },
   {
    "title": "Jensen Huang and the dark side of the founder myth",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -2377,30 +2401,6 @@
    "category": "Research",
    "published": "2026-12-25T05:00:00+00:00",
    "description": "arXiv:2612.28907v2 Announce Type: replace Abstract: Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce Differentiated Context Compression (DiffContext), a controller that selects a budget for each input while keeping the compressor and task model frozen. We define harm as a drop in task utility beyond a specified tolerance relative to full-context inference. DiffContext uses offline task feedback to estimate harm and token cost across budgets and construct candidate policies. It then tests the policies in a fixed order on independent calibration data, reverting to full context if none passes. When calibration inputs are sampled i.i.d. from the dep"
-  },
-  {
-   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-   "link": "https://arxiv.org/abs/2612.31967",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-25T05:00:00+00:00",
-   "description": "arXiv:2612.31967v2 Announce Type: replace Abstract: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formu"
-  },
-  {
-   "title": "Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode",
-   "link": "https://arxiv.org/abs/2612.33985",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-25T05:00:00+00:00",
-   "description": "arXiv:2612.33985v2 Announce Type: replace Abstract: We train two MiniCPM5-1B students by on-policy distillation using offline reasoning traces from Claude Opus 4.7 and reference solutions from HanReason Mosaic 228K, respectively. Each student minimizes reverse KL divergence on its own prefixes. Fusing their LoRA updates raises accuracy on MMLU-ProX-Lite-zh from 24.32% to 30.44%. Our Tiny Giant harness rotates reasoning roles, weights votes by trace completion and verifiable evidence, and stops when the leading answer meets both a support threshold and a margin threshold. Tiny Giant achieves 36.90% accuracy, exceeding single-pass inference by 6.46 percentage points and SiftSC by 3.40 points. Our Mosaic Decode engine combines draft predictions and retrieved continuations in a tree that the m"
-  },
-  {
-   "title": "The Value of Training Data Is Not Static: Optimization-Aware Adaptive Selection for Multimodal Instruction Tuning",
-   "link": "https://arxiv.org/abs/2612.34209",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-25T05:00:00+00:00",
-   "description": "arXiv:2612.34209v2 Announce Type: replace Abstract: Multimodal instruction tuning relies on large scale image text datasets, making effective data selection critical for improving training efficiency. Existing approaches mostly adopt static offline scoring or measure visual dependence at inference time, yet these metrics cannot directly quantify how a training example gradient update will benefit the current evolving multimodal model. To address this gap, we propose DOVAS, a region based dynamic data allocation framework that combines offline visual evidence scoring with online optimizer aligned utility estimation. DOVAS first partitions the instruction corpus into fixed, semantically stratified regions. During training, it periodically reweights regional sampling probabilities by estimati"
   }
  ]
 }

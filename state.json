@@ -1,123 +1,5 @@
 {
  "stories": {
-  "s6ef33df76d": {
-   "id": "s6ef33df76d",
-   "title": "AI is giving people an extreme case of future shock",
-   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "source": "MIT Tech Review",
-   "category": "Industry",
-   "published": "2026-12-24T10:00:00+00:00",
-   "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-   "related": [],
-   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s59aa7564c3": {
-   "id": "s59aa7564c3",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-24T10:50:37+00:00",
-   "description": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-   "related": [],
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sd259095bd8": {
-   "id": "sd259095bd8",
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-24T11:33:09+00:00",
-   "description": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 862 # Comments: 511",
-   "related": [],
-   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 862 # Comments: 511",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sec3aab4dd0": {
-   "id": "sec3aab4dd0",
-   "title": "The night sky is not your server farm",
-   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-24T12:00:00+00:00",
-   "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-   "related": [],
-   "summary": "Everyone hates data centers.",
-   "why": "",
-   "topics": [
-    "Infrastructure",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sef080b5efb": {
-   "id": "sef080b5efb",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-24T13:08:03+00:00",
-   "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-   "related": [],
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Safety"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s030bc2c4c8": {
-   "id": "s030bc2c4c8",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-24T15:00:00+00:00",
-   "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "related": [],
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "se1e483354d": {
-   "id": "se1e483354d",
-   "title": "Why tech made us feel insane this year",
-   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-24T16:01:28+00:00",
-   "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "related": [],
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "sdd87d41dc2": {
    "id": "sdd87d41dc2",
    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -5447,22 +5329,6 @@
    ],
    "summary_by": "heuristic"
   },
-  "s51e56dac23": {
-   "id": "s51e56dac23",
-   "title": "I'm an AI Researcher. I Had AI Psychosis",
-   "link": "https://thewalrus.ca/ai-psychosis/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-24T15:18:54+00:00",
-   "description": "Article URL: https://thewalrus.ca/ai-psychosis/ Comments URL: https://news.ycombinator.com/item?id=51038697 Points: 51 # Comments: 50",
-   "related": [],
-   "summary": "Article URL: https://thewalrus.ca/ai-psychosis/ Comments URL: https://news.ycombinator.com/item?id=51038697 Points: 51 # Comments: 50",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s20a66f3576": {
    "id": "s20a66f3576",
    "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
@@ -5493,24 +5359,6 @@
    "topics": [
     "Infrastructure",
     "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s49db83e253": {
-   "id": "s49db83e253",
-   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-   "link": "https://news.ycombinator.com/item?id=51039208",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-24T15:58:39+00:00",
-   "description": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these high power machines will depreciate in value at a much slower rate. The setup is capable of running 4-7 1M context Muse Spark Glimmer models concurrently, so comfortably powering a swarm of agents. It",
-   "related": [],
-   "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Infrastructure"
    ],
    "summary_by": "heuristic"
   },
@@ -5595,16 +5443,90 @@
     "Developer tools"
    ],
    "summary_by": "heuristic"
+  },
+  "s49db83e253": {
+   "id": "s49db83e253",
+   "title": "Ask HN: How Would AI Smell?",
+   "link": "https://news.ycombinator.com/item?id=51069669",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-27T02:48:26+00:00",
+   "description": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 73 # Comments: 81",
+   "related": [],
+   "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sacd902f271": {
+   "id": "sacd902f271",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-27T04:46:00+00:00",
+   "description": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 97 # Comments: 53",
+   "related": [],
+   "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 97 # Comments: 53",
+   "why": "",
+   "topics": [
+    "Models",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd796101a65": {
+   "id": "sd796101a65",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "link": "https://www.nippon.com/en/articles/-/58275",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-27T09:16:39+00:00",
+   "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 309 # Comments: 189",
+   "related": [],
+   "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 309 # Comments: 189",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s2439b5d511": {
+   "id": "s2439b5d511",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-27T13:29:24+00:00",
+   "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 73 # Comments: 32",
+   "related": [],
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 73 # Comments: 32",
+   "why": "",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s0f1ee0be94": {
+   "id": "s0f1ee0be94",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "category": "AI Labs",
+   "published": "2026-12-27T14:50:31+00:00",
+   "description": "",
+   "related": [],
+   "summary": "",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock": "s6ef33df76d",
-  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": "s59aa7564c3",
-  "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": "sd259095bd8",
-  "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": "sec3aab4dd0",
-  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": "sef080b5efb",
-  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": "s030bc2c4c8",
-  "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year": "se1e483354d",
   "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "sdd87d41dc2",
   "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell": "s47edcb05fd",
   "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": "s95c68ee570",
@@ -5903,14 +5825,17 @@
   "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": "s2f7888b380",
   "https://jairajdevadiga.com/ai-is-an-anti-tool": "s7b550a9586",
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "sc29ce0efef",
-  "https://thewalrus.ca/ai-psychosis": "s51e56dac23",
   "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797": "s20a66f3576",
   "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": "s9148e31342",
-  "https://news.ycombinator.com/item": "s49db83e253",
   "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "sa9af9ae659",
   "https://www.warman.life/blog/2026-12-25-private-ai-homelab": "s614c26e402",
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": "sfc0b80cb7d",
   "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "s91b43cc492",
-  "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models": "sca76c4c363"
+  "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models": "sca76c4c363",
+  "https://news.ycombinator.com/item": "s49db83e253",
+  "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": "sacd902f271",
+  "https://www.nippon.com/en/articles/-/58275": "sd796101a65",
+  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "s2439b5d511",
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "s0f1ee0be94"
  }
 }

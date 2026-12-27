@@ -1,7 +1,78 @@
 {
- "updated": "2026-12-27T08:54:52.456314+00:00",
+ "updated": "2026-12-27T16:16:24.806813+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s0f1ee0be94",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "published": "2026-12-27T14:50:31+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s2439b5d511",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "Hacker News",
+   "published": "2026-12-27T13:29:24+00:00",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 73 # Comments: 32",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sd796101a65",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "link": "https://www.nippon.com/en/articles/-/58275",
+   "source": "Hacker News",
+   "published": "2026-12-27T09:16:39+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 309 # Comments: 189",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sacd902f271",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source": "Hacker News",
+   "published": "2026-12-27T04:46:00+00:00",
+   "topics": [
+    "Models",
+    "Infrastructure"
+   ],
+   "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 97 # Comments: 53",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s49db83e253",
+   "title": "Ask HN: How Would AI Smell?",
+   "link": "https://news.ycombinator.com/item?id=51069669",
+   "source": "Hacker News",
+   "published": "2026-12-27T02:48:26+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sca76c4c363",
    "title": "US bill would require identity checks to download certain AI models",
@@ -15,7 +86,7 @@
    "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 125 # Comments: 62",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s91b43cc492",
@@ -29,7 +100,7 @@
    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sfc0b80cb7d",
@@ -43,7 +114,7 @@
    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sa9af9ae659",
@@ -58,7 +129,7 @@
    "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 226 # Comments: 93",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sc29ce0efef",
@@ -4834,140 +4905,6 @@
     "Products"
    ],
    "summary": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 55 # Comments: 17",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "se1e483354d",
-   "title": "Why tech made us feel insane this year",
-   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "source": "TechCrunch",
-   "published": "2026-12-24T16:01:28+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s49db83e253",
-   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-   "link": "https://news.ycombinator.com/item?id=51039208",
-   "source": "Hacker News",
-   "published": "2026-12-24T15:58:39+00:00",
-   "topics": [
-    "Models",
-    "Agents",
-    "Infrastructure"
-   ],
-   "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s51e56dac23",
-   "title": "I'm an AI Researcher. I Had AI Psychosis",
-   "link": "https://thewalrus.ca/ai-psychosis/",
-   "source": "Hacker News",
-   "published": "2026-12-24T15:18:54+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://thewalrus.ca/ai-psychosis/ Comments URL: https://news.ycombinator.com/item?id=51038697 Points: 51 # Comments: 50",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s030bc2c4c8",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch",
-   "published": "2026-12-24T15:00:00+00:00",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sef080b5efb",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge",
-   "published": "2026-12-24T13:08:03+00:00",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Safety"
-   ],
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sec3aab4dd0",
-   "title": "The night sky is not your server farm",
-   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "source": "The Verge",
-   "published": "2026-12-24T12:00:00+00:00",
-   "topics": [
-    "Infrastructure",
-    "Products"
-   ],
-   "summary": "Everyone hates data centers.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd259095bd8",
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "source": "Hacker News",
-   "published": "2026-12-24T11:33:09+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 862 # Comments: 511",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s59aa7564c3",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge",
-   "published": "2026-12-24T10:50:37+00:00",
-   "topics": [
-    "Models",
-    "Agents",
-    "Products"
-   ],
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to,…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6ef33df76d",
-   "title": "AI is giving people an extreme case of future shock",
-   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "source": "MIT Tech Review",
-   "published": "2026-12-24T10:00:00+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
    "why": "",
    "related": [],
    "top": false

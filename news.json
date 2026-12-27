@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-27T16:16:24.806813+00:00",
+ "updated": "2026-12-27T20:47:10.874839+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "see7dbe5863",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "published": "2026-12-27T19:32:22+00:00",
+   "topics": [
+    "Models",
+    "Safety"
+   ],
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "se2a0e82354",
+   "title": "Things AI won't do in 2027",
+   "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "source": "Hacker News",
+   "published": "2026-12-27T19:18:59+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 70 # Comments: 55",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s1048b41701",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "published": "2026-12-27T17:00:00+00:00",
+   "topics": [
+    "Safety"
+   ],
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s0f1ee0be94",
    "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -42,7 +85,7 @@
    "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 309 # Comments: 189",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sacd902f271",
@@ -57,7 +100,7 @@
    "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 97 # Comments: 53",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s49db83e253",
@@ -71,7 +114,7 @@
    "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sca76c4c363",
@@ -4862,49 +4905,6 @@
     "Developer tools"
    ],
    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s20a66f3576",
-   "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-   "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-   "source": "Hacker News",
-   "published": "2026-12-24T18:55:36+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/ Comments URL: https://news.ycombinator.com/item?id=51041330 Points: 56 # Comments: 30",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sdd87d41dc2",
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "source": "The Verge",
-   "published": "2026-12-24T18:00:00+00:00",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s47edcb05fd",
-   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-   "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-   "source": "Hacker News",
-   "published": "2026-12-24T17:17:48+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 55 # Comments: 17",
    "why": "",
    "related": [],
    "top": false

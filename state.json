@@ -1,38 +1,5 @@
 {
  "stories": {
-  "sdd87d41dc2": {
-   "id": "sdd87d41dc2",
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-24T18:00:00+00:00",
-   "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-   "related": [],
-   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s47edcb05fd": {
-   "id": "s47edcb05fd",
-   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-   "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-24T17:17:48+00:00",
-   "description": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 55 # Comments: 17",
-   "related": [],
-   "summary": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 55 # Comments: 17",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s95c68ee570": {
    "id": "s95c68ee570",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -5329,22 +5296,6 @@
    ],
    "summary_by": "heuristic"
   },
-  "s20a66f3576": {
-   "id": "s20a66f3576",
-   "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-   "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-24T18:55:36+00:00",
-   "description": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/ Comments URL: https://news.ycombinator.com/item?id=51041330 Points: 56 # Comments: 30",
-   "related": [],
-   "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/ Comments URL: https://news.ycombinator.com/item?id=51041330 Points: 56 # Comments: 30",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s9148e31342": {
    "id": "s9148e31342",
    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -5524,11 +5475,58 @@
     "Models"
    ],
    "summary_by": "heuristic"
+  },
+  "s1048b41701": {
+   "id": "s1048b41701",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-27T17:00:00+00:00",
+   "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "related": [],
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "why": "",
+   "topics": [
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "se2a0e82354": {
+   "id": "se2a0e82354",
+   "title": "Things AI won't do in 2027",
+   "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-27T19:18:59+00:00",
+   "description": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 70 # Comments: 55",
+   "related": [],
+   "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 70 # Comments: 55",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "see7dbe5863": {
+   "id": "see7dbe5863",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-27T19:32:22+00:00",
+   "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "related": [],
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "sdd87d41dc2",
-  "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell": "s47edcb05fd",
   "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": "s95c68ee570",
   "https://arxiv.org/abs/2612.39780": "s7cb98c2562",
   "https://arxiv.org/abs/2612.39815": "sc55a64ea4f",
@@ -5825,7 +5823,6 @@
   "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": "s2f7888b380",
   "https://jairajdevadiga.com/ai-is-an-anti-tool": "s7b550a9586",
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "sc29ce0efef",
-  "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797": "s20a66f3576",
   "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": "s9148e31342",
   "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "sa9af9ae659",
   "https://www.warman.life/blog/2026-12-25-private-ai-homelab": "s614c26e402",
@@ -5836,6 +5833,9 @@
   "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": "sacd902f271",
   "https://www.nippon.com/en/articles/-/58275": "sd796101a65",
   "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "s2439b5d511",
-  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "s0f1ee0be94"
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "s0f1ee0be94",
+  "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": "s1048b41701",
+  "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027": "se2a0e82354",
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": "see7dbe5863"
  }
 }

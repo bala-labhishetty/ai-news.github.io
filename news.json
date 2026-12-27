@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:55:46.454719+00:00",
+ "updated": "2026-12-27T01:34:51.961547+00:00",
  "model": "claude-haiku-5-5",
  "items": [
   {
@@ -59,7 +59,7 @@
    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s614c26e402",
@@ -9618,37 +9618,6 @@
     "Regulation"
    ],
    "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sf893644184",
-   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-23T23:54:25+00:00",
-   "topics": [
-    "Infrastructure",
-    "Developer tools",
-    "Enterprise"
-   ],
-   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sfa035a9450",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "source": "TechCrunch",
-   "published": "2026-12-23T22:19:38+00:00",
-   "topics": [
-    "Models",
-    "Safety"
-   ],
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
    "why": "",
    "related": [],
    "top": false

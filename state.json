@@ -1,40 +1,5 @@
 {
  "stories": {
-  "sfa035a9450": {
-   "id": "sfa035a9450",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-23T22:19:38+00:00",
-   "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "related": [],
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Safety"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf893644184": {
-   "id": "sf893644184",
-   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-23T23:54:25+00:00",
-   "description": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
-   "related": [],
-   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick.",
-   "why": "",
-   "topics": [
-    "Infrastructure",
-    "Developer tools",
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
   "s387e9364dd": {
    "id": "s387e9364dd",
    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
@@ -10865,8 +10830,6 @@
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "sfa035a9450",
-  "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": "sf893644184",
   "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": "s387e9364dd",
   "https://arxiv.org/abs/2612.37768": "se63e52fb5a",
   "https://arxiv.org/abs/2612.37838": "sbb9c75c3b0",

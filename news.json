@@ -1,7 +1,156 @@
 {
- "updated": "2026-12-28T08:17:01.941578+00:00",
+ "updated": "2026-12-28T19:14:49.849115+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s27e5dd0797",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-28T18:05:17+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Regulation"
+   ],
+   "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "seb2ba05f71",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-28T17:08:11+00:00",
+   "topics": [
+    "Agents",
+    "Infrastructure"
+   ],
+   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state…",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sf775a36449",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-28T16:30:45+00:00",
+   "topics": [
+    "Models",
+    "Funding",
+    "Regulation"
+   ],
+   "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s1710eb37c6",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI",
+   "published": "2026-12-28T16:00:00+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Animation with varying color backgrounds and \"2027\".",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s15b7a4e9af",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge",
+   "published": "2026-12-28T15:13:10+00:00",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sc312559509",
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica",
+   "published": "2026-12-28T13:00:38+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sa996544897",
+   "title": "I’m ready to hand my inbox over to AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge",
+   "published": "2026-12-28T13:00:00+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "I never want to look directly into my email inbox ever again.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s3afe6d22ea",
+   "title": "SomebodyGPT – Humans Replace AI",
+   "link": "https://somebodygpt.com/",
+   "source": "Hacker News",
+   "published": "2026-12-28T12:39:41+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 341 # Comments: 158",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "sceb80ababb",
+   "title": "The year AI broke our faith in the written world",
+   "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "source": "The Verge",
+   "published": "2026-12-28T12:30:00+00:00",
+   "topics": [
+    "Models",
+    "Research"
+   ],
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
+   "id": "s24aa254149",
+   "title": "The AI race to where?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "source": "The Verge",
+   "published": "2026-12-28T12:00:00+00:00",
+   "topics": [
+    "Safety",
+    "Infrastructure"
+   ],
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
+   "why": "",
+   "related": [],
+   "top": false
+  },
   {
    "id": "s3ad82c17e8",
    "title": "AI in 2050: Three obsessions and a utopia",
@@ -14,7 +163,7 @@
    "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 115 # Comments: 64",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sd8e8d9067c",
@@ -29,7 +178,7 @@
    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s5eb6cb427d",
@@ -43,7 +192,7 @@
    "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 64 # Comments: 66",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "see7dbe5863",
@@ -58,7 +207,7 @@
    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s1aaf3cbed4",
@@ -72,7 +221,7 @@
    "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 174 # Comments: 102",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "se2a0e82354",
@@ -257,65 +406,6 @@
     "Products"
    ],
    "summary": "Article URL: https://www.warman.life/blog/2026-12-25-private-ai-homelab/ Comments URL: https://news.ycombinator.com/item?id=51053076 Points: 61 # Comments: 21",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s9148e31342",
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-   "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-   "source": "Hacker News",
-   "published": "2026-12-25T17:35:19+00:00",
-   "topics": [
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 62 # Comments: 3",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s7b550a9586",
-   "title": "AI Is an Anti-Tool",
-   "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-   "source": "Hacker News",
-   "published": "2026-12-25T16:21:01+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 54 # Comments: 36",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s2f7888b380",
-   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-   "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-   "source": "Hacker News",
-   "published": "2026-12-25T14:59:14+00:00",
-   "topics": [
-    "Developer tools",
-    "Products"
-   ],
-   "summary": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 68 # Comments: 13",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc1091c5560",
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "source": "The Verge",
-   "published": "2026-12-25T12:00:00+00:00",
-   "topics": [
-    "Regulation",
-    "Developer tools"
-   ],
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
    "why": "",
    "related": [],
    "top": false

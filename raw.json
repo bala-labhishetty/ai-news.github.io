@@ -1,14 +1,102 @@
 {
- "updated": "2026-12-28T08:16:38.961221+00:00",
+ "updated": "2026-12-28T19:14:26.938207+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-28T18:05:17+00:00",
+   "description": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity."
+  },
+  {
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-28T17:08:11+00:00",
+   "description": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session."
+  },
+  {
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-28T16:30:45+00:00",
+   "description": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback."
+  },
+  {
+   "title": "Doomerism is more exhausting than AI",
+   "link": "https://news.ycombinator.com/item?id=51089986",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-28T16:29:37+00:00",
+   "description": "Over the last week the HN frontpage has been absolutely full to the brim with negativity. People mourning the perceived loss of their careers, people giving up on the things that have brought them happiness and satisfaction for decades, \"I'm exhausted\", \"I give up\", \"AI is the worst invention of mankind\", \"Open source is broken\", \"A funeral for coding\". It's endless, and it's endlessly depressing. I've been on this site for more than 17 years, and I've never seen such hopelessness. This should be the most exciting time to be a software developer. We have a new primitive in our toolbox, one that can and is fundamentally changing the world. Ideas that were completely out of reach are now accessible and the only limits are our imagination and our ability to care about what we produce. I do no"
+  },
+  {
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-28T16:00:00+00:00",
+   "description": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-28T15:13:10+00:00",
+   "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]"
+  },
+  {
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica",
+   "category": "Industry",
+   "published": "2026-12-28T13:00:38+00:00",
+   "description": "The good, the bad, and the hype of AI's role in today's security regimens."
+  },
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-28T13:00:00+00:00",
+   "description": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]"
+  },
+  {
+   "title": "SomebodyGPT – Humans Replace AI",
+   "link": "https://somebodygpt.com/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-28T12:39:41+00:00",
+   "description": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 341 # Comments: 158"
+  },
+  {
+   "title": "The year AI broke our faith in the written world",
+   "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-28T12:30:00+00:00",
+   "description": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]"
+  },
+  {
+   "title": "The AI race to where?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-28T12:00:00+00:00",
+   "description": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]"
+  },
   {
    "title": "AI in 2050: Three obsessions and a utopia",
    "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-28T00:19:36+00:00",
-   "description": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 115 # Comments: 64"
+   "description": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 176 # Comments: 136"
   },
   {
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -24,7 +112,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-27T21:24:28+00:00",
-   "description": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 68 # Comments: 80"
+   "description": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 75 # Comments: 84"
   },
   {
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -40,7 +128,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-27T19:28:49+00:00",
-   "description": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 218 # Comments: 154"
+   "description": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 235 # Comments: 161"
   },
   {
    "title": "Things AI won't do in 2027",
@@ -48,7 +136,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-27T19:18:59+00:00",
-   "description": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 111 # Comments: 99"
+   "description": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 115 # Comments: 100"
   },
   {
    "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -72,7 +160,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-27T13:29:24+00:00",
-   "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 401 # Comments: 309"
+   "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 430 # Comments: 336"
   },
   {
    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -80,7 +168,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-27T09:16:39+00:00",
-   "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 548 # Comments: 268"
+   "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 563 # Comments: 276"
   },
   {
    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -88,15 +176,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-27T04:46:00+00:00",
-   "description": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 144 # Comments: 73"
-  },
-  {
-   "title": "Ask HN: How Would AI Smell?",
-   "link": "https://news.ycombinator.com/item?id=51069669",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-27T02:48:26+00:00",
-   "description": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 76 # Comments: 88"
+   "description": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 147 # Comments: 80"
   },
   {
    "title": "US bill would require identity checks to download certain AI models",
@@ -128,7 +208,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-26T16:19:19+00:00",
-   "description": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1182 # Comments: 468"
+   "description": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1195 # Comments: 474"
   },
   {
    "title": "2026 was the year AI pace-quitting became a thing",
@@ -160,7 +240,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-25T16:21:01+00:00",
-   "description": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 60 # Comments: 45"
+   "description": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 60 # Comments: 46"
   },
   {
    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
@@ -201,14 +281,6 @@
    "category": "Industry",
    "published": "2026-12-24T18:00:00+00:00",
    "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
-  },
-  {
-   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-   "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-24T17:17:48+00:00",
-   "description": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 78 # Comments: 20"
   },
   {
    "title": "Why tech made us feel insane this year",
@@ -345,38 +417,6 @@
    "category": "Industry",
    "published": "2026-12-23T16:07:21+00:00",
    "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]"
-  },
-  {
-   "title": "Claude is refusing to do a ton of math now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-23T15:13:22+00:00",
-   "description": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]"
-  },
-  {
-   "title": "Friend’s AI pendant is now $999 per month",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-23T14:03:21+00:00",
-   "description": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]"
-  },
-  {
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-23T12:30:00+00:00",
-   "description": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]"
-  },
-  {
-   "title": "No human in the loop",
-   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-23T12:00:00+00:00",
-   "description": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]"
   },
   {
    "title": "Animating worlds",
@@ -603,14 +643,6 @@
    "description": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task."
   },
   {
-   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-21T18:55:13+00:00",
-   "description": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time."
-  },
-  {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "source": "Hugging Face",
@@ -681,22 +713,6 @@
    "category": "Industry",
    "published": "2026-12-18T22:55:08+00:00",
    "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it."
-  },
-  {
-   "title": "Introducing GLM 5.4 on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-18T19:10:24+00:00",
-   "description": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
-  },
-  {
-   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-   "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-18T18:44:55+00:00",
-   "description": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it."
   },
   {
    "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -1539,14 +1555,6 @@
    "description": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what."
   },
   {
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "source": "Google AI",
-   "category": "AI Labs",
-   "published": "2026-12-03T18:00:00+00:00",
-   "description": "Mid-conversation instruction and tool changes preview"
-  },
-  {
    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
    "source": "NVIDIA",
@@ -2361,14 +2369,6 @@
    "category": "AI Labs",
    "published": "2026-11-15T22:00:00+00:00",
    "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
-  },
-  {
-   "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-   "link": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-   "source": "Ars Technica",
-   "category": "Industry",
-   "published": "2026-11-13T16:26:32+00:00",
-   "description": "\"SignDrop\" exploit lets local users gain all-powerful System rights."
   },
   {
    "title": "Introducing ChatGPT Wallet",

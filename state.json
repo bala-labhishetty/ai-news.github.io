@@ -1,22 +1,5 @@
 {
  "stories": {
-  "s95c68ee570": {
-   "id": "s95c68ee570",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-24T22:32:42+00:00",
-   "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "related": [],
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
   "s7cb98c2562": {
    "id": "s7cb98c2562",
    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
@@ -5524,10 +5507,58 @@
     "Safety"
    ],
    "summary_by": "heuristic"
+  },
+  "s1aaf3cbed4": {
+   "id": "s1aaf3cbed4",
+   "title": "AI debt insurance cost surges to record level",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-27T19:28:49+00:00",
+   "description": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 174 # Comments: 102",
+   "related": [],
+   "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 174 # Comments: 102",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s5eb6cb427d": {
+   "id": "s5eb6cb427d",
+   "title": "US AI Compute to More Than Quintuple by 2028",
+   "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-27T21:24:28+00:00",
+   "description": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 64 # Comments: 66",
+   "related": [],
+   "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 64 # Comments: 66",
+   "why": "",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd8e8d9067c": {
+   "id": "sd8e8d9067c",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-27T22:15:00+00:00",
+   "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "related": [],
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "why": "",
+   "topics": [
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": "s95c68ee570",
   "https://arxiv.org/abs/2612.39780": "s7cb98c2562",
   "https://arxiv.org/abs/2612.39815": "sc55a64ea4f",
   "https://arxiv.org/abs/2612.39824": "s69c613addd",
@@ -5836,6 +5867,9 @@
   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "s0f1ee0be94",
   "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": "s1048b41701",
   "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027": "se2a0e82354",
-  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": "see7dbe5863"
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": "see7dbe5863",
+  "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": "s1aaf3cbed4",
+  "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028": "s5eb6cb427d",
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": "sd8e8d9067c"
  }
 }

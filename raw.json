@@ -1,14 +1,110 @@
 {
- "updated": "2026-12-29T11:07:47.874748+00:00",
+ "updated": "2026-12-29T18:53:17.332242+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-29T16:52:04+00:00",
+   "description": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists."
+  },
+  {
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-29T16:50:05+00:00",
+   "description": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant."
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-29T16:05:00+00:00",
+   "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-29T15:45:00+00:00",
+   "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-29T15:00:00+00:00",
+   "description": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals"
+  },
+  {
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-29T15:00:00+00:00",
+   "description": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T13:57:14+00:00",
+   "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]"
+  },
+  {
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T13:00:00+00:00",
+   "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]"
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T13:00:00+00:00",
+   "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]"
+  },
+  {
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-29T11:37:46+00:00",
+   "description": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 567 # Comments: 313"
+  },
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T11:11:29+00:00",
+   "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]"
+  },
+  {
+   "title": "UK jobs being 'devoured' by AI",
+   "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-29T10:41:16+00:00",
+   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 68 # Comments: 110"
+  },
   {
    "title": "AI is making everything sound the same",
    "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-29T05:47:47+00:00",
-   "description": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 126 # Comments: 72"
+   "description": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 151 # Comments: 80"
   },
   {
    "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
@@ -2305,102 +2401,6 @@
    "category": "Research",
    "published": "2026-12-29T05:00:00+00:00",
    "description": "arXiv:2612.43170v1 Announce Type: cross Abstract: Evaluating intuitive physics in multimodal foundation models is essential for assessing their readiness for embodied intelligence and world modeling. However, existing benchmarks often rely on simplified scenes, narrow physical rules, and coarse video-level judgments. We introduce CounterPhys, a counterfactual video benchmark comprising 1,000 instances (5,000 videos) across ten physical scenario categories in diverse everyday environments. CounterPhys evaluates two complementary dimensions of physical understanding: Intuitive Physical Causality, assessing whether models identify physically justified interaction outcomes, and Physical Process Consistency, examining whether they detect violations in spatiotemporal, rotational, and corresponde"
-  },
-  {
-   "title": "FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents",
-   "link": "https://arxiv.org/abs/2612.43175",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43175v1 Announce Type: cross Abstract: Language agents increasingly operate in workflows involving multiple users, sessions, and evolving permissions, making reliable coordination essential. However, task completion and response quality alone cannot establish whether an agent addresses the correct recipient, respects disclosure boundaries, and follows current authority and evidence. To address this evaluation challenge, we introduce FakeWorldEval400, a contract-grounded benchmark for evaluating multi-user coordination in language agents. The benchmark comprises 400 manually authored tasks across 22 workflow families and formalizes coordination requirements along five axes: target, scope, authority, source, and time. We develop an architecture-agnostic action interface and a hybr"
-  },
-  {
-   "title": "Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal",
-   "link": "https://arxiv.org/abs/2612.43177",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43177v1 Announce Type: cross Abstract: Compressing language-model representations, whether by quantization or dimensionality reduction, is standardly guided by mean squared error (MSE). Yet MSE fails to predict functional harm: scaling up a 1-bit Lloyd-Max quantized hidden state increases MSE by 16% while cutting output KL divergence by up to 48%, and at matched per-token MSE, dropping principal components inflicts 5.5-11.7x more damage than random noise. We show that compression error splits orthogonally into signal erasure (attenuation of the token's own state, $-ax$) and uncorrelated noise ($n$). Language models tolerate noise far better than erasure, unifying precision and rank on one axis: 3-bit quantization is 3% erasure, 1-bit is 36%, and dropping a dimension is 100%. Acr"
-  },
-  {
-   "title": "OpenFuse: An Extensible, Zero-Retraining Framework for Pathology Foundation Model Fusion",
-   "link": "https://arxiv.org/abs/2612.43182",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43182v1 Announce Type: cross Abstract: Pathology foundation models (PFMs) are evolv-ing rapidly, yet diverse pre-training paradigmsand datasets yield complementary representa-tions with no single model dominating all tasks-motivating extensible multi-PFM fusion. However, existing fusion frameworks rely on fixed,model-specific projections, requiring architec-tural changes and costly retraining to incorpo-rate emerging PFMs. Directly inserting unseenPFMs also degrades performance due to cross-space misalignment, while indiscriminately aggregating raw features compounds model-specific noise and artifacts. To address these challenges, we propose OpenFuse, a zero-retraining, plug-and-play multi-PFM fusion framework with three core components: (1) a weight-shared, dimension-agnostic S"
-  },
-  {
-   "title": "Beyond Instruction or Scene: Complementary Guidance for Training-Free Visual Token Selection in 3D MLLMs",
-   "link": "https://arxiv.org/abs/2612.43223",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43223v1 Announce Type: cross Abstract: Scene-level 3D multimodal large language models (3D MLLMs) provide strong scene understanding and spatial reasoning capabilities, but their inference efficiency is limited by numerous object-level visual tokens in complex 3D scenes. Existing training-free visual token pruning methods rely on either instruction semantics or scene structure, which may discard essential structural context or task-relevant objects, respectively. To address this issue, we propose Complementary Selector (CoSelector), a training-free instruction and scene joint guidance strategy for efficient visual token selection in scene-level 3D MLLMs. CoSelector jointly models instruction-to-visual semantic similarity and inter-visual structural similarity to measure task rel"
-  },
-  {
-   "title": "CHCL: A Cross-Modal Framework for Continual Learning Across Heterogeneous Tasks",
-   "link": "https://arxiv.org/abs/2612.43227",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43227v1 Announce Type: cross Abstract: Continual learning has emerged as a critical research direction, enabling models to adapt to new tasks without forgetting previously acquired knowledge. While notable progress has been made, existing studies typically assume both a homogeneous modality configuration and a uniform prediction interface. This overlooks a practical scenario where models must sequentially learn tasks that transition from text-only to multimodal inputs and expose different outputs, from sentence-level classification to token-level structured prediction. We study this heterogeneous task-incremental setting and propose CHCL (Cross-Modal Heterogeneous Continual Learning), a mixture-of-experts framework for continual learning under changing modalities and prediction "
-  },
-  {
-   "title": "Crystal Topology as a Prior for Generative Materials Design",
-   "link": "https://arxiv.org/abs/2612.43229",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43229v1 Announce Type: cross Abstract: The network of contacts between atoms shapes a crystal's stability and properties. Known crystals record such networks, yet most generative models have to infer them while placing atoms. Here we turn these coordination networks into an explicit prior. We introduce symSLICES, an encoding that compresses them by crystallographic symmetry without losing any connection. To let models read this encoding, we extend self-attention to handle multiple periodic contacts per atom pair. Without element labels, a network becomes a topology template, around which our diffusion model CryWeave generates elements and geometry. Trained only on MP20, CryWeave yields 33.40% stable or metastable, unique and novel crystals, the highest on LeMat-GenBench among op"
-  },
-  {
-   "title": "DAP-R2: Autoregressive Driving Policies via Reinforcement Learning and Test-Time Reflection",
-   "link": "https://arxiv.org/abs/2612.43249",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43249v1 Announce Type: cross Abstract: Autoregressive modeling has emerged as a scalable paradigm for autonomous driving planning; however, supervised token prediction alone induces a misalignment between open-loop imitation and closed-loop objectives. Revisiting autoregression from a policy learning perspective, we propose DAP-R2, an autoregressive driving policy aligned with safety-critical closed-loop objectives via reinforcement learning and test-time reflection. DAP-R2 uses future BEV prediction for training-time dense supervision, while deploying an action-only rollout for high-throughput planning. We design a metric-aligned, critic-free reinforcement learning scheme for efficient policy optimization, along with a lightweight token-level risk reflection for action self-cor"
-  },
-  {
-   "title": "DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling",
-   "link": "https://arxiv.org/abs/2612.43260",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43260v1 Announce Type: cross Abstract: Visuomotor imitation policies learn complex manipulation skills from demonstrations, yet they must infer grasp stability from images and proprioception. When the fingers obscure the object, a policy may miss the onset of slip and continue to the next stage after losing its grasp. Changes in fingertip forces can reveal slip before the object visibly moves, giving the hand time to respond. We present DexTacMimic, a visuotactile framework for long-horizon bimanual dexterous manipulation that uses touch to correct grasps and track task progress. The Visuotactile Action Policy adjusts wrist and finger commands at every control step using normal and shear forces at the palms and fingertips. To carry contact information across stages, a Hierarchic"
-  },
-  {
-   "title": "Restoring Weather-Degraded and Compressed Images via DCT-Aligned Diffusion and Spectral Quantization",
-   "link": "https://arxiv.org/abs/2612.43264",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43264v1 Announce Type: cross Abstract: Adverse weather severely degrades image quality, and edge vision systems further compress imagery to meet bandwidth limits; reliably restoring heavily compressed \\& weather-degraded images is therefore essential. Existing methods lack a unified treatment of weather-induced degradation and JPEG artifacts, limiting real-world applicability. To address this, we present DCT-Aligned Spectral Quantization Diffusion, termed \\textbf{DCT-SQDiff}, a single-stage, Discrete Cosine Transform (DCT) aligned framework that jointly restores images under adverse visibility and low bitrates. Concretely, we propose a DCT Coefficient Adapter (DCA) that maps blockwise DCT coefficients into multi-band spectral priors and injects them as conditional modulation int"
-  },
-  {
-   "title": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
-   "link": "https://arxiv.org/abs/2612.43281",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43281v1 Announce Type: cross Abstract: Agents are rapidly acquiring capabilities towards embodied, real-world tasks where they must act in real-time, leveraging past experience towards use in unfamiliar environments. Video games provide a challenging, human-curated suite of environments. Current gaming benchmarks use popular games, which makes the amount of overlap with frontier models' training data unclear. We introduce Generalist Gaming Agents (GG Agents), a real-time continual learning benchmark consisting of 100 real-time games across more than 10 genres. These games were selected as the hardest games from each genre from a privately curated pool of over 10,000 games whose exact identities we keep private to prevent contamination, combining broad task diversity with the har"
-  },
-  {
-   "title": "Agreement Where It Counts: LLM Judge Validity at the Decision Boundary",
-   "link": "https://arxiv.org/abs/2612.43286",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43286v1 Announce Type: cross Abstract: LLM judges are often validated using aggregate agreement with human ratings and then used to make preference or pass/fail decisions. We ask whether aggregate agreement characterizes performance near the decision boundary. Across six judges and two public datasets, MT-Bench and HelpSteer2, agreement is consistently lower on close calls defined before judge execution: by 47-51 percentage points on MT-Bench and 12-15 points on HelpSteer2. Much of the MT-Bench gap reflects tie handling. Explicit judge ties have 83-93% precision but only 9-14% recall against aggregated human tie labels. Among items with at least three human votes, the agreement gap remains 12-18 points when both human and judge ties are excluded. On HelpSteer2, judges assign low"
-  },
-  {
-   "title": "Does Visual Feedback Correct the Referent or Refine the Box? Matched Tests of Second-Pass Grounding in Vision-Language Models",
-   "link": "https://arxiv.org/abs/2612.43296",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43296v1 Announce Type: cross Abstract: Does seeing its first bounding box prompt a model to change objects or refine the box? We test five multimodal models on Talk2Car and use RefCOCOg for transfer and contrastive tests. Coordinate conventions alone change accuracy by up to 70 percentage points. We cache the first answer and vary visual evidence on matched second turns. For Gemini 3 Flash on Talk2Car, showing its own box or a clean image yields equivalent accuracy within the preregistered margin of two percentage points. Yet the conditions fix different examples. Where two model judges agree, most Gemini fixes involve a change of referent. GPT 5.1 gains 1.4 points on average across four validation runs with pixel coordinates and 6.6 points in one run with normalized coordinates"
   }
  ]
 }

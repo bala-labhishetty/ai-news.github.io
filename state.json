@@ -1,38 +1,5 @@
 {
  "stories": {
-  "sa9af9ae659": {
-   "id": "sa9af9ae659",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-26T16:19:19+00:00",
-   "description": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 226 # Comments: 93",
-   "related": [],
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 226 # Comments: 93",
-   "why": "",
-   "topics": [
-    "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sfc0b80cb7d": {
-   "id": "sfc0b80cb7d",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-26T18:25:12+00:00",
-   "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-   "related": [],
-   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-   "why": "",
-   "topics": [
-    "Research"
-   ],
-   "summary_by": "heuristic"
-  },
   "s91b43cc492": {
    "id": "s91b43cc492",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -5883,11 +5850,209 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "s24ef65fa53": {
+   "id": "s24ef65fa53",
+   "title": "UK jobs being 'devoured' by AI",
+   "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-29T10:41:16+00:00",
+   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 68 # Comments: 110",
+   "related": [],
+   "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 68 # Comments: 110",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s711573dcb6": {
+   "id": "s711573dcb6",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T11:11:29+00:00",
+   "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+   "related": [],
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools",
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s91579a41c1": {
+   "id": "s91579a41c1",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-29T11:37:46+00:00",
+   "description": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 567 # Comments: 313",
+   "related": [],
+   "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 567 #…",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s6577ca1e06": {
+   "id": "s6577ca1e06",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T13:00:00+00:00",
+   "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+   "related": [],
+   "summary": "Claude's version of Google Docs makes perfect sense.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s0c742d8bac": {
+   "id": "s0c742d8bac",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T13:00:00+00:00",
+   "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+   "related": [],
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation.",
+   "why": "",
+   "topics": [
+    "Regulation",
+    "Infrastructure",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s91e4d69ff7": {
+   "id": "s91e4d69ff7",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T13:57:14+00:00",
+   "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+   "related": [],
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s0a64d9598d": {
+   "id": "s0a64d9598d",
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-29T15:00:00+00:00",
+   "description": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "related": [],
+   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s5b47fd9501": {
+   "id": "s5b47fd9501",
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI",
+   "category": "AI Labs",
+   "published": "2026-12-29T15:00:00+00:00",
+   "description": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "related": [],
+   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s6f15d55e03": {
+   "id": "s6f15d55e03",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-29T15:45:00+00:00",
+   "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "related": [],
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "why": "",
+   "topics": [
+    "Funding",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s55697b2014": {
+   "id": "s55697b2014",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-29T16:05:00+00:00",
+   "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "related": [],
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s1c94f3bb5a": {
+   "id": "s1c94f3bb5a",
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-29T16:50:05+00:00",
+   "description": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+   "related": [],
+   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sb24021b6f9": {
+   "id": "sb24021b6f9",
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-29T16:52:04+00:00",
+   "description": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+   "related": [],
+   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them.",
+   "why": "",
+   "topics": [
+    "Agents"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "sa9af9ae659",
-  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": "sfc0b80cb7d",
   "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "s91b43cc492",
   "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models": "sca76c4c363",
   "https://news.ycombinator.com/item": "s49db83e253",
@@ -6217,6 +6382,18 @@
   "https://arxiv.org/abs/2612.43281": "sc49a38aa2a",
   "https://arxiv.org/abs/2612.43286": "s7940ccbbe7",
   "https://arxiv.org/abs/2612.43296": "s9be9125ea1",
-  "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": "s8618b92c0e"
+  "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": "s8618b92c0e",
+  "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed": "s24ef65fa53",
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "s711573dcb6",
+  "https://www.notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html": "s91579a41c1",
+  "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": "s6577ca1e06",
+  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": "s0c742d8bac",
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": "s91e4d69ff7",
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": "s0a64d9598d",
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": "s5b47fd9501",
+  "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": "s6f15d55e03",
+  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": "s55697b2014",
+  "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "s1c94f3bb5a",
+  "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": "sb24021b6f9"
  }
 }

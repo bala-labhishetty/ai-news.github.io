@@ -1,23 +1,5 @@
 {
  "stories": {
-  "sc29ce0efef": {
-   "id": "sc29ce0efef",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-25T23:25:29+00:00",
-   "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "related": [],
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Safety",
-    "Research"
-   ],
-   "summary_by": "heuristic"
-  },
   "sa9af9ae659": {
    "id": "sa9af9ae659",
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -31,22 +13,6 @@
    "why": "",
    "topics": [
     "Models",
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s614c26e402": {
-   "id": "s614c26e402",
-   "title": "Building a Private AI Homelab",
-   "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-25T19:46:29+00:00",
-   "description": "Article URL: https://www.warman.life/blog/2026-12-25-private-ai-homelab/ Comments URL: https://news.ycombinator.com/item?id=51053076 Points: 61 # Comments: 21",
-   "related": [],
-   "summary": "Article URL: https://www.warman.life/blog/2026-12-25-private-ai-homelab/ Comments URL: https://news.ycombinator.com/item?id=51053076 Points: 61 # Comments: 21",
-   "why": "",
-   "topics": [
     "Products"
    ],
    "summary_by": "heuristic"
@@ -463,12 +429,106 @@
     "Regulation"
    ],
    "summary_by": "heuristic"
+  },
+  "s9e4f10e186": {
+   "id": "s9e4f10e186",
+   "title": "Biology won't fall to AI the way math did",
+   "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-26T19:49:28+00:00",
+   "description": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 128 # Comments: 213",
+   "related": [],
+   "summary": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 128 # Comments: 213",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s59847627a5": {
+   "id": "s59847627a5",
+   "title": "AI will go down as the worst invention by humankind",
+   "link": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-28T13:25:04+00:00",
+   "description": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 51 # Comments: 53",
+   "related": [],
+   "summary": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 51 # Comments: 53",
+   "why": "",
+   "topics": [
+    "Open source"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s56bbb72aef": {
+   "id": "s56bbb72aef",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-28T18:06:20+00:00",
+   "description": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 147 # Comments: 24",
+   "related": [],
+   "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 147 # Comments: 24",
+   "why": "",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s85c63f7564": {
+   "id": "s85c63f7564",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-28T20:33:01+00:00",
+   "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "related": [],
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "why": "",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s0b23b08d87": {
+   "id": "s0b23b08d87",
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-28T21:27:00+00:00",
+   "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "related": [],
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc9f18b4d6a": {
+   "id": "sc9f18b4d6a",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-28T22:30:28+00:00",
+   "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "related": [],
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": "sc29ce0efef",
   "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "sa9af9ae659",
-  "https://www.warman.life/blog/2026-12-25-private-ai-homelab": "s614c26e402",
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": "sfc0b80cb7d",
   "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": "s91b43cc492",
   "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models": "sca76c4c363",
@@ -493,6 +553,12 @@
   "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": "s1710eb37c6",
   "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": "sf775a36449",
   "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": "seb2ba05f71",
-  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "s27e5dd0797"
+  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "s27e5dd0797",
+  "https://bartkolendowski.com/writing/biology-is-not-math.html": "s9e4f10e186",
+  "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind": "s59847627a5",
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "s56bbb72aef",
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "s85c63f7564",
+  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": "s0b23b08d87",
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "sc9f18b4d6a"
  }
 }

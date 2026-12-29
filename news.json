@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-28T19:14:49.849115+00:00",
+ "updated": "2026-12-29T02:30:40.583752+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sc9f18b4d6a",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch",
+   "published": "2026-12-28T22:30:28+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s0b23b08d87",
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "published": "2026-12-28T21:27:00+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s85c63f7564",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch",
+   "published": "2026-12-28T20:33:01+00:00",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s56bbb72aef",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "Hacker News",
+   "published": "2026-12-28T18:06:20+00:00",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 147 # Comments: 24",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s27e5dd0797",
    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
@@ -31,7 +87,7 @@
    "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state…",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sf775a36449",
@@ -47,7 +103,7 @@
    "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s1710eb37c6",
@@ -61,7 +117,7 @@
    "summary": "Animation with varying color backgrounds and \"2027\".",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s15b7a4e9af",
@@ -77,7 +133,21 @@
    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
+  },
+  {
+   "id": "s59847627a5",
+   "title": "AI will go down as the worst invention by humankind",
+   "link": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+   "source": "Hacker News",
+   "published": "2026-12-28T13:25:04+00:00",
+   "topics": [
+    "Open source"
+   ],
+   "summary": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 51 # Comments: 53",
+   "why": "",
+   "related": [],
+   "top": false
   },
   {
    "id": "sc312559509",
@@ -352,6 +422,20 @@
    "top": false
   },
   {
+   "id": "s9e4f10e186",
+   "title": "Biology won't fall to AI the way math did",
+   "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "source": "Hacker News",
+   "published": "2026-12-26T19:49:28+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 128 # Comments: 213",
+   "why": "",
+   "related": [],
+   "top": false
+  },
+  {
    "id": "sfc0b80cb7d",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -376,36 +460,6 @@
     "Products"
    ],
    "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 226 # Comments: 93",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sc29ce0efef",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "source": "TechCrunch",
-   "published": "2026-12-25T23:25:29+00:00",
-   "topics": [
-    "Regulation",
-    "Safety",
-    "Research"
-   ],
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s614c26e402",
-   "title": "Building a Private AI Homelab",
-   "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-   "source": "Hacker News",
-   "published": "2026-12-25T19:46:29+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.warman.life/blog/2026-12-25-private-ai-homelab/ Comments URL: https://news.ycombinator.com/item?id=51053076 Points: 61 # Comments: 21",
    "why": "",
    "related": [],
    "top": false

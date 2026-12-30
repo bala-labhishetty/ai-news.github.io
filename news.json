@@ -1,7 +1,64 @@
 {
- "updated": "2026-12-29T18:53:40.771858+00:00",
+ "updated": "2026-12-30T00:44:48.709056+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s674dbfc108",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch",
+   "published": "2026-12-30T00:02:26+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s9344b62c8f",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch",
+   "published": "2026-12-29T23:23:56+00:00",
+   "topics": [
+    "Agents",
+    "Developer tools"
+   ],
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sf8c877cc7f",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge",
+   "published": "2026-12-29T22:44:41+00:00",
+   "topics": [
+    "Research"
+   ],
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s3893ff1c07",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch",
+   "published": "2026-12-29T20:15:00+00:00",
+   "topics": [
+    "Enterprise"
+   ],
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sb24021b6f9",
    "title": "Reuse Layer: What compounds when AI engineers leave the room",
@@ -30,7 +87,7 @@
    "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s55697b2014",
@@ -44,7 +101,7 @@
    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s6f15d55e03",
@@ -59,7 +116,7 @@
    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s0a64d9598d",
@@ -73,7 +130,7 @@
    "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s5b47fd9501",
@@ -5326,49 +5383,6 @@
     "Models"
    ],
    "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sca76c4c363",
-   "title": "US bill would require identity checks to download certain AI models",
-   "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "source": "Hacker News",
-   "published": "2026-12-26T23:38:35+00:00",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 125 # Comments: 62",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s91b43cc492",
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "source": "TechCrunch",
-   "published": "2026-12-26T21:30:32+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s9e4f10e186",
-   "title": "Biology won't fall to AI the way math did",
-   "link": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-   "source": "Hacker News",
-   "published": "2026-12-26T19:49:28+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://bartkolendowski.com/writing/biology-is-not-math.html Comments URL: https://news.ycombinator.com/item?id=51065739 Points: 128 # Comments: 213",
    "why": "",
    "related": [],
    "top": false

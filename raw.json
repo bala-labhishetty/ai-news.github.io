@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-29T18:53:17.332242+00:00",
+ "updated": "2026-12-30T00:44:25.738285+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-30T00:02:26+00:00",
+   "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+  },
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-29T23:23:56+00:00",
+   "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-29T22:44:41+00:00",
+   "description": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]"
+  },
+  {
+   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "link": "https://news.ycombinator.com/item?id=51109643",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-29T20:40:52+00:00",
+   "description": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship. * Time to DeClaude * Unauthorized exfiltration from a testing environment — Google * Check if Claude Desktop's hidden device check ran on your computer * Removing a fraud prevention test from Claude * I'm starting to feel like I need a lawyer present when talking to Claude * OpenRouter for Uncensored Models * Sony updates PlayStation privacy policy with AI rules users can't opt out of * Anthropic removes Claude feature that silently scanned your devices * Fraude – Anthropic Wall of Shame * Every \"rogue AI\" incident was prompted to go rogue Comments URL: https://news.ycombinator.com/item?id=51109643"
+  },
+  {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-29T20:15:00+00:00",
+   "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+  },
   {
    "title": "Reuse Layer: What compounds when AI engineers leave the room",
    "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
@@ -80,7 +120,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-29T11:37:46+00:00",
-   "description": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 567 # Comments: 313"
+   "description": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 688 # Comments: 389"
   },
   {
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -96,7 +136,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-29T10:41:16+00:00",
-   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 68 # Comments: 110"
+   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 73 # Comments: 114"
   },
   {
    "title": "AI is making everything sound the same",
@@ -104,7 +144,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-29T05:47:47+00:00",
-   "description": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 151 # Comments: 80"
+   "description": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 154 # Comments: 81"
   },
   {
    "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
@@ -2361,46 +2401,6 @@
    "category": "Research",
    "published": "2026-12-29T05:00:00+00:00",
    "description": "arXiv:2612.43157v1 Announce Type: cross Abstract: We present a new data compression paradigm, where an autonomous coding agent synthesizes a self-contained decompressor program directly from the input file. Across 50 files including the complete Canterbury and Silesia corpora, real-world science, systems, and media, and new late-2026 files, our method beats a strong oracle that selects the best of 18 general-purpose and domain-specific state-of-the-art compressors per file (including paq8px, cmix, lzma, zstd, nncp, cjxl, and JARVIS3) under fixed resource limits on 42 / 49 real files (42 / 45 on files >= 25 KB), reducing aggregate compressed size by 23.7% (corpus: 253.9 MB, oracle: 39.0 MB, ours: 29.7 MB), mean per-file compression rate by 22.0% (1.99 bpb to 1.55 bpb), and decoding 5.1x fas"
-  },
-  {
-   "title": "An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space",
-   "link": "https://arxiv.org/abs/2612.43164",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43164v1 Announce Type: cross Abstract: Prompted to depict a maraca, FLUX.1-dev can render a realistic-looking pear. Can we anticipate such entity hallucinations before generating an image? We introduce a weight-space agent that autonomously discovers training-free detectors for text-to-image models by inspecting weights, tracing activations, and testing mechanistic hypotheses. When an intervention in FLUX.1-dev turns a bearded iris into a bearded man, the agent recovers the iris by restoring 256 text-gate channels in one block. Seven language model agents discover 229 eligible detectors across three generators without access to failure scores. We pool the frozen detectors across agents and select one per generator using 200 labeled validation entities. On Entity Bench, our human"
-  },
-  {
-   "title": "Feedback Bench: Ranking Products by What Their Users Say in Public",
-   "link": "https://arxiv.org/abs/2612.43166",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43166v1 Announce Type: cross Abstract: Controlled tests and short expert reviews record little of what it is like to pay for a product and depend on it for months, and solicited ratings reach only the users who are asked. Users write about that in public, week after week. We present Feedback Bench, a method that ranks the products of a category from organic public feedback, and its first application: AI products, where controlled benchmarks dominate evaluation. The build reported here covers 16 weeks and holds 1.81 million post-product pairs about 15 coding agents and 13 personal agents from Reddit, X, YouTube, app stores and review sites. A large language model labels each post against a codebook of product mechanisms induced from the category's own posts; a second pass lets on"
-  },
-  {
-   "title": "The Glance Already Knows: Decode-Free Hidden-State Readout for Efficient GUI Grounding",
-   "link": "https://arxiv.org/abs/2612.43168",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43168v1 Announce Type: cross Abstract: GUI grounding maps a natural-language instruction to a click coordinate on a screenshot using a vision-language model (VLM). Standard pipelines prefill a high-resolution image and decode coordinate tokens autoregressively. We show that autoregressive decoding is unnecessary for an initial coarse localization: a small MLP probe reads a coarse target center directly from a single prefill hidden state of a frozen VLM at zero decode steps. Jointly predicting target size and uncertainty regularizes this position readout and provides post-hoc diagnostics without additional VLM calls; on Qwen2.5-VL-7B, a linear probe trails the MLP by under 2 pp. Because small-batch decoding is memory-bound, eliminating Pass-1 decoding converts visual-token reduct"
-  },
-  {
-   "title": "Readfirst: Reframing Long-Video Question Answering around Textual Evidence",
-   "link": "https://arxiv.org/abs/2612.43169",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43169v1 Announce Type: cross Abstract: Long-video question answering requires finding and integrating evidence across different parts of a recording, yet examining the entire video for each question is often impractical. A common approach combines textual cues and visual observations to provide a fuller basis for answering. In our modality comparison, however, we find that in longer duration groups, using the language track alone can yield higher accuracy than using either sampled frames alone or both inputs together. The accuracy gain from adding frames declines across longer duration groups, from +14.6 percentage points in the shortest group to -13.7 in the longest group on Video-MME. These observations motivate us to rethink how evidence is organized for long-video question a"
-  },
-  {
-   "title": "CounterPhys: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning",
-   "link": "https://arxiv.org/abs/2612.43170",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-29T05:00:00+00:00",
-   "description": "arXiv:2612.43170v1 Announce Type: cross Abstract: Evaluating intuitive physics in multimodal foundation models is essential for assessing their readiness for embodied intelligence and world modeling. However, existing benchmarks often rely on simplified scenes, narrow physical rules, and coarse video-level judgments. We introduce CounterPhys, a counterfactual video benchmark comprising 1,000 instances (5,000 videos) across ten physical scenario categories in diverse everyday environments. CounterPhys evaluates two complementary dimensions of physical understanding: Intuitive Physical Causality, assessing whether models identify physically justified interaction outcomes, and Physical Process Consistency, examining whether they detect violations in spatiotemporal, rotational, and corresponde"
   }
  ]
 }

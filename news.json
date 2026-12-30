@@ -1,7 +1,81 @@
 {
- "updated": "2026-12-30T16:12:41.158663+00:00",
+ "updated": "2026-12-30T22:10:56.758440+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s8732c05728",
+   "title": "Nobody asked for this AI future",
+   "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "source": "Hacker News",
+   "published": "2026-12-30T20:14:05+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 125 # Comments: 91",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "se8489d1ec8",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "Hacker News",
+   "published": "2026-12-30T18:09:34+00:00",
+   "topics": [
+    "Products",
+    "Enterprise"
+   ],
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "seaefe5acd5",
+   "title": "Dropbox transforms product launch process with AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-30T16:32:47+00:00",
+   "topics": [
+    "Models",
+    "Developer tools",
+    "Products"
+   ],
+   "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sc950269d3a",
+   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-30T16:30:52+00:00",
+   "topics": [
+    "Agents",
+    "Products"
+   ],
+   "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s4e49f3d80f",
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "source": "Hacker News",
+   "published": "2026-12-30T15:42:51+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 61 # Comments: 29",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sd415fc49f8",
    "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -14,7 +88,7 @@
    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "scbb9f8e25f",
@@ -29,7 +103,7 @@
    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s14b2d58091",
@@ -44,7 +118,7 @@
    "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s8914a7e818",
@@ -58,7 +132,7 @@
    "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sb038338197",
@@ -72,7 +146,7 @@
    "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sbc813d5f7a",
@@ -10011,77 +10085,6 @@
     "Developer tools"
    ],
    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s5eb6cb427d",
-   "title": "US AI Compute to More Than Quintuple by 2028",
-   "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-   "source": "Hacker News",
-   "published": "2026-12-27T21:24:28+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 64 # Comments: 66",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "see7dbe5863",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "source": "TechCrunch",
-   "published": "2026-12-27T19:32:22+00:00",
-   "topics": [
-    "Models",
-    "Safety"
-   ],
-   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s1aaf3cbed4",
-   "title": "AI debt insurance cost surges to record level",
-   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "source": "Hacker News",
-   "published": "2026-12-27T19:28:49+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 174 # Comments: 102",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "se2a0e82354",
-   "title": "Things AI won't do in 2027",
-   "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-   "source": "Hacker News",
-   "published": "2026-12-27T19:18:59+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 70 # Comments: 55",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s1048b41701",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "source": "TechCrunch",
-   "published": "2026-12-27T17:00:00+00:00",
-   "topics": [
-    "Safety"
-   ],
-   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
    "why": "",
    "related": [],
    "top": false

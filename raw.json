@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-30T16:12:17.759721+00:00",
+ "updated": "2026-12-30T22:10:33.553312+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Nobody asked for this AI future",
+   "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-30T20:14:05+00:00",
+   "description": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 125 # Comments: 91"
+  },
+  {
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-30T19:26:23+00:00",
+   "description": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server."
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-30T18:09:34+00:00",
+   "description": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 364 # Comments: 274"
+  },
+  {
+   "title": "Dropbox transforms product launch process with AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-30T16:32:47+00:00",
+   "description": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own."
+  },
+  {
+   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-30T16:30:52+00:00",
+   "description": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop."
+  },
+  {
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-30T15:42:51+00:00",
+   "description": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 61 # Comments: 29"
+  },
   {
    "title": "How to get the AI pop-ups in your Google Docs to go away",
    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -2353,54 +2401,6 @@
    "category": "Research",
    "published": "2026-12-30T05:00:00+00:00",
    "description": "arXiv:2604.07492v3 Announce Type: replace-cross Abstract: Message Passing Neural Networks have recently become the most popular approach to Graph Machine Learning tasks; however, their receptive field is limited by the number of message passing layers. To increase the receptive field, Graph Transformers with global attention have been proposed; however, global attention does not take into account the graph topology and thus lacks graph-structure-based inductive biases, which are typically very important for Graph Machine Learning tasks. In this work, we propose an alternative approach: Cluster Attention (CLATT). We divide graph nodes into clusters with off-the-shelf graph community detection algorithms and let each node attend to all other nodes in each cluster. CLATT provides large recept"
-  },
-  {
-   "title": "Collective Opinion Dynamics in Structured LLM Populations",
-   "link": "https://arxiv.org/abs/2604.11312",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2604.11312v4 Announce Type: replace-cross Abstract: Large Language Models are increasingly deployed as interacting agents, and the collective behaviors that emerge from their interactions matter as these agents interact at scale. We investigate how network structure and group composition shape opinion evolution in populations of LLM agents engaged in multi-round debates, using fifteen networks with controlled homophily and group sizes. Low homophily, by increasing cross-group interaction, facilitates the shift toward positive opinions, especially when the positive opinion is held by a minority, whereas higher homophily limits cross-group exposure and can preserve distinct opinion states, consistent with previous research. The choice of LLM substantially affects these dynamics, and gi"
-  },
-  {
-   "title": "Opposed Values, Shared Choices: Value-Following and Rationalization in 7-9B LLM Policy Councils",
-   "link": "https://arxiv.org/abs/2604.26561",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2604.26561v2 Announce Type: replace-cross Abstract: When small language models are assigned stakeholder values in a simulated policy council, are their votes aligned with those values, or do their stated reasons rationalize choices that diverge from them? We test this in a pre-registered experiment across seven 7-9B open-weight models, two policy scenarios (child welfare and urban housing), seven value lenses adapted from Schwartz's refined theory of basic values plus a no-value Baseline agent, and three balanced option orders (11,760 votes; 11,759 valid). Artificial consensus (opposed-value agents choosing the same first option) appears in all three tested pairs (pooled 0.222, 0.245, and 0.294; every Bonferroni lower bound above 0.16), but is concentrated in three models (OLMo 2, Fa"
-  },
-  {
-   "title": "OceanPile: A Large-Scale Multimodal Ocean Corpus for Foundation Models",
-   "link": "https://arxiv.org/abs/2605.00877",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.00877v3 Announce Type: replace-cross Abstract: The vast and underexplored ocean plays a critical role in regulating global climate and supporting marine biodiversity, yet artificial intelligence has so far delivered limited impact in this domain due to a fundamental data bottleneck. Specifically, ocean data are highly fragmented across disparate sources and inherently exhibit multi-modal, high-noise, and weakly labeled characteristics, lacking unified schemas and semantic alignment. Although Multimodal Large Language Models (MLLMs) have achieved remarkable success in general domains, their application to ocean science remains severely constrained by the absence of large-scale, well-aligned multimodal datasets tailored to marine environments. To bridge this gap, we introduce Ocea"
-  },
-  {
-   "title": "SAM 3D Animal: Promptable Animal 3D Reconstruction from Images in the Wild",
-   "link": "https://arxiv.org/abs/2605.07604",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.07604v3 Announce Type: replace-cross Abstract: 3D animal reconstruction in the wild remains challenging due to large species variation, frequent occlusions, and the prevalence of multi-animal scenes, while existing methods predominantly focus on single-animal settings. We present SAM 3D Animal, the first promptable framework for multi-animal 3D reconstruction from a single image. Built on the SMAL+ parametric animal model, our method jointly reconstructs multiple instances and supports flexible prompts in the form of keypoints and masks which enable more reliable disambiguation in crowded and occluded scenes. To train such a model, we further introduce Herd3D, a multi-animal 3D dataset containing over 5K images, designed to increase diversity in species, interactions, and occlus"
-  },
-  {
-   "title": "Quantile Geometry Regularization for Distributional Reinforcement Learning",
-   "link": "https://arxiv.org/abs/2605.08182",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.08182v2 Announce Type: replace-cross Abstract: Quantile-based distributional reinforcement learning methods learn return distributions through sampled quantile regression, but their bootstrapped target quantiles may induce distorted or degenerate distribution estimates. We propose Robust Quantile-based Implicit Quantile Networks (RQIQN), a lightweight Wasserstein distributionally robust enhancement boosted from a quantile estimation perspective. We first reinterpret a snapshot of IQN loss as a collection of local empirical quantile estimation problems over sampled current fractions. We then robustify each local slot with a Wasserstein distributionally robust quantile estimation formulation, yielding a closed-form, fraction-dependent correction to the Bellman target. This correct"
-  },
-  {
-   "title": "No Attack Required: Semantic Fuzzing for Specification Violations in Agent Skills",
-   "link": "https://arxiv.org/abs/2605.13044",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.13044v2 Announce Type: replace-cross Abstract: LLM-powered agents can silently delete documents, leak credentials, or transfer funds on a routine user request, not because the agent was attacked, but because the skill it invoked broke its own declared safety rules. We call these specification violations: benign inputs cause a skill to breach the natural-language guardrails in its own specification, typically because the guardrail's semantics are undefined for autonomous execution, or because the implementation silently ignores the documented constraint. These violations are invisible to static analyzers, traditional fuzzers, and prompt-injection defenses alike, yet they undermine the very contract a user trusts when installing a skill. We present Sefz, a goal-directed semantic f"
   }
  ]
 }

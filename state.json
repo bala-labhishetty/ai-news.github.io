@@ -1,53 +1,5 @@
 {
  "stories": {
-  "sd796101a65": {
-   "id": "sd796101a65",
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "link": "https://www.nippon.com/en/articles/-/58275",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-27T09:16:39+00:00",
-   "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 309 # Comments: 189",
-   "related": [],
-   "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 309 # Comments: 189",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s2439b5d511": {
-   "id": "s2439b5d511",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-27T13:29:24+00:00",
-   "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 73 # Comments: 32",
-   "related": [],
-   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 73 # Comments: 32",
-   "why": "",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s0f1ee0be94": {
-   "id": "s0f1ee0be94",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "source": "Google DeepMind",
-   "category": "AI Labs",
-   "published": "2026-12-27T14:50:31+00:00",
-   "description": "",
-   "related": [],
-   "summary": "",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
   "s1048b41701": {
    "id": "s1048b41701",
    "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -11319,12 +11271,91 @@
     "Regulation"
    ],
    "summary_by": "heuristic"
+  },
+  "sb038338197": {
+   "id": "sb038338197",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-30T11:00:48+00:00",
+   "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+   "related": [],
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s8914a7e818": {
+   "id": "s8914a7e818",
+   "title": "The year AI hacked it all",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-30T12:00:00+00:00",
+   "description": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+   "related": [],
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s14b2d58091": {
+   "id": "s14b2d58091",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-30T13:00:00+00:00",
+   "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+   "related": [],
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "scbb9f8e25f": {
+   "id": "scbb9f8e25f",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-30T14:28:47+00:00",
+   "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+   "related": [],
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd415fc49f8": {
+   "id": "sd415fc49f8",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-30T15:27:00+00:00",
+   "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "related": [],
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "why": "",
+   "topics": [
+    "Models"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.nippon.com/en/articles/-/58275": "sd796101a65",
-  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "s2439b5d511",
-  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "s0f1ee0be94",
   "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": "s1048b41701",
   "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027": "se2a0e82354",
   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": "see7dbe5863",
@@ -11958,6 +11989,11 @@
   "https://arxiv.org/abs/2605.18421": "s717db92dff",
   "https://arxiv.org/abs/2605.22263": "sad5618ffe6",
   "https://arxiv.org/abs/2605.22480": "s4b3063b017",
-  "https://arxiv.org/abs/2605.24155": "s07e00965bb"
+  "https://arxiv.org/abs/2605.24155": "s07e00965bb",
+  "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": "sb038338197",
+  "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": "s8914a7e818",
+  "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "s14b2d58091",
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "scbb9f8e25f",
+  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs": "sd415fc49f8"
  }
 }

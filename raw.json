@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-30T07:58:03.686226+00:00",
+ "updated": "2026-12-30T16:12:17.759721+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-30T15:27:00+00:00",
+   "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+  },
+  {
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-30T14:28:47+00:00",
+   "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]"
+  },
+  {
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-30T13:00:00+00:00",
+   "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]"
+  },
+  {
+   "title": "The year AI hacked it all",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-30T12:00:00+00:00",
+   "description": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]"
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-30T11:00:48+00:00",
+   "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]"
+  },
   {
    "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
    "link": "https://arxiv.org/abs/2612.45468",
@@ -2361,46 +2401,6 @@
    "category": "Research",
    "published": "2026-12-30T05:00:00+00:00",
    "description": "arXiv:2605.13044v2 Announce Type: replace-cross Abstract: LLM-powered agents can silently delete documents, leak credentials, or transfer funds on a routine user request, not because the agent was attacked, but because the skill it invoked broke its own declared safety rules. We call these specification violations: benign inputs cause a skill to breach the natural-language guardrails in its own specification, typically because the guardrail's semantics are undefined for autonomous execution, or because the implementation silently ignores the documented constraint. These violations are invisible to static analyzers, traditional fuzzers, and prompt-injection defenses alike, yet they undermine the very contract a user trusts when installing a skill. We present Sefz, a goal-directed semantic f"
-  },
-  {
-   "title": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
-   "link": "https://arxiv.org/abs/2605.17193",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.17193v4 Announce Type: replace-cross Abstract: Whether machines can originate novel content has been debated for nearly two centuries, from Lovelace's assertion that no engine can \"originate anything\" to Turing's question of whether a machine can amplify ideas brought in from outside. Interacting multi-LLM systems, increasingly deployed for autonomous generation, reopen this question empirically. Here we show that such systems exhibit semantic collapse, systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates. The pattern holds across model families and over 200 to 1,000 rounds. Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, an"
-  },
-  {
-   "title": "EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective",
-   "link": "https://arxiv.org/abs/2605.18421",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.18421v4 Announce Type: replace-cross Abstract: Recent benchmarks for Large Language Model (LLM) agents mainly evaluate reasoning, planning, and execution. However, memory is also essential for agents, as it enables them to store, update, and retrieve information over time. This ability remains under-evaluated, largely because existing benchmarks do not provide a systematic way to assess memory mechanisms. In this paper, we study agent memory from a self-evolving perspective and introduce EvoMemBench, a unified benchmark organized along two axes: memory scope (in-episode vs. cross-episode) and memory content (knowledge-oriented vs. execution-oriented). We compare 15 representative memory methods with strong long-context baselines under a standardized protocol. Results show that c"
-  },
-  {
-   "title": "Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning",
-   "link": "https://arxiv.org/abs/2605.22263",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.22263v3 Announce Type: replace-cross Abstract: On-policy self-distillation (OPSD) is an emerging LLM post-training paradigm in which the model serves as its own teacher: conditioned on privileged information such as a reference trace or hint, the same policy provides dense token-level supervision on its own rollouts. However, recent studies show that OPSD degrades complex reasoning by suppressing predictive uncertainty, which supports exploration and hypothesis revision. Our token-level analysis shows that this failure arises from applying a uniform direction of teacher supervision across tokens with different uncertainty levels: conformity to the privileged self-teacher suppresses exploration at high entropy, while deviation from the teacher degrades step accuracy at low entrop"
-  },
-  {
-   "title": "Implicit Regularization of Mini-Batch Training in Graph Neural Networks",
-   "link": "https://arxiv.org/abs/2605.22480",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.22480v2 Announce Type: replace-cross Abstract: Mini-batch training of Graph Neural Networks (GNNs) is usually treated as an approximation of full-graph training, and samplers are designed to preserve local connectivity. We study the simplest sampler, Random Node Sampling (RNS), which trains on the subgraph induced by a uniformly random block of nodes, and show that it changes what the model learns. Backward error analysis splits mini-batch training into a change of objective and a gradient-noise term. With the number of optimizer steps matched, the change of objective accounts for the gain over full-graph training, and the noise term has no measurable effect. The new objective averages the loss over random neighborhood sizes: each node keeps about a fraction $1/m$ of its neighbo"
-  },
-  {
-   "title": "Same Past, Different Goal: Hybrid Career Recommendation with Learned Arrival Probabilities",
-   "link": "https://arxiv.org/abs/2605.24155",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2605.24155v3 Announce Type: replace-cross Abstract: Career recommenders suggest what people with similar pasts did next, and few accept a named goal. This paper introduces the arrival value, a learned probability of reaching a goal after a step, in which observed arrivals correct a first-passage recursion for each step-goal pair. A hybrid model learns it from careers by offline reinforcement learning and takes step probabilities from collaborative filtering. The Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) ranks steps by both probabilities and by covered goal skills. On held-out careers of two public collections, knowing the occupation reached later raises hits among five recommendations by 1.24 and 1.71 percentage points, while placebo goals lower them. Th"
   }
  ]
 }

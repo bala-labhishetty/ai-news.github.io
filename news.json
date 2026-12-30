@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-30T08:00:45.119634+00:00",
+ "updated": "2026-12-30T16:12:41.158663+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sd415fc49f8",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "published": "2026-12-30T15:27:00+00:00",
+   "topics": [
+    "Models"
+   ],
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "scbb9f8e25f",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge",
+   "published": "2026-12-30T14:28:47+00:00",
+   "topics": [
+    "Models",
+    "Developer tools"
+   ],
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s14b2d58091",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge",
+   "published": "2026-12-30T13:00:00+00:00",
+   "topics": [
+    "Models",
+    "Infrastructure"
+   ],
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s8914a7e818",
+   "title": "The year AI hacked it all",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source": "The Verge",
+   "published": "2026-12-30T12:00:00+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sb038338197",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "published": "2026-12-30T11:00:48+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sbc813d5f7a",
    "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
@@ -16,7 +88,7 @@
    "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s6a3fab2c66",
@@ -32,7 +104,7 @@
    "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s44c809c8a5",
@@ -48,7 +120,7 @@
    "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s3091b2744b",
@@ -64,7 +136,7 @@
    "summary": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sacbc650e76",
@@ -80,7 +152,7 @@
    "summary": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sd3c10e6e4c",
@@ -10010,48 +10082,6 @@
     "Safety"
    ],
    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s0f1ee0be94",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "source": "Google DeepMind",
-   "published": "2026-12-27T14:50:31+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s2439b5d511",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "source": "Hacker News",
-   "published": "2026-12-27T13:29:24+00:00",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 73 # Comments: 32",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd796101a65",
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "link": "https://www.nippon.com/en/articles/-/58275",
-   "source": "Hacker News",
-   "published": "2026-12-27T09:16:39+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 309 # Comments: 189",
    "why": "",
    "related": [],
    "top": false

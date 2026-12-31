@@ -1,206 +1,5 @@
 {
  "stories": {
-  "s24aa254149": {
-   "id": "s24aa254149",
-   "title": "The AI race to where?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-28T12:00:00+00:00",
-   "description": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
-   "related": [],
-   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
-   "why": "",
-   "topics": [
-    "Safety",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sceb80ababb": {
-   "id": "sceb80ababb",
-   "title": "The year AI broke our faith in the written world",
-   "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-28T12:30:00+00:00",
-   "description": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
-   "related": [],
-   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Research"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s3afe6d22ea": {
-   "id": "s3afe6d22ea",
-   "title": "SomebodyGPT – Humans Replace AI",
-   "link": "https://somebodygpt.com/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-28T12:39:41+00:00",
-   "description": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 341 # Comments: 158",
-   "related": [],
-   "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 341 # Comments: 158",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sa996544897": {
-   "id": "sa996544897",
-   "title": "I’m ready to hand my inbox over to AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-28T13:00:00+00:00",
-   "description": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-   "related": [],
-   "summary": "I never want to look directly into my email inbox ever again.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc312559509": {
-   "id": "sc312559509",
-   "title": "2026 was the year that AI changed security forever",
-   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "source": "Ars Technica",
-   "category": "Industry",
-   "published": "2026-12-28T13:00:38+00:00",
-   "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
-   "related": [],
-   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s15b7a4e9af": {
-   "id": "s15b7a4e9af",
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-28T15:13:10+00:00",
-   "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
-   "related": [],
-   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
-   "why": "",
-   "topics": [
-    "Regulation",
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s1710eb37c6": {
-   "id": "s1710eb37c6",
-   "title": "6 ways to stick to your 2027 resolutions with Search",
-   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-   "source": "Google AI",
-   "category": "AI Labs",
-   "published": "2026-12-28T16:00:00+00:00",
-   "description": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
-   "related": [],
-   "summary": "Animation with varying color backgrounds and \"2027\".",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf775a36449": {
-   "id": "sf775a36449",
-   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-28T16:30:45+00:00",
-   "description": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
-   "related": [],
-   "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Funding",
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "seb2ba05f71": {
-   "id": "seb2ba05f71",
-   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-28T17:08:11+00:00",
-   "description": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
-   "related": [],
-   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state…",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s27e5dd0797": {
-   "id": "s27e5dd0797",
-   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-28T18:05:17+00:00",
-   "description": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
-   "related": [],
-   "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
-   "why": "",
-   "topics": [
-    "Models",
-    "Agents",
-    "Regulation"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s59847627a5": {
-   "id": "s59847627a5",
-   "title": "AI will go down as the worst invention by humankind",
-   "link": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-28T13:25:04+00:00",
-   "description": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 51 # Comments: 53",
-   "related": [],
-   "summary": "Article URL: https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/ Comments URL: https://news.ycombinator.com/item?id=51087197 Points: 51 # Comments: 53",
-   "why": "",
-   "topics": [
-    "Open source"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s56bbb72aef": {
-   "id": "s56bbb72aef",
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-28T18:06:20+00:00",
-   "description": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 147 # Comments: 24",
-   "related": [],
-   "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 147 # Comments: 24",
-   "why": "",
-   "topics": [
-    "Infrastructure"
-   ],
-   "summary_by": "heuristic"
-  },
   "s85c63f7564": {
    "id": "s85c63f7564",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -16584,21 +16383,91 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "sc6effd7a31": {
+   "id": "sc6effd7a31",
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-31T12:00:00+00:00",
+   "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+   "related": [],
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
+   "why": "",
+   "topics": [
+    "Infrastructure"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s4e230cbb3f": {
+   "id": "s4e230cbb3f",
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-31T15:38:00+00:00",
+   "description": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+   "related": [],
+   "summary": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people.",
+   "why": "",
+   "topics": [
+    "Agents",
+    "Funding",
+    "Safety"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s48df318a4e": {
+   "id": "s48df318a4e",
+   "title": "Microsoft's AI Chief: 15 predictions for 2027",
+   "link": "https://x.com/mustafasuleyman/status/2137942334503370810",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-31T16:34:00+00:00",
+   "description": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in ",
+   "related": [],
+   "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s409a095bc8": {
+   "id": "s409a095bc8",
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-31T17:56:15+00:00",
+   "description": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+   "related": [],
+   "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s41d836294a": {
+   "id": "s41d836294a",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-31T18:30:00+00:00",
+   "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "related": [],
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": "s24aa254149",
-  "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": "sceb80ababb",
-  "https://somebodygpt.com": "s3afe6d22ea",
-  "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": "sa996544897",
-  "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever": "sc312559509",
-  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "s15b7a4e9af",
-  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": "s1710eb37c6",
-  "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": "sf775a36449",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": "seb2ba05f71",
-  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "s27e5dd0797",
-  "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind": "s59847627a5",
-  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "s56bbb72aef",
   "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "s85c63f7564",
   "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": "s0b23b08d87",
   "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "sc9f18b4d6a",
@@ -17223,7 +17092,6 @@
   "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru": "sc950269d3a",
   "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": "seaefe5acd5",
   "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": "se8489d1ec8",
-  "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": "s27e5dd0797",
   "https://www.natesilver.net/p/nobody-asked-for-this-ai-future": "s8732c05728",
   "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote": "secab40b404",
   "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "sd775942587",
@@ -17520,6 +17388,12 @@
   "https://arxiv.org/abs/2609.27656": "s4aa3faa517",
   "https://arxiv.org/abs/2609.31882": "s0e1d6bf03a",
   "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging": "s5217b11db7",
-  "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite": "s25f6a5942f"
+  "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite": "s25f6a5942f",
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": "sc6effd7a31",
+  "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore": "s4e230cbb3f",
+  "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore": "s4e230cbb3f",
+  "https://x.com/mustafasuleyman/status/2137942334503370810": "s48df318a4e",
+  "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform": "s409a095bc8",
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": "s41d836294a"
  }
 }

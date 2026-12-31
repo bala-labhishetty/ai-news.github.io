@@ -1,14 +1,62 @@
 {
- "updated": "2026-12-31T11:04:49.565174+00:00",
+ "updated": "2026-12-31T18:50:30.327994+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-31T18:30:00+00:00",
+   "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+  },
+  {
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-31T17:56:15+00:00",
+   "description": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes."
+  },
+  {
+   "title": "Microsoft's AI Chief: 15 predictions for 2027",
+   "link": "https://x.com/mustafasuleyman/status/2137942334503370810",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-31T16:34:00+00:00",
+   "description": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in "
+  },
+  {
+   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-31T15:38:20+00:00",
+   "description": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy."
+  },
+  {
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-31T15:38:00+00:00",
+   "description": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes."
+  },
+  {
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2026-12-31T12:00:00+00:00",
+   "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]"
+  },
   {
    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
    "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-31T09:16:33+00:00",
-   "description": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 87 # Comments: 42"
+   "description": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 430 # Comments: 448"
   },
   {
    "title": "California outlaws free AI tools that won't tag your pictures",
@@ -16,7 +64,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-31T08:00:01+00:00",
-   "description": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 98 # Comments: 29"
+   "description": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 176 # Comments: 93"
   },
   {
    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
@@ -2353,54 +2401,6 @@
    "category": "Research",
    "published": "2026-12-31T05:00:00+00:00",
    "description": "arXiv:2607.01111v3 Announce Type: replace-cross Abstract: Robot policies inevitably encounter failures when deployed in real environments. Naive retries often repeat the same mistakes, while many existing recovery methods rely on human intervention. In this paper, we propose Failure-Aware Retry (FAR), a framework that enables robots to learn from previous failures at test time, adapt their behavior accordingly, and eventually complete the task autonomously. FAR combines Failure-Contrastive Preference Adaptation, which constructs preference learning data from failures to steer the policy away from previously unsuccessful behaviors, with lightweight action perturbations during retries to encourage local exploration. We further incorporate successful recovery trajectories into a training loop"
-  },
-  {
-   "title": "EvoGUI: An Evolution-Aware Benchmark for GUI State-Transition Understanding",
-   "link": "https://arxiv.org/abs/2607.17050",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-31T05:00:00+00:00",
-   "description": "arXiv:2607.17050v2 Announce Type: replace-cross Abstract: GUI agents must reason about how actions transform interface states, but end-to-end success rates entangle this ability with perception, grounding, planning, and recovery. We introduce EvoGUI, a diagnostic framework that converts normalized GUI trajectories into three complementary visual question answering probes: temporal ordering, inverse action/value prediction, and contrastive one-step successor discrimination. Their labels are derived from trajectory order and logged actions, requiring no additional task-label annotation after trajectory normalization. We instantiate EvoGUI-Bench from Mind2Web and WebLINX, yielding 3,000 instances across 120 domains, and evaluate 28 vision-language model configurations zero-shot. The strongest"
-  },
-  {
-   "title": "FL-OA: A Byzantine-Robust Federated Learning Framework with Outsourced Auditing for Intelligent Devices",
-   "link": "https://arxiv.org/abs/2608.01095",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-31T05:00:00+00:00",
-   "description": "arXiv:2608.01095v2 Announce Type: replace-cross Abstract: Federated Learning (FL) enables multiple intelligent devices to collaboratively train a high-accuracy model without sharing raw data. However, due to its distributed nature, FL is vulnerable to Byzantine attacks. Existing defense methods rely on strong assumptions, such as the proportion of malicious devices not exceeding 50\\% or the server having an additional root dataset that matches the training task. Moreover, they show limited efficacy as they overlook $i)$ statistical heterogeneity across devices and $ii)$ the high dimensionality of client updates. To address these concerns, we propose FL-OA, a Byzantine-robust federated learning framework utilizing outsourced auditing. In FL-OA, the server collaborates with a third-party org"
-  },
-  {
-   "title": "Beyond Magnitude and Shape: A Direction-Aware Loss for Time Series Forecasting",
-   "link": "https://arxiv.org/abs/2608.01857",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-31T05:00:00+00:00",
-   "description": "arXiv:2608.01857v3 Announce Type: replace-cross Abstract: The direction of change, i.e., whether a series will move up or down, is often as important as its exact value in decision-driven applications such as risk management and financial forecasting. However, standard forecasting losses optimize point magnitude or shape and frequency structure, and the few directional forecasting losses are weighted by the size of each move, and most are tied to financial returns. We show that the squared error charges a wrong direction only in proportion to the squared amplitude of the window, so it is nearly indifferent to direction on low-amplitude windows. To this end, we propose CosDir, a lightweight auxiliary term that aligns the horizon difference vectors of the prediction and the target via cosine"
-  },
-  {
-   "title": "Who Should Be Generated? Justifying Demographic Targets in Open-Ended Generation",
-   "link": "https://arxiv.org/abs/2608.02551",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-31T05:00:00+00:00",
-   "description": "arXiv:2608.02551v3 Announce Type: replace-cross Abstract: Fairness evaluation concerns not only what a model produces, but also what its outputs ought to be compared against. When a model generates \"a CEO in the United States,\" the prompt leaves demographic realization to the model. Existing group fairness definitions assume that sensitive attributes are given on the input side. Generative audits instead examine output-side demographic composition, yet the targets they compare it against are typically supplied rather than justified. We formalize this missing-target problem for demographic-value-unspecified generation and decompose target construction into four commitments: the evaluative object, prior admissibility, allocation, and operationalization. In this framework, we illustrate how f"
-  },
-  {
-   "title": "InternW0: A Foundational Physical World Model for Efficient Real-World Interactions",
-   "link": "https://arxiv.org/abs/2609.27656",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-31T05:00:00+00:00",
-   "description": "arXiv:2609.27656v2 Announce Type: replace-cross Abstract: Physical intelligence requires more than predicting how the world may evolve: predictions must remain actionable as the world continues to change. We introduce InternW0, the first instantiation of the InternW physical world model series from Shanghai AI Laboratory, built around omnimodal interfaces, asynchronous multi-frequency processing, and local physical modeling under partial observations and external influences. InternW0 jointly learns future visual dynamics and continuous robot control through an asymmetric video-action architecture with flow matching. A high-capacity video expert provides longer-horizon predictive context, while a lightweight action expert operates at a faster timescale. Instead of regenerating the future fo"
-  },
-  {
-   "title": "DOHF: Online Diffusion Fine-tuning with Doob's h-transform Guidance",
-   "link": "https://arxiv.org/abs/2609.31882",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-31T05:00:00+00:00",
-   "description": "arXiv:2609.31882v3 Announce Type: replace-cross Abstract: Reward-based diffusion fine-tuning faces practical challenges when desirable outcomes are rare or conditioning corrections are costly to estimate. In this work, we proposeDiffusion Online $h$-guidance Fine-tuning (DOHF), which turns Doob's $h$-transform into a practical online training algorithm. DOHF assigns optimality weights to generated samples, estimates the normalized local correction $\\nabla\\log h$ under the current rollout policy, and distills it directly into the generative model. We characterize the population-optimal DiffusionNFT update and classifier-free guidance from a unified $h$-transform perspective. Our framework accommodates black-box and non-differentiable rewards without additional backbone evaluations. DOHF imp"
   }
  ]
 }

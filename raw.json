@@ -1,14 +1,30 @@
 {
- "updated": "2026-12-30T22:10:33.553312+00:00",
+ "updated": "2026-12-31T02:47:23.516545+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-30T23:30:18+00:00",
+   "description": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one."
+  },
+  {
+   "title": "The Most Important Question of the Post-AI Era",
+   "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-30T23:16:43+00:00",
+   "description": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 50 # Comments: 49"
+  },
   {
    "title": "Nobody asked for this AI future",
    "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-30T20:14:05+00:00",
-   "description": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 125 # Comments: 91"
+   "description": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 177 # Comments: 193"
   },
   {
    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
@@ -24,7 +40,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-30T18:09:34+00:00",
-   "description": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 364 # Comments: 274"
+   "description": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 460 # Comments: 391"
   },
   {
    "title": "Dropbox transforms product launch process with AWS Quick",
@@ -48,7 +64,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-30T15:42:51+00:00",
-   "description": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 61 # Comments: 29"
+   "description": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 64 # Comments: 30"
   },
   {
    "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -2385,22 +2401,6 @@
    "category": "Research",
    "published": "2026-12-30T05:00:00+00:00",
    "description": "arXiv:2603.22316v2 Announce Type: replace-cross Abstract: Group dance generation from music requires synchronizing multiple dancers while maintaining spatial coordination, making it highly relevant to applications such as film production, gaming, and animation. Recent group dance generation models have achieved promising generation quality, but they remain difficult to deploy in interactive scenarios due to bidirectional attention dependencies. As the number of dancers and the sequence length increase, the attention computation required for aligning music conditions with motion sequences grows quadratically, leading to reduced efficiency and increased risk of motion collisions. Effectively modeling dense spatial-temporal interactions is therefore essential, yet existing methods often strug"
-  },
-  {
-   "title": "The Newton-Muon Optimizer",
-   "link": "https://arxiv.org/abs/2604.01472",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2604.01472v2 Announce Type: replace-cross Abstract: We show that the update of Muon, a prominent optimizer for training large language models, can be understood as an approximate closed-form Newton step under a classical quadratic model. More importantly, restoring the missing input geometry leads to our new optimizer, Newton-Muon. In the same spirit as Newton's method, we approximate the loss by a quadratic surrogate in the perturbation to a weight matrix $W$ using three matrices: the gradient $G$, an output-space curvature matrix $H$, and the layer-input matrix $Z$. By minimizing this surrogate in one step and adopting an isotropic assumption on the weight displacement, we obtain the closed-form update rule (up to momentum and weight decay) $W \\leftarrow W - \\eta \\cdot \\operatornam"
-  },
-  {
-   "title": "Cluster Attention for Graph Machine Learning",
-   "link": "https://arxiv.org/abs/2604.07492",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-30T05:00:00+00:00",
-   "description": "arXiv:2604.07492v3 Announce Type: replace-cross Abstract: Message Passing Neural Networks have recently become the most popular approach to Graph Machine Learning tasks; however, their receptive field is limited by the number of message passing layers. To increase the receptive field, Graph Transformers with global attention have been proposed; however, global attention does not take into account the graph topology and thus lacks graph-structure-based inductive biases, which are typically very important for Graph Machine Learning tasks. In this work, we propose an alternative approach: Cluster Attention (CLATT). We divide graph nodes into clusters with off-the-shelf graph community detection algorithms and let each node attend to all other nodes in each cluster. CLATT provides large recept"
   }
  ]
 }

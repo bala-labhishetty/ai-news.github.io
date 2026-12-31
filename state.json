@@ -1,38 +1,5 @@
 {
  "stories": {
-  "sd8e8d9067c": {
-   "id": "sd8e8d9067c",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-27T22:15:00+00:00",
-   "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "related": [],
-   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "why": "",
-   "topics": [
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s3ad82c17e8": {
-   "id": "s3ad82c17e8",
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "source": "Hacker News",
-   "category": "Community",
-   "published": "2026-12-28T00:19:36+00:00",
-   "description": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 115 # Comments: 64",
-   "related": [],
-   "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 115 # Comments: 64",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "s24aa254149": {
    "id": "s24aa254149",
    "title": "The AI race to where?",
@@ -11356,11 +11323,43 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "secab40b404": {
+   "id": "secab40b404",
+   "title": "The Most Important Question of the Post-AI Era",
+   "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-30T23:16:43+00:00",
+   "description": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 50 # Comments: 49",
+   "related": [],
+   "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 50 # Comments: 49",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd775942587": {
+   "id": "sd775942587",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "source": "AWS ML Blog",
+   "category": "Cloud & Enterprise",
+   "published": "2026-12-30T23:30:18+00:00",
+   "description": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+   "related": [],
+   "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters.",
+   "why": "",
+   "topics": [
+    "Infrastructure",
+    "Research",
+    "Products"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": "sd8e8d9067c",
-  "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia": "s3ad82c17e8",
   "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": "s24aa254149",
   "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": "sceb80ababb",
   "https://somebodygpt.com": "s3afe6d22ea",
@@ -11998,6 +11997,8 @@
   "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": "seaefe5acd5",
   "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": "se8489d1ec8",
   "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": "s27e5dd0797",
-  "https://www.natesilver.net/p/nobody-asked-for-this-ai-future": "s8732c05728"
+  "https://www.natesilver.net/p/nobody-asked-for-this-ai-future": "s8732c05728",
+  "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote": "secab40b404",
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "sd775942587"
  }
 }

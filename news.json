@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-30T22:10:56.758440+00:00",
+ "updated": "2026-12-31T02:47:46.077485+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "sd775942587",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "source": "AWS ML Blog",
+   "published": "2026-12-30T23:30:18+00:00",
+   "topics": [
+    "Infrastructure",
+    "Research",
+    "Products"
+   ],
+   "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "secab40b404",
+   "title": "The Most Important Question of the Post-AI Era",
+   "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "source": "Hacker News",
+   "published": "2026-12-30T23:16:43+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 50 # Comments: 49",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s8732c05728",
    "title": "Nobody asked for this AI future",
@@ -60,7 +90,7 @@
    "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s4e49f3d80f",
@@ -74,7 +104,7 @@
    "summary": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 61 # Comments: 29",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sd415fc49f8",
@@ -10056,35 +10086,6 @@
     "Infrastructure"
    ],
    "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s3ad82c17e8",
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "source": "Hacker News",
-   "published": "2026-12-28T00:19:36+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 115 # Comments: 64",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sd8e8d9067c",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "source": "TechCrunch",
-   "published": "2026-12-27T22:15:00+00:00",
-   "topics": [
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
    "why": "",
    "related": [],
    "top": false

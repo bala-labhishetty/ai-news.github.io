@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T18:50:30.327994+00:00",
+ "updated": "2027-01-01T00:43:36.150665+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-31T22:05:10+00:00",
+   "description": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 99 # Comments: 65"
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-31T19:27:58+00:00",
+   "description": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+  },
+  {
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-31T19:27:22+00:00",
+   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 95 # Comments: 35"
+  },
   {
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
@@ -20,27 +44,11 @@
   },
   {
    "title": "Microsoft's AI Chief: 15 predictions for 2027",
-   "link": "https://x.com/mustafasuleyman/status/2137942334503370810",
+   "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-31T16:34:00+00:00",
    "description": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in "
-  },
-  {
-   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-31T15:38:20+00:00",
-   "description": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy."
-  },
-  {
-   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
-   "source": "AWS ML Blog",
-   "category": "Cloud & Enterprise",
-   "published": "2026-12-31T15:38:00+00:00",
-   "description": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes."
   },
   {
    "title": "2026’s biggest power play",
@@ -56,7 +64,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-31T09:16:33+00:00",
-   "description": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 430 # Comments: 448"
+   "description": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 489 # Comments: 506"
   },
   {
    "title": "California outlaws free AI tools that won't tag your pictures",
@@ -64,7 +72,7 @@
    "source": "Hacker News",
    "category": "Community",
    "published": "2026-12-31T08:00:01+00:00",
-   "description": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 176 # Comments: 93"
+   "description": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 187 # Comments: 99"
   },
   {
    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
@@ -2393,14 +2401,6 @@
    "category": "Research",
    "published": "2026-12-31T05:00:00+00:00",
    "description": "arXiv:2606.21173v2 Announce Type: replace-cross Abstract: Model-based and model-free reinforcement learning are traditionally viewed as separate paradigms: instead of learning a model of the transition kernel $P$, model-free agents typically estimate value functions tied to a specific policy and reward. In this paper, we challenge this dichotomy by proving that value-based agents trained on a sufficiently rich set of reward functions, e.g. using goal-conditioned RL, implicitly encode a unique and accurate world model. To extract this model in practice, we introduce $P$-learning, an inverse analogue to $Q$-learning that samples from an agent's $Q$-values, policies and rewards to decode its internal model of the environment. We then provide sufficient conditions on the type and number of goa"
-  },
-  {
-   "title": "FAR: Failure-Aware Retry for Test-Time Recovery and Continual Policy Improvement",
-   "link": "https://arxiv.org/abs/2607.01111",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2026-12-31T05:00:00+00:00",
-   "description": "arXiv:2607.01111v3 Announce Type: replace-cross Abstract: Robot policies inevitably encounter failures when deployed in real environments. Naive retries often repeat the same mistakes, while many existing recovery methods rely on human intervention. In this paper, we propose Failure-Aware Retry (FAR), a framework that enables robots to learn from previous failures at test time, adapt their behavior accordingly, and eventually complete the task autonomously. FAR combines Failure-Contrastive Preference Adaptation, which constructs preference learning data from failures to steer the policy away from previously unsuccessful behaviors, with lightweight action perturbations during retries to encourage local exploration. We further incorporate successful recovery trajectories into a training loop"
   }
  ]
 }

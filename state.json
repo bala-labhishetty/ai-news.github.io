@@ -1,53 +1,5 @@
 {
  "stories": {
-  "s85c63f7564": {
-   "id": "s85c63f7564",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-28T20:33:01+00:00",
-   "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-   "related": [],
-   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-   "why": "",
-   "topics": [
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s0b23b08d87": {
-   "id": "s0b23b08d87",
-   "title": "Can a word-guessing game keep AI under control?",
-   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-28T21:27:00+00:00",
-   "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "related": [],
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "why": "",
-   "topics": [
-    "Models"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sc9f18b4d6a": {
-   "id": "sc9f18b4d6a",
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-28T22:30:28+00:00",
-   "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "related": [],
-   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "why": "",
-   "topics": [
-    "Products"
-   ],
-   "summary_by": "heuristic"
-  },
   "se6c2de5bd1": {
    "id": "se6c2de5bd1",
    "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
@@ -16465,12 +16417,58 @@
     "Products"
    ],
    "summary_by": "heuristic"
+  },
+  "s4443a10251": {
+   "id": "s4443a10251",
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-31T19:27:22+00:00",
+   "description": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 95 # Comments: 35",
+   "related": [],
+   "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 95 # Comments: 35",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sc0d9030908": {
+   "id": "sc0d9030908",
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2026-12-31T19:27:58+00:00",
+   "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "related": [],
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "why": "",
+   "topics": [
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sd80a30cbf7": {
+   "id": "sd80a30cbf7",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2026-12-31T22:05:10+00:00",
+   "description": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 99 # Comments: 65",
+   "related": [],
+   "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 99 # Comments: 65",
+   "why": "",
+   "topics": [
+    "Funding",
+    "Research"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "s85c63f7564",
-  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": "s0b23b08d87",
-  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": "sc9f18b4d6a",
   "https://arxiv.org/abs/2612.41482": "se6c2de5bd1",
   "https://arxiv.org/abs/2612.41516": "s792fc088c9",
   "https://arxiv.org/abs/2612.41536": "sc1ff53bb48",
@@ -17394,6 +17392,10 @@
   "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore": "s4e230cbb3f",
   "https://x.com/mustafasuleyman/status/2137942334503370810": "s48df318a4e",
   "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform": "s409a095bc8",
-  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": "s41d836294a"
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": "s41d836294a",
+  "https://twitter.com/mustafasuleyman/status/2137942334503370810": "s48df318a4e",
+  "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent": "s4443a10251",
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": "sc0d9030908",
+  "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": "sd80a30cbf7"
  }
 }

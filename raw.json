@@ -1,7 +1,39 @@
 {
- "updated": "2027-01-01T08:26:58.154191+00:00",
+ "updated": "2027-01-01T17:30:11.988963+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2027-01-01T16:56:47+00:00",
+   "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]"
+  },
+  {
+   "title": "The frustrations of Show HN in the AI age",
+   "link": "https://timjansen.id/p/feed/post/21",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2027-01-01T15:42:20+00:00",
+   "description": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 120 # Comments: 70"
+  },
+  {
+   "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+   "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2027-01-01T15:04:49+00:00",
+   "description": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 237 # Comments: 144"
+  },
+  {
+   "title": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2027-01-01T13:00:00+00:00",
+   "description": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]"
+  },
   {
    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
    "link": "https://arxiv.org/abs/2612.49216",
@@ -2369,38 +2401,6 @@
    "category": "Research",
    "published": "2027-01-01T05:00:00+00:00",
    "description": "arXiv:2610.36668v2 Announce Type: replace-cross Abstract: Recent work on Large Language Models (LLMs) has sought to understand their emergent behaviors by adapting classic psychological experiments to use LLMs as subjects. The Asch conformity experiment, as both a landmark in psychological research and a study on conformity, has thus attracted a lot of recent attention in the LLM setting. These recent works have largely focused on demonstrating the presence of conformity in LLMs and do so convincingly. The focus of this paper is to redesign such conformity experiments to better suit LLM subjects, thus providing more fine-grained insight into the conditions that cause conformity and the degree to which it occurs. In particular, instead of sampling an LLM on a suite of questions, our approac"
-  },
-  {
-   "title": "Attention as Lattice Gauge Theory: Relations Interact Only Through Wilson Loops",
-   "link": "https://arxiv.org/abs/2610.37656",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2610.37656v2 Announce Type: replace-cross Abstract: Relations compose through the entity they share: Alice is Bob's mother and Bob is Carol's father, so Alice is Carol's grandmother. The order matters, since a father's mother is not a mother's father, and checking a composed relation entails closing a loop. We ask what follows when each entity's coordinate axes may be changed independently by an orthogonal transformation (per-entity frame freedom) and the relation maps are orthogonal. Gauge fixing gives three answers. Relations that share no cycle cannot interact through their maps alone. The only invariant score of a triangle is a class function of its holonomy $H=T_{ij}T_{jk}T_{ki}$, a function of its Wilson loops $\\mathrm{tr}\\,H^r$. And every continuous equivariant update of an ed"
-  },
-  {
-   "title": "Traffic-VL: Reinforced Vision-Language Models for Generalizable End-to-End Traffic Signal Control",
-   "link": "https://arxiv.org/abs/2611.06353",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2611.06353v2 Announce Type: replace-cross Abstract: Existing traffic signal control methods typically rely on structured traffic states produced by dedicated perception pipelines. Emerging visual approaches often use idealized simulator images and convert them into intermediate representations before control, limiting their ability to directly exploit roadside visual observations. To bridge both the visual-domain and perception-to-decision gaps, we introduce SynTra-V and Traffic-VL. SynTra-V converts physics-based traffic simulations into photorealistic multi-view surveillance imagery across diverse road topologies and sensing conditions, and automatic semantic auditing checks that control-critical geometry, vehicle movements, and lane semantics match the simulator state. Traffic-VL "
-  },
-  {
-   "title": "EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming",
-   "link": "https://arxiv.org/abs/2611.16728",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2611.16728v4 Announce Type: replace-cross Abstract: Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in morphology, sensing, and control interfaces make it difficult to learn effectively from their combined demonstrations. We introduce EgoX, an egocentric cross-embodiment learning framework that shares manipulation structure through fine-grained, semantically corresponding observation and action modalities while keeping sensing and control interfaces embodiment-specific. EgoX pretrains a Modular Embodiment Dreamer (MED) on this mixture and fine-tunes it on target-embodiment demonstrations. Within each embodiment, MED assigns a dedicated tokenizer to each observation modality and a dedicat"
-  },
-  {
-   "title": "Piccolo-1.5: Multimodal Decision Models through Data-Driven Recursive Self-Improvement",
-   "link": "https://arxiv.org/abs/2611.24651",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2611.24651v2 Announce Type: replace-cross Abstract: Building on Piccolo 1.0, we present Piccolo-1.5, a family of 4B, 9B, and 27B multimodal decision models. Across 79 benchmarks spanning text, multimodal, and cybersecurity decisions, each model leads its comparison group by both mean score and average capability rank. Piccolo-1.5 outscores Piccolo 1.0 in 204 of 237 benchmark comparisons (86.1%), including all 16 cybersecurity benchmarks at 27B. We use data-driven recursive self-improvement (RSI) to co-evolve models and training data. We extend the decision interface with three primitives. BBox enables spatial grounding for computer use, Multi-Choice answers several questions about one observation in a single forward pass, and Rationale explains a selected action on demand. Research a"
   }
  ]
 }

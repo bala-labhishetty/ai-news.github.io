@@ -1,7 +1,66 @@
 {
- "updated": "2027-01-01T08:29:39.514446+00:00",
+ "updated": "2027-01-01T17:30:35.151947+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s953292800c",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge",
+   "published": "2027-01-01T16:56:47+00:00",
+   "topics": [
+    "Models",
+    "Developer tools",
+    "Enterprise"
+   ],
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s0d418c92aa",
+   "title": "The frustrations of Show HN in the AI age",
+   "link": "https://timjansen.id/p/feed/post/21",
+   "source": "Hacker News",
+   "published": "2027-01-01T15:42:20+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 120 # Comments: 70",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sc988cf4f6a",
+   "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+   "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "source": "Hacker News",
+   "published": "2027-01-01T15:04:49+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 237 # Comments: 144",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sc6fd94d540",
+   "title": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source": "The Verge",
+   "published": "2027-01-01T13:00:00+00:00",
+   "topics": [
+    "Models",
+    "Regulation"
+   ],
+   "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "sed8be17efa",
    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
@@ -32,7 +91,7 @@
    "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s6df598163a",
@@ -48,7 +107,7 @@
    "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it?",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sfd1ba3256c",
@@ -64,7 +123,7 @@
    "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s69c9e81b10",
@@ -80,7 +139,7 @@
    "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sb09d6c3ace",
@@ -14351,182 +14410,6 @@
     "Enterprise"
    ],
    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sb24021b6f9",
-   "title": "Reuse Layer: What compounds when AI engineers leave the room",
-   "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-29T16:52:04+00:00",
-   "topics": [
-    "Agents"
-   ],
-   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s1c94f3bb5a",
-   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-   "source": "AWS ML Blog",
-   "published": "2026-12-29T16:50:05+00:00",
-   "topics": [
-    "Models",
-    "Agents",
-    "Infrastructure"
-   ],
-   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s55697b2014",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "source": "TechCrunch",
-   "published": "2026-12-29T16:05:00+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6f15d55e03",
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "source": "TechCrunch",
-   "published": "2026-12-29T15:45:00+00:00",
-   "topics": [
-    "Funding",
-    "Developer tools"
-   ],
-   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s0a64d9598d",
-   "title": "60 of our biggest announcements in 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-   "source": "Google AI",
-   "published": "2026-12-29T15:00:00+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s5b47fd9501",
-   "title": "The latest AI news we announced in December 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-   "source": "Google AI",
-   "published": "2026-12-29T15:00:00+00:00",
-   "topics": [
-    "Models"
-   ],
-   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s91e4d69ff7",
-   "title": "PlayStation has been training AI on your personal data for months",
-   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "source": "The Verge",
-   "published": "2026-12-29T13:57:14+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s6577ca1e06",
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "source": "The Verge",
-   "published": "2026-12-29T13:00:00+00:00",
-   "topics": [
-    "Models",
-    "Developer tools"
-   ],
-   "summary": "Claude's version of Google Docs makes perfect sense.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s0c742d8bac",
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "source": "The Verge",
-   "published": "2026-12-29T13:00:00+00:00",
-   "topics": [
-    "Regulation",
-    "Infrastructure",
-    "Developer tools"
-   ],
-   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s91579a41c1",
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "source": "Hacker News",
-   "published": "2026-12-29T11:37:46+00:00",
-   "topics": [
-    "Regulation"
-   ],
-   "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 567 #…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s711573dcb6",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "source": "The Verge",
-   "published": "2026-12-29T11:11:29+00:00",
-   "topics": [
-    "Models",
-    "Developer tools",
-    "Products"
-   ],
-   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s24ef65fa53",
-   "title": "UK jobs being 'devoured' by AI",
-   "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-   "source": "Hacker News",
-   "published": "2026-12-29T10:41:16+00:00",
-   "topics": [
-    "Products"
-   ],
-   "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 68 # Comments: 110",
    "why": "",
    "related": [],
    "top": false

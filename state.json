@@ -1,54 +1,5 @@
 {
  "stories": {
-  "s3893ff1c07": {
-   "id": "s3893ff1c07",
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-29T20:15:00+00:00",
-   "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-   "related": [],
-   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-   "why": "",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary_by": "heuristic"
-  },
-  "sf8c877cc7f": {
-   "id": "sf8c877cc7f",
-   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "source": "The Verge",
-   "category": "Industry",
-   "published": "2026-12-29T22:44:41+00:00",
-   "description": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
-   "related": [],
-   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
-   "why": "",
-   "topics": [
-    "Research"
-   ],
-   "summary_by": "heuristic"
-  },
-  "s9344b62c8f": {
-   "id": "s9344b62c8f",
-   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-   "source": "TechCrunch",
-   "category": "Industry",
-   "published": "2026-12-29T23:23:56+00:00",
-   "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-   "related": [],
-   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-   "why": "",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ],
-   "summary_by": "heuristic"
-  },
   "s674dbfc108": {
    "id": "s674dbfc108",
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -16221,12 +16172,91 @@
     "Enterprise"
    ],
    "summary_by": "heuristic"
+  },
+  "s49db83e253": {
+   "id": "s49db83e253",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "link": "https://news.ycombinator.com/item?id=51147014",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2027-01-01T14:12:19+00:00",
+   "description": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? Comments URL: https://news.ycombinator.com/item?id=51147014 Points: 88 # Comments: 11",
+   "related": [],
+   "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward.",
+   "why": "",
+   "topics": [
+    "Models",
+    "Agents",
+    "Developer tools"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sbf144c4034": {
+   "id": "sbf144c4034",
+   "title": "Crusader Kings III and AI Use",
+   "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2027-01-01T16:24:32+00:00",
+   "description": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 97 # Comments: 138",
+   "related": [],
+   "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 97 # Comments: 138",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "sade22c93c6": {
+   "id": "sade22c93c6",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2027-01-01T18:00:00+00:00",
+   "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "related": [],
+   "summary": "Quitting social media is easier said than done.",
+   "why": "",
+   "topics": [
+    "Products"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s16424d3f7c": {
+   "id": "s16424d3f7c",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "link": "https://arxiv.org/abs/2612.49265",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2027-01-01T20:54:03+00:00",
+   "description": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 91 # Comments: 22",
+   "related": [],
+   "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 91 # Comments: 22",
+   "why": "",
+   "topics": [
+    "Research"
+   ],
+   "summary_by": "heuristic"
+  },
+  "s51d23a277c": {
+   "id": "s51d23a277c",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2027-01-01T21:08:31+00:00",
+   "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "related": [],
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder?",
+   "why": "",
+   "topics": [
+    "Regulation"
+   ],
+   "summary_by": "heuristic"
   }
  },
  "seen": {
-  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": "s3893ff1c07",
-  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": "sf8c877cc7f",
-  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026": "s9344b62c8f",
   "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture": "s674dbfc108",
   "https://arxiv.org/abs/2612.45468": "sbc813d5f7a",
   "https://arxiv.org/abs/2612.45484": "s6a3fab2c66",
@@ -17133,6 +17163,11 @@
   "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": "sc6fd94d540",
   "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion": "sc988cf4f6a",
   "https://timjansen.id/p/feed/post/21": "s0d418c92aa",
-  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "s953292800c"
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "s953292800c",
+  "https://news.ycombinator.com/item": "s49db83e253",
+  "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809": "sbf144c4034",
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms": "sade22c93c6",
+  "https://arxiv.org/abs/2612.49265": "s16424d3f7c",
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "s51d23a277c"
  }
 }

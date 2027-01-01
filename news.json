@@ -1,7 +1,49 @@
 {
- "updated": "2027-01-01T17:30:35.151947+00:00",
+ "updated": "2027-01-01T23:45:24.062329+00:00",
  "model": "claude-haiku-5-5",
  "items": [
+  {
+   "id": "s51d23a277c",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge",
+   "published": "2027-01-01T21:08:31+00:00",
+   "topics": [
+    "Regulation"
+   ],
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder?",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "s16424d3f7c",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "link": "https://arxiv.org/abs/2612.49265",
+   "source": "Hacker News",
+   "published": "2027-01-01T20:54:03+00:00",
+   "topics": [
+    "Research"
+   ],
+   "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 91 # Comments: 22",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
+   "id": "sade22c93c6",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch",
+   "published": "2027-01-01T18:00:00+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Quitting social media is easier said than done.",
+   "why": "",
+   "related": [],
+   "top": true
+  },
   {
    "id": "s953292800c",
    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -19,6 +61,20 @@
    "top": true
   },
   {
+   "id": "sbf144c4034",
+   "title": "Crusader Kings III and AI Use",
+   "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source": "Hacker News",
+   "published": "2027-01-01T16:24:32+00:00",
+   "topics": [
+    "Products"
+   ],
+   "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 97 # Comments: 138",
+   "why": "",
+   "related": [],
+   "top": true
+  },
+  {
    "id": "s0d418c92aa",
    "title": "The frustrations of Show HN in the AI age",
    "link": "https://timjansen.id/p/feed/post/21",
@@ -30,7 +86,7 @@
    "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 120 # Comments: 70",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sc988cf4f6a",
@@ -44,7 +100,23 @@
    "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 237 # Comments: 144",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
+  },
+  {
+   "id": "s49db83e253",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "link": "https://news.ycombinator.com/item?id=51147014",
+   "source": "Hacker News",
+   "published": "2027-01-01T14:12:19+00:00",
+   "topics": [
+    "Models",
+    "Agents",
+    "Developer tools"
+   ],
+   "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward.",
+   "why": "",
+   "related": [],
+   "top": false
   },
   {
    "id": "sc6fd94d540",
@@ -59,7 +131,7 @@
    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "sed8be17efa",
@@ -75,7 +147,7 @@
    "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices.",
    "why": "",
    "related": [],
-   "top": true
+   "top": false
   },
   {
    "id": "s53f01f9d4d",
@@ -14367,49 +14439,6 @@
     "Products"
    ],
    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s9344b62c8f",
-   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-   "source": "TechCrunch",
-   "published": "2026-12-29T23:23:56+00:00",
-   "topics": [
-    "Agents",
-    "Developer tools"
-   ],
-   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "sf8c877cc7f",
-   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "source": "The Verge",
-   "published": "2026-12-29T22:44:41+00:00",
-   "topics": [
-    "Research"
-   ],
-   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
-   "why": "",
-   "related": [],
-   "top": false
-  },
-  {
-   "id": "s3893ff1c07",
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "source": "TechCrunch",
-   "published": "2026-12-29T20:15:00+00:00",
-   "topics": [
-    "Enterprise"
-   ],
-   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
    "why": "",
    "related": [],
    "top": false

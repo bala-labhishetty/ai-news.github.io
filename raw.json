@@ -1,7 +1,31 @@
 {
- "updated": "2027-01-01T17:30:11.988963+00:00",
+ "updated": "2027-01-01T23:45:01.018737+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge",
+   "category": "Industry",
+   "published": "2027-01-01T21:08:31+00:00",
+   "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]"
+  },
+  {
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "link": "https://arxiv.org/abs/2612.49265",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2027-01-01T20:54:03+00:00",
+   "description": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 91 # Comments: 22"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch",
+   "category": "Industry",
+   "published": "2027-01-01T18:00:00+00:00",
+   "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+  },
   {
    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -11,20 +35,36 @@
    "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]"
   },
   {
+   "title": "Crusader Kings III and AI Use",
+   "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2027-01-01T16:24:32+00:00",
+   "description": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 97 # Comments: 138"
+  },
+  {
    "title": "The frustrations of Show HN in the AI age",
    "link": "https://timjansen.id/p/feed/post/21",
    "source": "Hacker News",
    "category": "Community",
    "published": "2027-01-01T15:42:20+00:00",
-   "description": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 120 # Comments: 70"
+   "description": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 260 # Comments: 166"
   },
   {
-   "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
    "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
    "source": "Hacker News",
    "category": "Community",
    "published": "2027-01-01T15:04:49+00:00",
-   "description": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 237 # Comments: 144"
+   "description": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 425 # Comments: 375"
+  },
+  {
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "link": "https://news.ycombinator.com/item?id=51147014",
+   "source": "Hacker News",
+   "category": "Community",
+   "published": "2027-01-01T14:12:19+00:00",
+   "description": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? Comments URL: https://news.ycombinator.com/item?id=51147014 Points: 88 # Comments: 11"
   },
   {
    "title": "Meet the new tech laws of 2027",
@@ -2361,46 +2401,6 @@
    "category": "Research",
    "published": "2027-01-01T05:00:00+00:00",
    "description": "arXiv:2610.22353v2 Announce Type: replace-cross Abstract: Mixture-of-experts (MoE) models have become an important approach for scaling model parameters. Modern MoE architectures increasingly combine two design choices: fine-grained expert segmentation and shared experts. The former increases expressiveness by enabling more expert combinations at a fixed activation ratio, and the latter introduces experts that are active for every token. We identify an exploration dilemma between these designs: shared experts can make routing less exploratory by reducing the variability of token representations. This conflicts with the greater need for exploration induced by fine-grained expert segmentation due to the combinatorially enlarged routing space. Consequently, the additional expressiveness offer"
-  },
-  {
-   "title": "Beyond Action Prediction: Learning Search-Free Planning in Latent Space",
-   "link": "https://arxiv.org/abs/2610.23615",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2610.23615v2 Announce Type: replace-cross Abstract: Latent world models learn action-conditioned state transitions in a compact representation space, providing a predictive model for visual planning and control. However, planning with these models typically requires costly test-time optimization over action sequences. We propose to replace this online search with a goal-conditioned inverse model that directly predicts actions from current and goal observations. A key challenge is that action prediction alone neither ensures that goal representations encode action-relevant information nor that predicted actions are consistent with the learned latent prediction model. We introduce Hindsight Inverse JEPA Planning (HIJP), a search-free framework that addresses both aspects during trainin"
-  },
-  {
-   "title": "Metamodel-Guided LLM Decoding for Consistent DSL Generation",
-   "link": "https://arxiv.org/abs/2610.29749",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2610.29749v2 Announce Type: replace-cross Abstract: Large language models (LLMs) are increasingly used to generate software engineering artifacts written in domain-specific languages (DSLs). Correct DSL instances must comply with not only the concrete syntax defined in a grammar but also the abstract syntax defined by a metamodel augmented with well-formedness constraints. Existing constrained decoding approaches typically guarantee compliance only with concrete syntax or with semantic constraints checked over the generated text. Such checks are tied to a particular concrete syntax and cannot distinguish an instance that is merely incomplete from one that is already incorrect. We present MeMoDecode, a decoding framework that jointly enforces the concrete syntax, abstract syntax, and "
-  },
-  {
-   "title": "FusionEval: Benchmarking Model Fusion for Large Language Models",
-   "link": "https://arxiv.org/abs/2610.30162",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2610.30162v2 Announce Type: replace-cross Abstract: Model fusion aims to integrate the capabilities of multi-expert models into a single model. Existing evaluations offer limited coverage of reasoning with long chains of thought and tool use, while strong average performance can mask substantial losses in individual expert capabilities. We introduce FusionEval, a benchmark that provides controlled expert pools, integrates fusion methods with and without additional training, and offers a unified evaluation suite. The pools contain domain experts independently trained from Qwen3 and Llama base models across math, code, science, instruction following, and tool use. The suite evaluates capability retention and computational cost on eight public benchmarks under comparable data access rul"
-  },
-  {
-   "title": "Mine or Yours? Self-Other Confusion in Latent LLM Communication",
-   "link": "https://arxiv.org/abs/2610.33020",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2610.33020v3 Announce Type: replace-cross Abstract: If two minds were linked, would each still know which thoughts are its own? We show that latent communication between language models can induce self-other confusion. Two copies of a model receive different instructions and make independent decisions. One then attends to both key-value caches. With overlapping token positions and equal weights, Qwen3-4B and Llama-3.1-8B correctly report a fact given only to their partner in all 600 decisions. Yet when asked what they were originally told, each model names its partner's instruction in 49% of answers. We systematically vary instruction wording, cache access and the positions encoded in the keys. In separate tests, ending access to the partner's cache just before questioning nearly eli"
-  },
-  {
-   "title": "On Gradual Conformity in Large Language Models: Statistical Evidence from Answer Distributions",
-   "link": "https://arxiv.org/abs/2610.36668",
-   "source": "arXiv cs.AI",
-   "category": "Research",
-   "published": "2027-01-01T05:00:00+00:00",
-   "description": "arXiv:2610.36668v2 Announce Type: replace-cross Abstract: Recent work on Large Language Models (LLMs) has sought to understand their emergent behaviors by adapting classic psychological experiments to use LLMs as subjects. The Asch conformity experiment, as both a landmark in psychological research and a study on conformity, has thus attracted a lot of recent attention in the LLM setting. These recent works have largely focused on demonstrating the presence of conformity in LLMs and do so convincingly. The focus of this paper is to redesign such conformity experiments to better suit LLM subjects, thus providing more fine-grained insight into the conditions that cause conformity and the degree to which it occurs. In particular, instead of sampling an LLM on a suite of questions, our approac"
   }
  ]
 }
